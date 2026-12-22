@@ -1,0 +1,299 @@
+{
+  "lang": "id",
+  "app": "GoFollow",
+  "common": {
+    "nav_label": "Halaman",
+    "languages_label": "Bahasa",
+    "updated": "Terakhir diperbarui: {date}",
+    "translation_note": "Terjemahan ini disediakan untuk memudahkan Anda. Jika ada perbedaan dengan versi bahasa Tionghoa Sederhana, versi bahasa Tionghoa Sederhana yang berlaku.",
+    "operator": "Operator:",
+    "email": "Email:",
+    "reply": "Kami membalas dalam 15 hari kerja.",
+    "footer": "GoFollow adalah app independen. GoFollow tidak berafiliasi dengan atau didukung oleh Apple. App Store dan App Store Connect adalah merek dagang Apple Inc."
+  },
+  "support": {
+    "title": "Bantuan & Kontak",
+    "description": "Bantuan untuk GoFollow: menghubungkan App Store Connect, laporan harian, kode penawaran, widget, dan Pro.",
+    "sections": [
+      {
+        "heading": "Hubungi kami",
+        "body": [
+          "{contact}",
+          "Jangan pernah mengirimkan kunci privat .p8 Anda kepada kami. Kami tidak memerlukannya untuk membantu Anda."
+        ]
+      },
+      {
+        "heading": "Bagaimana cara menghubungkan App Store Connect?",
+        "body": [
+          "Anda memerlukan kunci API tim (file .p8), Key ID-nya, Issuer ID, dan nomor vendor Anda. Di GoFollow, buka Pengaturan › App Store Connect untuk melihat panduan bergambar tentang cara menemukan keempatnya.",
+          "Kunci dengan peran Admin dapat digunakan untuk semua fitur. Kunci individu tidak dapat membaca laporan penjualan. Apple hanya mengizinkan kunci privat diunduh satu kali, jadi simpan filenya di tempat yang aman."
+        ]
+      },
+      {
+        "heading": "Mengapa penjualan hari ini belum terlihat?",
+        "body": [
+          "GoFollow membaca laporan penjualan harian Apple. Apple menerbitkan setiap laporan keesokan harinya, umumnya sebelum pukul 08.00 Waktu Pasifik, dan terkadang lebih lambat. Pergantian hari juga mengikuti Waktu Pasifik, jadi tanggal laporan bisa berbeda dari tanggal di tempat Anda."
+        ]
+      },
+      {
+        "heading": "Mengapa jumlahnya tidak sama dengan pembayaran yang saya terima dari Apple?",
+        "body": [
+          "GoFollow menampilkan jumlah yang dibayar pelanggan, sebelum pajak dan komisi Apple. Jumlah dalam mata uang lain, termasuk dari hari-hari sebelumnya, dikonversi dengan kurs terbaru. Gunakan laporan keuangan Apple untuk pembukuan."
+        ]
+      },
+      {
+        "heading": "Penjualan atau kode penawaran tidak dimuat. Apa yang perlu diperiksa?",
+        "body": [
+          [
+            "Kunci memiliki peran Admin dan belum dicabut.",
+            "Nomor vendor sama dengan yang tertera di Payments and Financial Reports di App Store Connect.",
+            "iPhone Anda terhubung ke internet, dan tanggal serta waktunya diatur secara otomatis."
+          ],
+          "Kemudian tarik ke bawah untuk menyegarkan. Pengunduhan pertama untuk laporan setahun penuh memerlukan waktu."
+        ]
+      },
+      {
+        "heading": "Mengapa ada bagian yang tidak terlihat setelah terhubung?",
+        "body": [
+          "Sebelum Anda terhubung, GoFollow menampilkan data demo. Perkiraan hari ini, daftar aktivitas, item yang perlu ditangani, peringkat kategori, langganan aktif, dan MRR hanya muncul di data demo."
+        ]
+      },
+      {
+        "heading": "Kapan widget diperbarui?",
+        "body": [
+          "Widget menampilkan laporan harian terbaru, dan tanggal di widget adalah tanggal laporan tersebut. GoFollow memeriksa laporan baru saat app dibuka dan di latar belakang jika iOS mengizinkannya. Jika widget tampak belum diperbarui, buka GoFollow."
+        ]
+      },
+      {
+        "heading": "Apakah perubahan kode penawaran memengaruhi App Store Connect?",
+        "body": [
+          "Ya. Saat Anda terhubung, kode yang dibuat di GoFollow juga dibuat di App Store Connect. Kode itu tidak dapat dihapus, hanya dapat dinonaktifkan, dan kode yang sudah dinonaktifkan tidak dapat diaktifkan lagi.",
+          "Mengimpor kode, menandainya sebagai diberikan, ditukarkan, atau hangus, dan menonaktifkan batch yang diimpor hanya mengubah catatan di iPhone Anda. Kode yang ditandai hangus masih bisa ditukarkan."
+        ]
+      },
+      {
+        "heading": "Bisakah saya melihat siapa yang menukarkan kode?",
+        "body": [
+          "Tidak. Apple tidak memberi tahu kode mana yang sudah dipakai, jadi Anda menandainya sendiri sebagai ditukarkan."
+        ]
+      },
+      {
+        "heading": "Bagaimana cara memulihkan, membatalkan, atau meminta pengembalian dana untuk Pro?",
+        "body": [
+          [
+            "**Memulihkan:** buka Pengaturan › GoFollow Pro, lalu ketuk Pulihkan pembelian. Gunakan Akun Apple yang Anda pakai saat membeli Pro.",
+            "**Membatalkan:** di app Pengaturan iPhone, ketuk nama Anda › Langganan › GoFollow. Batalkan paling lambat 24 jam sebelum periode saat ini berakhir.",
+            "**Pengembalian dana:** Apple yang menangani pengembalian dana. Ajukan di halaman [Laporkan Masalah](refund) Apple."
+          ],
+          "Lihat [Syarat Penggunaan](terms) untuk mengetahui apa saja yang termasuk dalam Pro."
+        ]
+      },
+      {
+        "heading": "Bagaimana cara memutuskan koneksi atau menghapus data saya?",
+        "body": [
+          "Buka Pengaturan › App Store Connect › Putuskan koneksi. Tindakan ini menghapus kunci, laporan, dan data widget dari iPhone Anda. Catatan kode dan kode yang diimpor tetap ada, sehingga dapat digunakan jika Anda terhubung kembali.",
+          "Menghapus GoFollow juga menghapus catatan tersebut. Putuskan koneksi sebelum menghapus app, karena iOS dapat tetap menyimpan kunci di rantai kunci. Agar kunci tidak bisa digunakan di mana pun, cabut kunci itu di App Store Connect."
+        ]
+      },
+      {
+        "heading": "Saya pindah ke iPhone baru. Apa yang terjadi dengan data saya?",
+        "body": [
+          "Kunci, laporan, dan catatan kode tidak termasuk dalam cadangan iCloud atau komputer. Di iPhone baru, hubungkan lagi dan laporan akan diunduh ulang. Catatan kode tidak dapat dipindahkan. Dengan Pro, Anda dapat mengekspornya sebagai file CSV untuk disimpan."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Kebijakan Privasi",
+    "description": "Apa yang disimpan GoFollow di iPhone Anda, layanan mana yang dihubunginya, dan cara menghapus data Anda.",
+    "sections": [
+      {
+        "body": [
+          "GoFollow dikembangkan dan dioperasikan oleh Wang Yunzhao (“kami”). Kebijakan ini menjelaskan bagaimana app menangani informasi Anda."
+        ]
+      },
+      {
+        "heading": "Ringkasan",
+        "body": [
+          [
+            "GoFollow tidak memiliki akun, dan kami tidak menjalankan server untuknya. Kami tidak dapat melihat kunci, penjualan, atau catatan kode Anda.",
+            "iPhone Anda mengirim permintaan langsung ke Apple.",
+            "Tidak ada iklan, analitik, pelacakan, atau SDK pihak ketiga."
+          ]
+        ]
+      },
+      {
+        "heading": "Apa yang disimpan di iPhone Anda",
+        "body": [
+          [
+            "**Detail koneksi:** kunci privat .p8, Key ID, Issuer ID, dan nomor vendor Anda. Semuanya hanya disimpan di rantai kunci perangkat ini dan tidak disinkronkan dengan iCloud.",
+            "**Laporan:** laporan penjualan harian hingga satu tahun, daftar app Anda, dan kurs.",
+            "**Catatan kode:** kode yang Anda impor atau berikan, beserta penerima, saluran, catatan, dan status yang Anda masukkan, serta petunjuk penukaran Anda.",
+            "**Pengaturan:** misalnya mata uang, tampilan, kunci app, dan status Pro."
+          ],
+          "Laporan, catatan kode, dan data widget tidak disertakan dalam cadangan iCloud dan komputer. Jika Anda memasukkan nama orang lain, cukup masukkan yang diperlukan."
+        ]
+      },
+      {
+        "heading": "Layanan yang dihubungi GoFollow",
+        "body": [
+          [
+            "**App Store Connect (Apple):** membaca app, laporan penjualan harian, pembelian di app, dan kode penawaran Anda. Layanan ini hanya mengubah sesuatu saat Anda membuat atau menonaktifkan kode. Permintaan ditandatangani dengan token berumur pendek. Kunci privatnya sendiri tidak pernah dikirim.",
+            "**App Store (Apple):** layanan pencarian publik menerima App ID Anda dan mengirimkan ikon, versi, serta penilaian. Pembelian Pro juga dilakukan melalui App Store.",
+            "**ExchangeRate-API:** menyediakan [kurs](rates) dari open.er-api.com. Permintaannya tidak berisi informasi kunci, penjualan, atau app."
+          ],
+          "Seperti koneksi internet lainnya, setiap layanan dapat melihat alamat IP Anda. Apple menangani informasi ini berdasarkan [kebijakan privasinya](apple-privacy) sendiri."
+        ]
+      },
+      {
+        "heading": "Penyegaran di latar belakang",
+        "body": [
+          "Selama Anda terhubung, iOS dapat menjalankan GoFollow sebentar di latar belakang untuk meminta laporan harian baru dari Apple dan memperbarui kurs. Anda dapat mematikannya di app Pengaturan iPhone, di Umum › Penyegaran App di Latar Belakang."
+        ]
+      },
+      {
+        "heading": "Widget",
+        "body": [
+          "GoFollow menyimpan ringkasan kecil di iPhone Anda untuk widget: nama dan ID app, mata uang, serta penjualan, pesanan, dan pengembalian dana hingga 14 hari. Ringkasan ini tidak pernah berisi kunci Anda. Widget dapat terlihat di Layar Utama dan Layar Terkunci. Anda dapat menyembunyikan jumlah uang di pengaturan GoFollow."
+        ]
+      },
+      {
+        "heading": "Kunci app, menyalin, dan berbagi",
+        "body": [
+          "Jika Anda menyalakan kunci app, iOS memeriksa wajah, sidik jari, atau kode sandi Anda dan hanya memberi tahu GoFollow apakah cocok. Kode dan file CSV hanya keluar dari app saat Anda menyalin atau membagikannya, dan menuju ke tempat yang Anda pilih."
+        ]
+      },
+      {
+        "heading": "Menghapus data Anda",
+        "body": [
+          [
+            "**Memutuskan koneksi** di GoFollow menghapus kunci, laporan, dan ringkasan widget. Catatan kode, kode yang diimpor, dan pengaturan tetap ada di iPhone Anda.",
+            "**Menghapus app** akan menghapus semuanya kecuali kunci, yang dapat tetap disimpan iOS di rantai kunci. GoFollow menghapusnya saat pertama kali dibuka setelah diinstal ulang. Untuk langsung menghapusnya, putuskan koneksi sebelum menghapus app.",
+            "**Mencabut kunci** di App Store Connect menghentikan semua akses dengan kunci tersebut."
+          ],
+          "Kami tidak memiliki salinan data Anda dan tidak dapat memulihkannya."
+        ]
+      },
+      {
+        "heading": "Situs web ini dan email",
+        "body": [
+          "Halaman ini tidak menggunakan cookie dan tidak memuat apa pun dari situs lain. Halaman dihosting di GitHub Pages, dan GitHub dapat mencatat alamat IP Anda berdasarkan [pernyataan privasinya](github-privacy). Jika Anda mengirim email kepada kami, alamat dan pesan Anda hanya kami gunakan untuk membalas."
+        ]
+      },
+      {
+        "heading": "Anak-anak",
+        "body": [
+          "GoFollow adalah alat untuk pengembang app dan tidak ditujukan untuk anak-anak."
+        ]
+      },
+      {
+        "heading": "Perubahan",
+        "body": [
+          "Jika kebijakan ini berubah, kami akan memperbarui halaman ini beserta tanggalnya. Jika versi mendatang perlu mengirim informasi Anda kepada kami, kami akan meminta persetujuan Anda terlebih dahulu."
+        ]
+      },
+      {
+        "heading": "Hubungi kami",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Syarat Penggunaan",
+    "description": "Syarat penggunaan GoFollow, apa saja yang termasuk dalam Pro, perpanjangan otomatis, pembatalan, dan pengembalian dana.",
+    "sections": [
+      {
+        "body": [
+          "Syarat ini berlaku antara Anda dan Wang Yunzhao (“kami”), operator GoFollow. Syarat ini melengkapi [Perjanjian Lisensi Pengguna Akhir Standar](eula) Apple yang berlaku untuk app ini. Jika keduanya bertentangan, perjanjian Apple yang berlaku."
+        ]
+      },
+      {
+        "heading": "1. Menggunakan GoFollow",
+        "body": [
+          [
+            "Hubungkan hanya akun yang boleh Anda gunakan, dan patuhi perjanjian Anda dengan Apple.",
+            "Jaga keamanan kunci privat Anda. Cabut kunci itu di App Store Connect jika Anda merasa orang lain memilikinya.",
+            "Kode yang Anda buat atau nonaktifkan saat terhubung langsung mengubah akun App Store Connect Anda. Periksa kembali sebelum mengonfirmasi.",
+            "Anda bertanggung jawab atas kode yang Anda berikan dan informasi penerima yang Anda masukkan."
+          ]
+        ]
+      },
+      {
+        "heading": "2. Tentang angka-angka",
+        "body": [
+          "Angka berasal dari laporan penjualan harian Apple, yang umumnya diterbitkan keesokan harinya dan bisa terlambat, tidak lengkap, atau dikoreksi. Penjualan adalah harga yang dibayar pelanggan, sebelum pajak dan komisi Apple, dan jumlah hasil konversi bersifat perkiraan. Angka ini hanya untuk referensi, bukan untuk pembukuan atau pajak."
+        ]
+      },
+      {
+        "heading": "3. Versi gratis dan Pro",
+        "body": [
+          "Versi gratis mencakup:",
+          [
+            "Rangkuman dan laporan untuk satu app dalam satu waktu, untuk hari terbaru dan 7 hari",
+            "Mengimpor kode, dan 5 catatan pemberian terbaru Anda",
+            "Widget dan kunci app"
+          ],
+          "Pro menambahkan:",
+          [
+            "Semua app sekaligus, dan halaman detail untuk setiap app",
+            "Laporan untuk 30 hari dan 1 tahun",
+            "Membuat, menyalin, dan memberikan kode",
+            "Semua catatan pemberian, dan ekspor CSV"
+          ]
+        ]
+      },
+      {
+        "heading": "4. Paket dan perpanjangan otomatis",
+        "body": [
+          "Pro tersedia sebagai langganan bulanan, per 3 bulan, atau tahunan, atau sebagai pembelian seumur hidup dengan satu kali bayar. Harganya adalah yang ditampilkan di app dan di konfirmasi pembayaran Apple.",
+          "**Langganan diperpanjang secara otomatis.** Apple menagih Akun Apple Anda saat Anda mengonfirmasi pembelian, dan lagi dalam 24 jam sebelum setiap periode berakhir, kecuali Anda membatalkan paling lambat 24 jam sebelum periode berakhir.",
+          "Jika Anda beralih ke langganan lain, langganan itu dimulai saat periode saat ini berakhir."
+        ]
+      },
+      {
+        "heading": "5. Membatalkan",
+        "body": [
+          "Anda dapat membatalkan kapan saja: di app Pengaturan iPhone, ketuk nama Anda › Langganan › GoFollow. Atau di GoFollow, buka Pengaturan › GoFollow Pro › Kelola langganan. Pro tetap aktif hingga akhir periode yang sudah Anda bayar."
+        ]
+      },
+      {
+        "heading": "6. Seumur hidup",
+        "body": [
+          "Seumur hidup adalah pembelian satu kali yang tidak diperpanjang. Paket ini mencakup fitur Pro selama GoFollow tersedia. **Paket ini tidak membatalkan langganan yang aktif.** Batalkan sendiri langganan itu agar tidak ditagih lagi."
+        ]
+      },
+      {
+        "heading": "7. Pengembalian dana",
+        "body": [
+          "Apple menangani pembayaran dan pengembalian dana. Ajukan pengembalian dana di halaman [Laporkan Masalah](refund) Apple. Pro berakhir setelah pengembalian dana disetujui."
+        ]
+      },
+      {
+        "heading": "8. Saat Pro berakhir",
+        "body": [
+          "Batasan versi gratis berlaku kembali. Laporan, kode, dan catatan Anda tidak dihapus. Catatan yang lebih lama terkunci hingga Anda memiliki Pro lagi."
+        ]
+      },
+      {
+        "heading": "9. Ketersediaan dan tanggung jawab",
+        "body": [
+          "GoFollow bergantung pada layanan dari Apple dan pihak lain yang dapat berubah atau berhenti. Kami berupaya menjaganya tetap andal, tetapi tidak dapat menjanjikan bahwa GoFollow selalu tersedia atau bebas dari kesalahan. Kami tidak memiliki salinan data Anda dan tidak dapat memulihkannya. Ketentuan ini tidak membatasi hak Anda menurut hukum."
+        ]
+      },
+      {
+        "heading": "10. Perubahan",
+        "body": [
+          "Jika syarat ini berubah, kami akan memperbarui halaman ini beserta tanggalnya. Lihat juga [Kebijakan Privasi](privacy)."
+        ]
+      },
+      {
+        "heading": "Hubungi kami",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  }
+}

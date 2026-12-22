@@ -1,0 +1,295 @@
+{
+  "lang": "en",
+  "app": "GoFollow",
+  "common": {
+    "nav_label": "Pages",
+    "languages_label": "Languages",
+    "updated": "Last updated: {date}",
+    "translation_note": "This translation is provided for convenience. If it differs from the Simplified Chinese version, the Simplified Chinese version prevails.",
+    "operator": "Operator:",
+    "email": "Email:",
+    "reply": "We reply within 15 business days.",
+    "footer": "GoFollow is an independent app. It is not affiliated with or endorsed by Apple. App Store and App Store Connect are trademarks of Apple Inc."
+  },
+  "support": {
+    "title": "Help & Contact",
+    "description": "Help with GoFollow: connecting App Store Connect, daily reports, offer codes, widgets and Pro.",
+    "sections": [
+      {
+        "heading": "Contact us",
+        "body": [
+          "{contact}",
+          "Please never send us your .p8 private key. We don’t need it to help you."
+        ]
+      },
+      {
+        "heading": "How do I connect App Store Connect?",
+        "body": [
+          "You need a team API key (a .p8 file), its Key ID, the Issuer ID and your vendor number. In GoFollow, open Settings › App Store Connect for an illustrated guide to finding all four.",
+          "A key with the Admin role works with every feature. Individual keys can’t read sales reports. Apple lets you download a private key only once, so keep the file somewhere safe."
+        ]
+      },
+      {
+        "heading": "Why can’t I see today’s sales?",
+        "body": [
+          "GoFollow reads Apple’s daily sales reports. Apple publishes each report the following day, generally by 8 a.m. Pacific Time, and sometimes later. Days also follow Pacific Time, so a report date can differ from your local date."
+        ]
+      },
+      {
+        "heading": "Why don’t the amounts match my payments from Apple?",
+        "body": [
+          "GoFollow shows what customers paid, before taxes and Apple’s commission. Amounts in other currencies, including those from past days, are converted at the latest exchange rate. Use Apple’s financial reports for accounting."
+        ]
+      },
+      {
+        "heading": "Sales or offer codes don’t load. What should I check?",
+        "body": [
+          [
+            "The key has the Admin role and hasn’t been revoked.",
+            "The vendor number matches the one in Payments and Financial Reports in App Store Connect.",
+            "Your iPhone is online and its date and time are set automatically."
+          ],
+          "Then pull down to refresh. The first download of a full year of reports takes a while."
+        ]
+      },
+      {
+        "heading": "Why are there sections I don’t see after connecting?",
+        "body": [
+          "Before you connect, GoFollow shows demo data. Today’s estimate, the activity feed, items to handle, category ranking, active subscriptions and MRR appear only in the demo data."
+        ]
+      },
+      {
+        "heading": "When do the widgets update?",
+        "body": [
+          "Widgets show the latest daily report, and the date on them is the date of that report. GoFollow checks for new reports while it is open and in the background when iOS allows it. If a widget looks out of date, open GoFollow."
+        ]
+      },
+      {
+        "heading": "Do offer code changes affect App Store Connect?",
+        "body": [
+          "Yes. When you are connected, creating codes in GoFollow creates them in App Store Connect. They can’t be deleted, only deactivated, and a deactivated code can’t be turned back on.",
+          "Importing codes, marking them as issued, redeemed or void, and deactivating an imported batch only change records on your iPhone. A code marked as void can still be redeemed."
+        ]
+      },
+      {
+        "heading": "Can I see who redeemed a code?",
+        "body": [
+          "No. Apple doesn’t say which codes were used, so you mark them as redeemed yourself."
+        ]
+      },
+      {
+        "heading": "How do I restore, cancel or get a refund for Pro?",
+        "body": [
+          [
+            "**Restore:** open Settings › GoFollow Pro, then tap Restore purchases. Use the Apple Account you bought Pro with.",
+            "**Cancel:** in the iPhone Settings app, tap your name › Subscriptions › GoFollow. Cancel at least 24 hours before the current period ends.",
+            "**Refund:** Apple handles refunds. Ask on Apple’s [Report a Problem](refund) page."
+          ],
+          "See the [Terms of Use](terms) for what Pro includes."
+        ]
+      },
+      {
+        "heading": "How do I disconnect or delete my data?",
+        "body": [
+          "Open Settings › App Store Connect › Disconnect this account. This deletes the key, the reports and the widget data from your iPhone. Your code records and imported codes stay, so you can use them if you reconnect.",
+          "Deleting GoFollow also removes those records. Disconnect before you delete the app, because iOS can keep the key in the keychain. To make a key unusable everywhere, revoke it in App Store Connect."
+        ]
+      },
+      {
+        "heading": "I’m moving to a new iPhone. What happens to my data?",
+        "body": [
+          "The key, reports and code records aren’t included in iCloud or computer backups. On the new iPhone, connect again and the reports are downloaded again. Code records can’t be moved. With Pro, you can export them as a CSV file to keep a copy."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "description": "What GoFollow stores on your iPhone, which services it contacts and how to delete your data.",
+    "sections": [
+      {
+        "body": [
+          "GoFollow is developed and operated by Wang Yunzhao (“we”). This policy explains how the app handles your information."
+        ]
+      },
+      {
+        "heading": "Summary",
+        "body": [
+          [
+            "GoFollow has no accounts, and we run no server for it. We can’t see your key, your sales or your code records.",
+            "Your iPhone sends its requests straight to Apple.",
+            "There are no ads, analytics, tracking or third-party SDKs."
+          ]
+        ]
+      },
+      {
+        "heading": "What is stored on your iPhone",
+        "body": [
+          [
+            "**Connection details:** your .p8 private key, Key ID, Issuer ID and vendor number. They are kept only in this device’s keychain and don’t sync with iCloud.",
+            "**Reports:** up to a year of daily sales reports, your app list and exchange rates.",
+            "**Code records:** codes you import or issue, with the recipient, channel, note and status you enter, and your redemption instructions.",
+            "**Settings:** for example your currency, appearance, app lock and Pro status."
+          ],
+          "Reports, code records and widget data are left out of iCloud and computer backups. If you enter names of other people, keep to what you need."
+        ]
+      },
+      {
+        "heading": "Services GoFollow contacts",
+        "body": [
+          [
+            "**App Store Connect (Apple):** reads your apps, daily sales reports, in-app purchases and offer codes. It changes something only when you create or deactivate codes. Requests are signed with a short-lived token. The private key itself is never sent.",
+            "**App Store (Apple):** a public lookup receives your App IDs and returns icons, versions and ratings. Purchases of Pro also go through the App Store.",
+            "**ExchangeRate-API:** provides [exchange rates](rates) from open.er-api.com. The request contains no key, sales or app information."
+          ],
+          "As with any internet connection, each service sees your IP address. Apple handles this information under its own [privacy policy](apple-privacy)."
+        ]
+      },
+      {
+        "heading": "Background refresh",
+        "body": [
+          "While you are connected, iOS may briefly run GoFollow in the background to ask Apple for new daily reports and to update exchange rates. You can turn this off in the iPhone Settings app under General › Background App Refresh."
+        ]
+      },
+      {
+        "heading": "Widgets",
+        "body": [
+          "GoFollow saves a small summary on your iPhone for its widgets: app names and IDs, currency, and up to 14 days of sales, orders and refunds. It never contains your key. Widgets can be seen on the Home Screen and Lock Screen. You can hide amounts in GoFollow’s settings."
+        ]
+      },
+      {
+        "heading": "App lock, copying and sharing",
+        "body": [
+          "If you turn on the app lock, iOS checks your face, fingerprint or passcode and only tells GoFollow whether it matched. Codes and CSV files leave the app only when you copy or share them, and go where you choose."
+        ]
+      },
+      {
+        "heading": "Deleting your data",
+        "body": [
+          [
+            "**Disconnect** in GoFollow deletes the key, reports and widget summary. Code records, imported codes and settings stay on your iPhone.",
+            "**Deleting the app** removes everything except the key, which iOS can keep in the keychain. GoFollow erases it the first time it opens after being reinstalled. To remove it right away, disconnect before you delete the app.",
+            "**Revoking the key** in App Store Connect stops all access with it."
+          ],
+          "We have no copy of your data and can’t recover it."
+        ]
+      },
+      {
+        "heading": "This website and email",
+        "body": [
+          "These pages set no cookies and load nothing from other sites. They are hosted on GitHub Pages, and GitHub may log your IP address under its [privacy statement](github-privacy). If you email us, we use your address and message only to reply."
+        ]
+      },
+      {
+        "heading": "Children",
+        "body": [
+          "GoFollow is a tool for app developers and isn’t directed at children."
+        ]
+      },
+      {
+        "heading": "Changes",
+        "body": [
+          "If this policy changes, we will update this page and its date. If a future version needs to send your information to us, we will ask for your consent first."
+        ]
+      },
+      {
+        "heading": "Contact us",
+        "body": ["{contact}"]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of Use",
+    "description": "Terms for using GoFollow, what Pro includes, automatic renewal, cancellation and refunds.",
+    "sections": [
+      {
+        "body": [
+          "These terms are between you and Wang Yunzhao (“we”), the operator of GoFollow. They add to Apple’s [Standard End User License Agreement](eula), which applies to the app. If the two conflict, Apple’s agreement prevails."
+        ]
+      },
+      {
+        "heading": "1. Using GoFollow",
+        "body": [
+          [
+            "Connect only accounts you are allowed to use, and follow your agreements with Apple.",
+            "Keep your private key safe. Revoke it in App Store Connect if you think someone else has it.",
+            "Codes you create or deactivate while connected change your App Store Connect account right away. Check them before you confirm.",
+            "You are responsible for the codes you give out and for the information about recipients you enter."
+          ]
+        ]
+      },
+      {
+        "heading": "2. About the figures",
+        "body": [
+          "Figures come from Apple’s daily sales reports, which are generally published the following day and can be late, incomplete or corrected. Sales are the prices customers paid, before taxes and Apple’s commission, and converted amounts are approximate. They are for reference, not for accounting or tax."
+        ]
+      },
+      {
+        "heading": "3. Free version and Pro",
+        "body": [
+          "The free version includes:",
+          [
+            "Summary and reports for one app at a time, for the latest day and 7 days",
+            "Importing codes, and your 5 most recent issue records",
+            "Widgets and the app lock"
+          ],
+          "Pro adds:",
+          [
+            "All apps together, and a detail page for each app",
+            "Reports for 30 days and 1 year",
+            "Creating, copying and issuing codes",
+            "All issue records, and CSV export"
+          ]
+        ]
+      },
+      {
+        "heading": "4. Plans and automatic renewal",
+        "body": [
+          "Pro is available as a monthly, quarterly or yearly subscription, or as a one-time lifetime purchase. The price is the one shown in the app and in Apple’s payment confirmation.",
+          "**Subscriptions renew automatically.** Apple charges your Apple Account when you confirm the purchase, and again within 24 hours before each period ends, unless you cancel at least 24 hours before then.",
+          "If you switch to another subscription, it starts when the current period ends."
+        ]
+      },
+      {
+        "heading": "5. Canceling",
+        "body": [
+          "You can cancel at any time: in the iPhone Settings app, tap your name › Subscriptions › GoFollow. Or in GoFollow, open Settings › GoFollow Pro › Manage subscription. Pro stays active until the end of the period you paid for."
+        ]
+      },
+      {
+        "heading": "6. Lifetime",
+        "body": [
+          "Lifetime is a one-time purchase that doesn’t renew. It covers the Pro features for as long as GoFollow is offered. **It doesn’t cancel an active subscription.** Cancel that yourself to avoid further charges."
+        ]
+      },
+      {
+        "heading": "7. Refunds",
+        "body": [
+          "Apple handles payments and refunds. Request a refund on Apple’s [Report a Problem](refund) page. Pro ends when a refund is granted."
+        ]
+      },
+      {
+        "heading": "8. When Pro ends",
+        "body": [
+          "The free limits apply again. Your reports, codes and records aren’t deleted. Older records are locked until you have Pro again."
+        ]
+      },
+      {
+        "heading": "9. Availability and liability",
+        "body": [
+          "GoFollow depends on services from Apple and others that can change or stop. We work to keep it reliable, but can’t promise that it is always available or free of errors. We have no copy of your data and can’t recover it. Nothing here limits rights you have under the law."
+        ]
+      },
+      {
+        "heading": "10. Changes",
+        "body": [
+          "If these terms change, we will update this page and its date. See also the [Privacy Policy](privacy)."
+        ]
+      },
+      {
+        "heading": "Contact us",
+        "body": ["{contact}"]
+      }
+    ]
+  }
+}

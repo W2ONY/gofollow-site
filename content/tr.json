@@ -1,0 +1,299 @@
+{
+  "lang": "tr",
+  "app": "GoFollow",
+  "common": {
+    "nav_label": "Sayfalar",
+    "languages_label": "Diller",
+    "updated": "Son güncelleme: {date}",
+    "translation_note": "Bu çeviri kolaylık sağlamak amacıyla sunulmuştur. Basitleştirilmiş Çince sürümden farklılık gösterirse Basitleştirilmiş Çince sürüm geçerlidir.",
+    "operator": "İşleten:",
+    "email": "E-posta:",
+    "reply": "15 iş günü içinde yanıt veririz.",
+    "footer": "GoFollow bağımsız bir uygulamadır. Apple ile bağlantılı değildir ve Apple tarafından onaylanmamıştır. App Store ve App Store Connect, Apple Inc. şirketinin ticari markalarıdır."
+  },
+  "support": {
+    "title": "Yardım ve İletişim",
+    "description": "GoFollow için yardım: App Store Connect’e bağlanma, günlük raporlar, teklif kodları, araç takımları ve Pro.",
+    "sections": [
+      {
+        "heading": "Bize ulaşın",
+        "body": [
+          "{contact}",
+          "Lütfen .p8 özel anahtarınızı bize asla göndermeyin. Size yardımcı olmak için ona ihtiyacımız yok."
+        ]
+      },
+      {
+        "heading": "App Store Connect’e nasıl bağlanırım?",
+        "body": [
+          "Bir ekip API anahtarı (.p8 dosyası), bu anahtarın Key ID’si, Issuer ID ve satıcı numaranız gerekir. Dördünü de nerede bulacağınızı gösteren resimli kılavuz için GoFollow’da Ayarlar › App Store Connect bölümünü açın.",
+          "Admin rolündeki bir anahtar tüm özelliklerle çalışır. Bireysel anahtarlar satış raporlarını okuyamaz. Apple özel anahtarın yalnızca bir kez indirilmesine izin verir; dosyayı güvenli bir yerde saklayın."
+        ]
+      },
+      {
+        "heading": "Bugünün satışlarını neden göremiyorum?",
+        "body": [
+          "GoFollow, Apple’ın günlük satış raporlarını okur. Apple her raporu ertesi gün, genellikle Pasifik Saati ile 08.00’den önce, bazen de daha geç yayımlar. Günler de Pasifik Saati’ne göredir; bu yüzden rapor tarihi bulunduğunuz yerdeki tarihten farklı olabilir."
+        ]
+      },
+      {
+        "heading": "Tutarlar neden Apple’ın bana yaptığı ödemelerle aynı değil?",
+        "body": [
+          "GoFollow, vergiler ve Apple’ın komisyonu düşülmeden önce müşterilerin ödediği tutarları gösterir. Geçmiş günler dahil diğer para birimlerindeki tutarlar en son döviz kuruyla çevrilir. Muhasebe için Apple’ın mali raporlarını kullanın."
+        ]
+      },
+      {
+        "heading": "Satışlar veya teklif kodları yüklenmiyor. Neleri kontrol etmeliyim?",
+        "body": [
+          [
+            "Anahtar Admin rolünde ve iptal edilmemiş.",
+            "Satıcı numarası, App Store Connect’teki Payments and Financial Reports sayfasındakiyle aynı.",
+            "iPhone’unuz çevrimiçi, tarih ve saati otomatik olarak ayarlanıyor."
+          ],
+          "Ardından yenilemek için aşağı çekin. Bir yıllık raporların ilk kez indirilmesi biraz zaman alır."
+        ]
+      },
+      {
+        "heading": "Bağlandıktan sonra neden bazı bölümleri görmüyorum?",
+        "body": [
+          "Siz bağlanmadan önce GoFollow demo verilerini gösterir. Bugünün tahmini, hareketler, yapılacaklar, kategori sıralaması, etkin abonelikler ve MRR yalnızca demo verilerinde yer alır."
+        ]
+      },
+      {
+        "heading": "Araç takımları ne zaman güncellenir?",
+        "body": [
+          "Araç takımları en son günlük raporu gösterir ve üzerlerindeki tarih o raporun tarihidir. GoFollow yeni raporları açıkken ve iOS izin verdiğinde arka planda denetler. Bir araç takımı güncel görünmüyorsa GoFollow’u açın."
+        ]
+      },
+      {
+        "heading": "Teklif kodu değişiklikleri App Store Connect’i etkiler mi?",
+        "body": [
+          "Evet. Bağlıyken GoFollow’da oluşturduğunuz kodlar App Store Connect’te de oluşturulur. Silinemez, yalnızca devre dışı bırakılabilir; devre dışı bırakılan bir kod yeniden etkinleştirilemez.",
+          "Kodları içe aktarmak, verildi, kullanıldı veya geçersiz olarak işaretlemek ve içe aktarılan bir grubu devre dışı bırakmak yalnızca iPhone’unuzdaki kayıtları değiştirir. Geçersiz olarak işaretlenen bir kod hâlâ kullanılabilir."
+        ]
+      },
+      {
+        "heading": "Bir kodu kimin kullandığını görebilir miyim?",
+        "body": [
+          "Hayır. Apple hangi kodların kullanıldığını bildirmez; bu yüzden kullanıldı işaretini siz koyarsınız."
+        ]
+      },
+      {
+        "heading": "Pro’yu nasıl geri yükler, iptal eder veya iadesini alırım?",
+        "body": [
+          [
+            "**Geri yükleme:** Ayarlar › GoFollow Pro bölümünü açın, ardından Alımları geri yükle’ye dokunun. Pro’yu satın aldığınız Apple Hesabı’nı kullanın.",
+            "**İptal:** iPhone’un Ayarlar uygulamasında adınız › Abonelikler › GoFollow’a dokunun. Geçerli dönem bitmeden en az 24 saat önce iptal edin.",
+            "**İade:** İadelerle Apple ilgilenir. Talebinizi Apple’ın [Sorun Bildir](refund) sayfasından iletin."
+          ],
+          "Pro’nun neleri içerdiğini [Kullanım Şartları](terms) sayfasında görebilirsiniz."
+        ]
+      },
+      {
+        "heading": "Bağlantıyı nasıl keser veya verilerimi nasıl silerim?",
+        "body": [
+          "Ayarlar › App Store Connect › Bağlantıyı kes bölümünü açın. Bu işlem anahtarı, raporları ve araç takımı verilerini iPhone’unuzdan siler. Kod kayıtlarınız ve içe aktarılan kodlar kalır; yeniden bağlanırsanız onları kullanabilirsiniz.",
+          "GoFollow’u silmek bu kayıtları da siler. iOS anahtarı anahtar zincirinde tutabileceğinden uygulamayı silmeden önce bağlantıyı kesin. Bir anahtarı her yerde kullanılamaz hâle getirmek için App Store Connect’te iptal edin."
+        ]
+      },
+      {
+        "heading": "Yeni bir iPhone’a geçiyorum. Verilerime ne olur?",
+        "body": [
+          "Anahtar, raporlar ve kod kayıtları iCloud veya bilgisayar yedeklerine dahil edilmez. Yeni iPhone’da yeniden bağlanın, raporlar tekrar indirilir. Kod kayıtları taşınamaz. Pro ile bir kopyasını saklamak için bunları CSV dosyası olarak dışa aktarabilirsiniz."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Gizlilik Politikası",
+    "description": "GoFollow’un iPhone’unuzda neleri sakladığı, hangi servislere bağlandığı ve verilerinizi nasıl sileceğiniz.",
+    "sections": [
+      {
+        "body": [
+          "GoFollow, Wang Yunzhao (“biz”) tarafından geliştirilir ve işletilir. Bu politika, uygulamanın bilgilerinizi nasıl işlediğini açıklar."
+        ]
+      },
+      {
+        "heading": "Özet",
+        "body": [
+          [
+            "GoFollow’da hesap yoktur ve uygulama için bir sunucu çalıştırmayız. Anahtarınızı, satışlarınızı veya kod kayıtlarınızı göremeyiz.",
+            "iPhone’unuz isteklerini doğrudan Apple’a gönderir.",
+            "Reklam, analiz, izleme veya üçüncü taraf SDK’ları yoktur."
+          ]
+        ]
+      },
+      {
+        "heading": "iPhone’unuzda neler saklanır",
+        "body": [
+          [
+            "**Bağlantı bilgileri:** .p8 özel anahtarınız, Key ID, Issuer ID ve satıcı numaranız. Yalnızca bu aygıtın anahtar zincirinde tutulur ve iCloud ile eşzamanlanmaz.",
+            "**Raporlar:** bir yıla kadar günlük satış raporu, uygulama listeniz ve döviz kurları.",
+            "**Kod kayıtları:** içe aktardığınız veya verdiğiniz kodlar; girdiğiniz alıcı, kanal, not ve durum; ayrıca kodun nasıl kullanılacağına dair açıklamanız.",
+            "**Ayarlar:** örneğin para biriminiz, görünüş, uygulama kilidi ve Pro durumu."
+          ],
+          "Raporlar, kod kayıtları ve araç takımı verileri iCloud ve bilgisayar yedeklerinin dışında tutulur. Başka kişilerin adlarını girerseniz gerektiği kadarıyla sınırlı tutun."
+        ]
+      },
+      {
+        "heading": "GoFollow’un bağlandığı servisler",
+        "body": [
+          [
+            "**App Store Connect (Apple):** uygulamalarınızı, günlük satış raporlarınızı, uygulama içi satın alımlarınızı ve teklif kodlarınızı okur. Yalnızca siz kod oluşturduğunuzda veya devre dışı bıraktığınızda bir değişiklik yapar. İstekler kısa ömürlü bir jetonla imzalanır. Özel anahtarın kendisi hiçbir zaman gönderilmez.",
+            "**App Store (Apple):** herkese açık bir arama servisi App ID’lerinizi alır; simgeleri, sürümleri ve puanları döndürür. Pro satın alma işlemleri de App Store üzerinden yapılır.",
+            "**ExchangeRate-API:** open.er-api.com adresinden [döviz kurlarını](rates) sağlar. İstek; anahtar, satış veya uygulama bilgisi içermez."
+          ],
+          "Her internet bağlantısında olduğu gibi, her servis IP adresinizi görür. Apple bu bilgileri kendi [gizlilik politikasına](apple-privacy) göre işler."
+        ]
+      },
+      {
+        "heading": "Arka planda yenileme",
+        "body": [
+          "Bağlıyken iOS, Apple’dan yeni günlük raporları istemek ve döviz kurlarını güncellemek için GoFollow’u arka planda kısa süreliğine çalıştırabilir. Bunu iPhone’un Ayarlar uygulamasında Genel › Arka Planda Uygulama Yenile bölümünden kapatabilirsiniz."
+        ]
+      },
+      {
+        "heading": "Araç takımları",
+        "body": [
+          "GoFollow, araç takımları için iPhone’unuza küçük bir özet kaydeder: uygulama adları ve kimlikleri, para birimi ve 14 güne kadar satış, sipariş ve iadeler. Bu özet anahtarınızı hiçbir zaman içermez. Araç takımları Ana Ekran’da ve Kilitli Ekran’da görülebilir. Tutarları GoFollow’un ayarlarından gizleyebilirsiniz."
+        ]
+      },
+      {
+        "heading": "Uygulama kilidi, kopyalama ve paylaşma",
+        "body": [
+          "Uygulama kilidini açarsanız iOS yüzünüzü, parmak izinizi veya parolanızı denetler ve GoFollow’a yalnızca eşleşip eşleşmediğini bildirir. Kodlar ve CSV dosyaları yalnızca siz kopyaladığınızda veya paylaştığınızda uygulamadan çıkar ve seçtiğiniz yere gider."
+        ]
+      },
+      {
+        "heading": "Verilerinizi silme",
+        "body": [
+          [
+            "GoFollow’da **bağlantıyı kesmek** anahtarı, raporları ve araç takımı özetini siler. Kod kayıtları, içe aktarılan kodlar ve ayarlar iPhone’unuzda kalır.",
+            "**Uygulamayı silmek**, iOS’in anahtar zincirinde tutabileceği anahtar dışında her şeyi siler. GoFollow, yeniden yüklendikten sonra ilk açılışında anahtarı da siler. Anahtarı hemen kaldırmak için uygulamayı silmeden önce bağlantıyı kesin.",
+            "App Store Connect’te **anahtarı iptal etmek**, bu anahtarla yapılan tüm erişimi durdurur."
+          ],
+          "Verilerinizin bir kopyası bizde yoktur ve onları kurtaramayız."
+        ]
+      },
+      {
+        "heading": "Bu web sitesi ve e-posta",
+        "body": [
+          "Bu sayfalar çerez kullanmaz ve başka sitelerden hiçbir şey yüklemez. Sayfalar GitHub Pages’te barındırılır; GitHub, [gizlilik bildirimi](github-privacy) uyarınca IP adresinizi kaydedebilir. Bize e-posta gönderirseniz adresinizi ve mesajınızı yalnızca yanıt vermek için kullanırız."
+        ]
+      },
+      {
+        "heading": "Çocuklar",
+        "body": [
+          "GoFollow, uygulama geliştiricilere yönelik bir araçtır ve çocuklara yönelik değildir."
+        ]
+      },
+      {
+        "heading": "Değişiklikler",
+        "body": [
+          "Bu politika değişirse bu sayfayı ve tarihini güncelleriz. Gelecekteki bir sürümün bilgilerinizi bize göndermesi gerekirse önce onayınızı isteriz."
+        ]
+      },
+      {
+        "heading": "Bize ulaşın",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Kullanım Şartları",
+    "description": "GoFollow’un kullanım şartları, Pro’nun içeriği, otomatik yenileme, iptal ve iadeler.",
+    "sections": [
+      {
+        "body": [
+          "Bu şartlar sizinle GoFollow’u işleten Wang Yunzhao (“biz”) arasındadır. Bu şartlar, uygulama için geçerli olan Apple [Standart Son Kullanıcı Lisans Sözleşmesi](eula) hükümlerine ek niteliğindedir. İkisi çelişirse Apple’ın sözleşmesi geçerlidir."
+        ]
+      },
+      {
+        "heading": "1. GoFollow’u kullanma",
+        "body": [
+          [
+            "Yalnızca kullanma yetkiniz olan hesapları bağlayın ve Apple ile olan sözleşmelerinize uyun.",
+            "Özel anahtarınızı güvende tutun. Başka birinin eline geçtiğini düşünüyorsanız App Store Connect’te iptal edin.",
+            "Bağlıyken oluşturduğunuz veya devre dışı bıraktığınız kodlar App Store Connect hesabınızı hemen değiştirir. Onaylamadan önce kontrol edin.",
+            "Verdiğiniz kodlardan ve alıcılar hakkında girdiğiniz bilgilerden siz sorumlusunuz."
+          ]
+        ]
+      },
+      {
+        "heading": "2. Rakamlar hakkında",
+        "body": [
+          "Rakamlar Apple’ın günlük satış raporlarından gelir. Bu raporlar genellikle ertesi gün yayımlanır; gecikebilir, eksik olabilir veya düzeltilebilir. Satışlar, vergiler ve Apple’ın komisyonu düşülmeden önce müşterilerin ödediği fiyatlardır; çevrilen tutarlar yaklaşıktır. Bu rakamlar bilgi amaçlıdır, muhasebe veya vergi için değildir."
+        ]
+      },
+      {
+        "heading": "3. Ücretsiz sürüm ve Pro",
+        "body": [
+          "Ücretsiz sürüm şunları içerir:",
+          [
+            "Aynı anda tek uygulama için, en son gün ve 7 günlük özet ve raporlar",
+            "Kodları içe aktarma ve verilen kodların en son 5 kaydı",
+            "Araç takımları ve uygulama kilidi"
+          ],
+          "Pro şunları ekler:",
+          [
+            "Tüm uygulamalar bir arada ve her uygulama için ayrıntı sayfası",
+            "30 günlük ve 1 yıllık raporlar",
+            "Kod oluşturma, kopyalama ve verme",
+            "Verilen kodların tüm kayıtları ve CSV olarak dışa aktarma"
+          ]
+        ]
+      },
+      {
+        "heading": "4. Planlar ve otomatik yenileme",
+        "body": [
+          "Pro; aylık, 3 aylık veya yıllık abonelik ya da tek ödemeli ömür boyu satın alma olarak sunulur. Fiyat, uygulamada ve Apple’ın ödeme onayında gösterilen fiyattır.",
+          "**Abonelikler otomatik olarak yenilenir.** Satın almayı onayladığınızda ve dönem bitiminden en az 24 saat önce iptal etmediğiniz sürece her dönemin bitiminden önceki 24 saat içinde Apple, Apple Hesabınızdan ücret alır.",
+          "Başka bir aboneliğe geçerseniz yeni abonelik, geçerli dönem bittiğinde başlar."
+        ]
+      },
+      {
+        "heading": "5. İptal",
+        "body": [
+          "İstediğiniz zaman iptal edebilirsiniz: iPhone’un Ayarlar uygulamasında adınız › Abonelikler › GoFollow’a dokunun. Veya GoFollow’da Ayarlar › GoFollow Pro › Aboneliği yönet bölümünü açın. Pro, ödediğiniz dönemin sonuna kadar etkin kalır."
+        ]
+      },
+      {
+        "heading": "6. Ömür Boyu",
+        "body": [
+          "Ömür Boyu, yenilenmeyen tek seferlik bir satın almadır. GoFollow sunulduğu sürece Pro özelliklerini kapsar. **Etkin bir aboneliği iptal etmez.** Yeniden ücret ödememek için aboneliği kendiniz iptal edin."
+        ]
+      },
+      {
+        "heading": "7. İadeler",
+        "body": [
+          "Ödemeler ve iadelerle Apple ilgilenir. İadeyi Apple’ın [Sorun Bildir](refund) sayfasından isteyin. İade onaylandığında Pro sona erer."
+        ]
+      },
+      {
+        "heading": "8. Pro sona erdiğinde",
+        "body": [
+          "Ücretsiz sürümün sınırları yeniden geçerli olur. Raporlarınız, kodlarınız ve kayıtlarınız silinmez. Eski kayıtlar, yeniden Pro’ya geçene kadar kilitlenir."
+        ]
+      },
+      {
+        "heading": "9. Kullanılabilirlik ve sorumluluk",
+        "body": [
+          "GoFollow, değişebilecek veya durabilecek Apple servislerine ve başka servislere bağlıdır. Güvenilir kalması için çalışırız ancak her zaman kullanılabilir veya hatasız olacağına söz veremeyiz. Verilerinizin bir kopyası bizde yoktur ve onları kurtaramayız. Buradaki hiçbir ifade yasalardan doğan haklarınızı sınırlamaz."
+        ]
+      },
+      {
+        "heading": "10. Değişiklikler",
+        "body": [
+          "Bu şartlar değişirse bu sayfayı ve tarihini güncelleriz. Ayrıca [Gizlilik Politikası](privacy) sayfasına bakın."
+        ]
+      },
+      {
+        "heading": "Bize ulaşın",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  }
+}

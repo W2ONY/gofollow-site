@@ -1,0 +1,299 @@
+{
+  "lang": "es",
+  "app": "GoFollow",
+  "common": {
+    "nav_label": "Páginas",
+    "languages_label": "Idiomas",
+    "updated": "Última actualización: {date}",
+    "translation_note": "Esta traducción se ofrece para tu comodidad. Si difiere de la versión en chino simplificado, prevalece la versión en chino simplificado.",
+    "operator": "Responsable:",
+    "email": "Correo electrónico:",
+    "reply": "Respondemos en un plazo de 15 días hábiles.",
+    "footer": "GoFollow es una app independiente. No está afiliada a Apple ni cuenta con su respaldo. App Store y App Store Connect son marcas comerciales de Apple Inc."
+  },
+  "support": {
+    "title": "Ayuda y contacto",
+    "description": "Ayuda de GoFollow: conexión con App Store Connect, informes diarios, códigos de oferta, widgets y Pro.",
+    "sections": [
+      {
+        "heading": "Contacto",
+        "body": [
+          "{contact}",
+          "No nos envíes nunca tu clave privada .p8. No la necesitamos para ayudarte."
+        ]
+      },
+      {
+        "heading": "¿Cómo conecto App Store Connect?",
+        "body": [
+          "Necesitas una clave de API de equipo (un archivo .p8), su Key ID, el Issuer ID y tu número de proveedor. En GoFollow, abre Ajustes › App Store Connect para ver una guía ilustrada que explica dónde encontrar los cuatro datos.",
+          "Una clave con el rol Admin sirve para todas las funciones. Las claves individuales no pueden leer los informes de ventas. Apple solo permite descargar la clave privada una vez, así que guarda el archivo en un lugar seguro."
+        ]
+      },
+      {
+        "heading": "¿Por qué no veo las ventas de hoy?",
+        "body": [
+          "GoFollow lee los informes diarios de ventas de Apple. Apple publica cada informe al día siguiente, normalmente antes de las 8:00, hora del Pacífico, y a veces más tarde. Los días también siguen la hora del Pacífico, así que la fecha de un informe puede no coincidir con tu fecha local."
+        ]
+      },
+      {
+        "heading": "¿Por qué los importes no coinciden con los pagos que recibo de Apple?",
+        "body": [
+          "GoFollow muestra lo que pagaron los clientes, antes de impuestos y de la comisión de Apple. Los importes en otras monedas, incluidos los de días anteriores, se convierten al último tipo de cambio. Para la contabilidad, usa los informes financieros de Apple."
+        ]
+      },
+      {
+        "heading": "No se cargan las ventas o los códigos de oferta. ¿Qué debo comprobar?",
+        "body": [
+          [
+            "La clave tiene el rol Admin y no se ha revocado.",
+            "El número de proveedor coincide con el que aparece en Payments and Financial Reports (Pagos e informes financieros), en App Store Connect.",
+            "El iPhone tiene conexión a internet y la fecha y la hora se ajustan automáticamente."
+          ],
+          "Después, desliza hacia abajo para actualizar. La primera descarga de un año completo de informes tarda un rato."
+        ]
+      },
+      {
+        "heading": "¿Por qué hay secciones que no veo después de conectarme?",
+        "body": [
+          "Antes de conectarte, GoFollow muestra datos de demostración. La estimación de hoy, la actividad, los pendientes, la posición en la categoría, las suscripciones activas y el MRR solo aparecen en los datos de demostración."
+        ]
+      },
+      {
+        "heading": "¿Cuándo se actualizan los widgets?",
+        "body": [
+          "Los widgets muestran el último informe diario, y su fecha es la de ese informe. GoFollow busca informes nuevos mientras está abierta y, cuando iOS lo permite, en segundo plano. Si un widget parece desactualizado, abre GoFollow."
+        ]
+      },
+      {
+        "heading": "¿Los cambios en los códigos de oferta afectan a App Store Connect?",
+        "body": [
+          "Sí. Cuando estás conectado, los códigos que creas en GoFollow se crean en App Store Connect. No se pueden eliminar, solo desactivar, y un código desactivado no se puede volver a activar.",
+          "Importar códigos, marcarlos como entregados, canjeados o anulados y desactivar un lote importado solo cambia los registros de tu iPhone. Un código marcado como anulado todavía se puede canjear."
+        ]
+      },
+      {
+        "heading": "¿Puedo ver quién ha canjeado un código?",
+        "body": [
+          "No. Apple no indica qué códigos se han usado, así que los marcas tú como canjeados."
+        ]
+      },
+      {
+        "heading": "¿Cómo restauro o cancelo Pro, o pido un reembolso?",
+        "body": [
+          [
+            "**Restaurar:** abre Ajustes › GoFollow Pro y toca “Restaurar compras”. Usa la cuenta de Apple con la que compraste Pro.",
+            "**Cancelar:** en la app Ajustes del iPhone, toca tu nombre › Suscripciones › GoFollow. Cancela al menos 24 horas antes de que termine el periodo en curso.",
+            "**Reembolso:** los reembolsos los gestiona Apple. Solicítalo en la página [Informar de un problema](refund) de Apple."
+          ],
+          "Consulta en las [Condiciones de uso](terms) lo que incluye Pro."
+        ]
+      },
+      {
+        "heading": "¿Cómo me desconecto o elimino mis datos?",
+        "body": [
+          "Abre Ajustes › App Store Connect › Desconectar esta cuenta. Se eliminarán de tu iPhone la clave, los informes y los datos de los widgets. Los registros de códigos y los códigos importados se conservan para que puedas usarlos si vuelves a conectarte.",
+          "Al eliminar GoFollow también se borran esos registros. Desconéctate antes de eliminar la app, porque iOS puede conservar la clave en el llavero. Para que una clave deje de servir en todas partes, revócala en App Store Connect."
+        ]
+      },
+      {
+        "heading": "Voy a cambiar de iPhone. ¿Qué pasa con mis datos?",
+        "body": [
+          "La clave, los informes y los registros de códigos no se incluyen en las copias de seguridad de iCloud ni del ordenador. En el iPhone nuevo, conéctate otra vez y los informes se descargarán de nuevo. Los registros de códigos no se pueden transferir. Con Pro, puedes exportarlos a un archivo CSV para conservar una copia."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Política de privacidad",
+    "description": "Qué guarda GoFollow en tu iPhone, con qué servicios se comunica y cómo eliminar tus datos.",
+    "sections": [
+      {
+        "body": [
+          "Wang Yunzhao (“nosotros”) desarrolla y gestiona GoFollow. Esta política explica cómo trata la app tu información."
+        ]
+      },
+      {
+        "heading": "Resumen",
+        "body": [
+          [
+            "GoFollow no tiene cuentas y no mantenemos ningún servidor para la app. No podemos ver tu clave, tus ventas ni tus registros de códigos.",
+            "Tu iPhone envía las solicitudes directamente a Apple.",
+            "No hay anuncios, análisis de uso, rastreo ni SDK de terceros."
+          ]
+        ]
+      },
+      {
+        "heading": "Qué se guarda en tu iPhone",
+        "body": [
+          [
+            "**Datos de conexión:** tu clave privada .p8, el Key ID, el Issuer ID y el número de proveedor. Se guardan solo en el llavero de este dispositivo y no se sincronizan con iCloud.",
+            "**Informes:** hasta un año de informes diarios de ventas, la lista de tus apps y los tipos de cambio.",
+            "**Registros de códigos:** los códigos que importas o entregas, con el destinatario, el canal, la nota y el estado que indiques, y tus instrucciones de canje.",
+            "**Ajustes:** por ejemplo, la moneda, el aspecto, el bloqueo de la app y el estado de Pro."
+          ],
+          "Los informes, los registros de códigos y los datos de los widgets no se incluyen en las copias de seguridad de iCloud ni del ordenador. Si escribes nombres de otras personas, limítate a lo necesario."
+        ]
+      },
+      {
+        "heading": "Servicios con los que se comunica GoFollow",
+        "body": [
+          [
+            "**App Store Connect (Apple):** lee tus apps, los informes diarios de ventas, las compras dentro de la app y los códigos de oferta. Solo cambia algo cuando creas o desactivas códigos. Las solicitudes se firman con un token de corta duración. La clave privada nunca se envía.",
+            "**App Store (Apple):** una consulta pública recibe los ID de tus apps y devuelve iconos, versiones y valoraciones. Las compras de Pro también pasan por el App Store.",
+            "**ExchangeRate-API:** proporciona los [tipos de cambio](rates) desde open.er-api.com. La solicitud no contiene la clave, las ventas ni información de las apps."
+          ],
+          "Como en cualquier conexión a internet, cada servicio ve tu dirección IP. Apple trata esta información según su propia [política de privacidad](apple-privacy)."
+        ]
+      },
+      {
+        "heading": "Actualización en segundo plano",
+        "body": [
+          "Mientras estés conectado, iOS puede ejecutar GoFollow brevemente en segundo plano para pedir a Apple los nuevos informes diarios y actualizar los tipos de cambio. Puedes desactivarlo en la app Ajustes del iPhone, en General › Actualización en segundo plano."
+        ]
+      },
+      {
+        "heading": "Widgets",
+        "body": [
+          "GoFollow guarda en tu iPhone un pequeño resumen para sus widgets: nombres e ID de las apps, moneda y hasta 14 días de ventas, pedidos y reembolsos. Nunca contiene tu clave. Los widgets pueden verse en la pantalla de inicio y en la pantalla bloqueada. Puedes ocultar los importes en los ajustes de GoFollow."
+        ]
+      },
+      {
+        "heading": "Bloqueo de la app, copia y envío",
+        "body": [
+          "Si activas el bloqueo de la app, iOS comprueba tu cara, tu huella o tu código y solo le dice a GoFollow si coincide. Los códigos y los archivos CSV salen de la app únicamente cuando los copias o los compartes, y van adonde tú elijas."
+        ]
+      },
+      {
+        "heading": "Eliminar tus datos",
+        "body": [
+          [
+            "**Desconectarte** en GoFollow elimina la clave, los informes y el resumen de los widgets. Los registros de códigos, los códigos importados y los ajustes se quedan en tu iPhone.",
+            "**Eliminar la app** borra todo excepto la clave, que iOS puede conservar en el llavero. GoFollow la borra la primera vez que se abre después de reinstalarla. Para eliminarla de inmediato, desconéctate antes de eliminar la app.",
+            "**Revocar la clave** en App Store Connect impide cualquier acceso con ella."
+          ],
+          "No tenemos ninguna copia de tus datos y no podemos recuperarlos."
+        ]
+      },
+      {
+        "heading": "Este sitio web y el correo",
+        "body": [
+          "Estas páginas no usan cookies ni cargan nada de otros sitios. Están alojadas en GitHub Pages, y GitHub puede registrar tu dirección IP según su [declaración de privacidad](github-privacy). Si nos escribes, usamos tu dirección y tu mensaje solo para responderte."
+        ]
+      },
+      {
+        "heading": "Menores",
+        "body": [
+          "GoFollow es una herramienta para desarrolladores de apps y no está dirigida a menores."
+        ]
+      },
+      {
+        "heading": "Cambios",
+        "body": [
+          "Si esta política cambia, actualizaremos esta página y su fecha. Si una versión futura necesita enviarnos tu información, antes te pediremos tu consentimiento."
+        ]
+      },
+      {
+        "heading": "Contacto",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Condiciones de uso",
+    "description": "Condiciones para usar GoFollow, qué incluye Pro, renovación automática, cancelación y reembolsos.",
+    "sections": [
+      {
+        "body": [
+          "Estas condiciones se establecen entre tú y Wang Yunzhao (“nosotros”), responsable de GoFollow. Complementan el [Contrato de licencia de usuario final estándar](eula) de Apple, que se aplica a la app. Si hay contradicciones, prevalece el contrato de Apple."
+        ]
+      },
+      {
+        "heading": "1. Uso de GoFollow",
+        "body": [
+          [
+            "Conecta solo cuentas que tengas permiso para usar y respeta tus acuerdos con Apple.",
+            "Guarda bien tu clave privada. Revócala en App Store Connect si crees que otra persona la tiene.",
+            "Los códigos que creas o desactivas mientras estás conectado modifican de inmediato tu cuenta de App Store Connect. Revísalos antes de confirmar.",
+            "Eres responsable de los códigos que entregas y de la información que introduces sobre los destinatarios."
+          ]
+        ]
+      },
+      {
+        "heading": "2. Sobre las cifras",
+        "body": [
+          "Las cifras proceden de los informes diarios de ventas de Apple, que suelen publicarse al día siguiente y pueden retrasarse, estar incompletos o corregirse. Las ventas son los precios que pagaron los clientes, antes de impuestos y de la comisión de Apple, y los importes convertidos son aproximados. Sirven como referencia, no para la contabilidad ni los impuestos."
+        ]
+      },
+      {
+        "heading": "3. Versión gratuita y Pro",
+        "body": [
+          "La versión gratuita incluye:",
+          [
+            "Resumen e informes de una app cada vez, del último día y de 7 días",
+            "Importación de códigos y tus 5 registros de entrega más recientes",
+            "Widgets y bloqueo de la app"
+          ],
+          "Pro añade:",
+          [
+            "Todas las apps juntas y una página de detalles para cada app",
+            "Informes de 30 días y de 1 año",
+            "Creación, copia y entrega de códigos",
+            "Todos los registros de entrega y exportación a CSV"
+          ]
+        ]
+      },
+      {
+        "heading": "4. Planes y renovación automática",
+        "body": [
+          "Pro está disponible como suscripción mensual, trimestral o anual, o como compra única permanente. El precio es el que se muestra en la app y en la confirmación de pago de Apple.",
+          "**Las suscripciones se renuevan automáticamente.** Apple hace el cargo en tu cuenta de Apple cuando confirmas la compra y, después, en las 24 horas previas al final de cada periodo, a menos que canceles al menos 24 horas antes de que termine.",
+          "Si cambias a otra suscripción, esta empieza cuando termina el periodo en curso."
+        ]
+      },
+      {
+        "heading": "5. Cancelación",
+        "body": [
+          "Puedes cancelar cuando quieras: en la app Ajustes del iPhone, toca tu nombre › Suscripciones › GoFollow. O bien, en GoFollow, abre Ajustes › GoFollow Pro › Gestionar suscripción. Pro sigue activo hasta el final del periodo que has pagado."
+        ]
+      },
+      {
+        "heading": "6. Permanente",
+        "body": [
+          "El plan permanente es una compra única que no se renueva. Incluye las funciones Pro mientras se ofrezca GoFollow. **No cancela una suscripción activa.** Cancélala tú para evitar más cobros."
+        ]
+      },
+      {
+        "heading": "7. Reembolsos",
+        "body": [
+          "Apple gestiona los pagos y los reembolsos. Solicita un reembolso en la página [Informar de un problema](refund) de Apple. Pro termina cuando se concede el reembolso."
+        ]
+      },
+      {
+        "heading": "8. Cuando termina Pro",
+        "body": [
+          "Vuelven a aplicarse los límites de la versión gratuita. Tus informes, códigos y registros no se eliminan. Los registros más antiguos quedan bloqueados hasta que vuelvas a tener Pro."
+        ]
+      },
+      {
+        "heading": "9. Disponibilidad y responsabilidad",
+        "body": [
+          "GoFollow depende de servicios de Apple y de terceros que pueden cambiar o dejar de funcionar. Trabajamos para que sea fiable, pero no podemos garantizar que esté siempre disponible ni libre de errores. No tenemos ninguna copia de tus datos y no podemos recuperarlos. Nada de lo aquí expuesto limita los derechos que te concede la ley."
+        ]
+      },
+      {
+        "heading": "10. Cambios",
+        "body": [
+          "Si estas condiciones cambian, actualizaremos esta página y su fecha. Consulta también la [Política de privacidad](privacy)."
+        ]
+      },
+      {
+        "heading": "Contacto",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  }
+}

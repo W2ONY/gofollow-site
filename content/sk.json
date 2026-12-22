@@ -1,0 +1,299 @@
+{
+  "lang": "sk",
+  "app": "GoFollow",
+  "common": {
+    "nav_label": "Stránky",
+    "languages_label": "Jazyky",
+    "updated": "Naposledy aktualizované: {date}",
+    "translation_note": "Tento preklad slúži len ako pomôcka. Ak sa líši od verzie v zjednodušenej čínštine, platí verzia v zjednodušenej čínštine.",
+    "operator": "Prevádzkovateľ:",
+    "email": "E-mail:",
+    "reply": "Odpovedáme do 15 pracovných dní.",
+    "footer": "GoFollow je nezávislá apka. Nie je prepojená so spoločnosťou Apple ani ňou podporovaná. App Store a App Store Connect sú ochranné známky spoločnosti Apple Inc."
+  },
+  "support": {
+    "title": "Pomoc a kontakt",
+    "description": "Pomoc s GoFollow: pripojenie App Store Connect, denné reporty, kódy ponúk, widgety a Pro.",
+    "sections": [
+      {
+        "heading": "Kontaktujte nás",
+        "body": [
+          "{contact}",
+          "Nikdy nám neposielajte svoj súkromný kľúč .p8. Na to, aby sme vám pomohli, ho nepotrebujeme."
+        ]
+      },
+      {
+        "heading": "Ako pripojím App Store Connect?",
+        "body": [
+          "Potrebujete tímový API kľúč (súbor .p8), jeho Key ID, Issuer ID a číslo dodávateľa. V GoFollow otvorte Nastavenia › App Store Connect, kde vám obrázkový návod ukáže, ako nájsť všetky štyri údaje.",
+          "Kľúč s rolou Admin funguje so všetkými funkciami. Individuálne kľúče nedokážu čítať reporty predaja. Apple umožňuje stiahnuť súkromný kľúč len raz, preto súbor uschovajte na bezpečnom mieste."
+        ]
+      },
+      {
+        "heading": "Prečo nevidím dnešný predaj?",
+        "body": [
+          "GoFollow číta denné reporty predaja od Apple. Apple zverejňuje každý report nasledujúci deň, zvyčajne do 8:00 tichomorského času, niekedy aj neskôr. Aj dni sa riadia tichomorským časom, takže dátum reportu sa môže líšiť od vášho miestneho dátumu."
+        ]
+      },
+      {
+        "heading": "Prečo sa sumy nezhodujú s platbami od Apple?",
+        "body": [
+          "GoFollow zobrazuje, koľko zaplatili zákazníci, pred odpočítaním daní a provízie Apple. Sumy v iných menách vrátane tých z minulých dní sa prepočítavajú podľa najnovšieho kurzu. Na účtovníctvo používajte finančné reporty od Apple."
+        ]
+      },
+      {
+        "heading": "Predaj alebo kódy ponúk sa nenačítavajú. Čo mám skontrolovať?",
+        "body": [
+          [
+            "Kľúč má rolu Admin a nebol zrušený.",
+            "Číslo dodávateľa sa zhoduje s číslom v časti Payments and Financial Reports v App Store Connect.",
+            "iPhone je online a dátum a čas má nastavené automaticky."
+          ],
+          "Potom údaje obnovte potiahnutím nadol. Prvé stiahnutie reportov za celý rok chvíľu trvá."
+        ]
+      },
+      {
+        "heading": "Prečo po pripojení nevidím niektoré časti?",
+        "body": [
+          "Pred pripojením GoFollow zobrazuje ukážkové údaje. Dnešný odhad, prehľad aktivity, položky na vybavenie, poradie v kategórii, aktívne predplatné a MRR sa zobrazujú len v ukážkových údajoch."
+        ]
+      },
+      {
+        "heading": "Kedy sa widgety aktualizujú?",
+        "body": [
+          "Widgety zobrazujú najnovší denný report a dátum na nich je dátum tohto reportu. GoFollow hľadá nové reporty, kým je otvorený, a na pozadí vtedy, keď to iOS povolí. Ak widget vyzerá neaktuálne, otvorte GoFollow."
+        ]
+      },
+      {
+        "heading": "Ovplyvnia zmeny kódov ponúk App Store Connect?",
+        "body": [
+          "Áno. Keď ste pripojení, kódy vytvorené v GoFollow sa vytvoria v App Store Connect. Nedajú sa vymazať, len deaktivovať, a deaktivovaný kód sa už nedá znova zapnúť.",
+          "Import kódov, ich označenie za vydané, uplatnené alebo zneplatnené a deaktivácia importovanej dávky menia len záznamy na vašom iPhone. Kód označený ako zneplatnený sa stále dá uplatniť."
+        ]
+      },
+      {
+        "heading": "Uvidím, kto kód uplatnil?",
+        "body": [
+          "Nie. Apple neoznamuje, ktoré kódy boli použité, preto ich ako uplatnené označujete sami."
+        ]
+      },
+      {
+        "heading": "Ako obnovím alebo zruším Pro, prípadne získam späť peniaze?",
+        "body": [
+          [
+            "**Obnovenie:** otvorte Nastavenia › GoFollow Pro a klepnite na „Obnoviť nákupy“. Použite účet Apple, cez ktorý ste Pro kúpili.",
+            "**Zrušenie:** v apke Nastavenia na iPhone klepnite na svoje meno › Predplatné › GoFollow. Zrušte ho najneskôr 24 hodín pred koncom aktuálneho obdobia.",
+            "**Vrátenie peňazí:** vybavuje ho Apple. Požiadajte oň na stránke Apple [Nahlásiť problém](refund)."
+          ],
+          "Čo Pro obsahuje, nájdete v [Podmienkach používania](terms)."
+        ]
+      },
+      {
+        "heading": "Ako sa odpojím alebo vymažem svoje údaje?",
+        "body": [
+          "Otvorte Nastavenia › App Store Connect › „Odpojiť tento účet“. Z iPhone sa tým vymaže kľúč, reporty a údaje widgetov. Záznamy o kódoch a importované kódy zostanú, takže ich môžete po opätovnom pripojení ďalej používať.",
+          "Vymazaním GoFollow odstránite aj tieto záznamy. Pred vymazaním apky sa odpojte, pretože iOS môže kľúč ponechať v kľúčenke. Ak má kľúč prestať fungovať všade, zrušte ho v App Store Connect."
+        ]
+      },
+      {
+        "heading": "Prechádzam na nový iPhone. Čo bude s mojimi údajmi?",
+        "body": [
+          "Kľúč, reporty a záznamy o kódoch nie sú súčasťou záloh na iCloude ani v počítači. Na novom iPhone sa znova pripojte a reporty sa stiahnu znova. Záznamy o kódoch sa preniesť nedajú. S Pro ich môžete exportovať ako súbor CSV a nechať si kópiu."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Zásady ochrany osobných údajov",
+    "description": "Čo GoFollow ukladá na váš iPhone, ktoré služby kontaktuje a ako vymažete svoje údaje.",
+    "sections": [
+      {
+        "body": [
+          "GoFollow vyvíja a prevádzkuje Wang Yunzhao („my“). Tieto zásady vysvetľujú, ako apka zaobchádza s vašimi údajmi."
+        ]
+      },
+      {
+        "heading": "Zhrnutie",
+        "body": [
+          [
+            "GoFollow nemá používateľské účty a neprevádzkujeme preň žiadny server. Váš kľúč, predaj ani záznamy o kódoch nevidíme.",
+            "Váš iPhone posiela požiadavky priamo spoločnosti Apple.",
+            "Nie sú tu žiadne reklamy, analytika, sledovanie ani SDK tretích strán."
+          ]
+        ]
+      },
+      {
+        "heading": "Čo sa ukladá na vašom iPhone",
+        "body": [
+          [
+            "**Údaje na pripojenie:** váš súkromný kľúč .p8, Key ID, Issuer ID a číslo dodávateľa. Sú uložené len v kľúčenke tohto zariadenia a nesynchronizujú sa s iCloudom.",
+            "**Reporty:** denné reporty predaja najviac za jeden rok, zoznam vašich apiek a výmenné kurzy.",
+            "**Záznamy o kódoch:** kódy, ktoré importujete alebo vydáte, spolu s príjemcom, kanálom, poznámkou a stavom, ktoré zadáte, a váš návod na uplatnenie.",
+            "**Nastavenia:** napríklad mena, vzhľad, zámok apky a stav Pro."
+          ],
+          "Reporty, záznamy o kódoch a údaje widgetov nie sú súčasťou záloh na iCloude ani v počítači. Ak zadávate mená iných ľudí, obmedzte sa na to, čo potrebujete."
+        ]
+      },
+      {
+        "heading": "Služby, ktoré GoFollow kontaktuje",
+        "body": [
+          [
+            "**App Store Connect (Apple):** číta vaše apky, denné reporty predaja, nákupy v apkách a kódy ponúk. Niečo mení len vtedy, keď vytvoríte alebo deaktivujete kódy. Požiadavky sa podpisujú krátkodobým tokenom. Samotný súkromný kľúč sa nikdy neodosiela.",
+            "**App Store (Apple):** verejná vyhľadávacia služba dostane ID vašich apiek a vráti ikony, verzie a hodnotenia. Cez App Store prebiehajú aj nákupy Pro.",
+            "**ExchangeRate-API:** poskytuje [výmenné kurzy](rates) z open.er-api.com. Požiadavka neobsahuje kľúč, údaje o predaji ani o apkách."
+          ],
+          "Ako pri každom internetovom spojení, každá služba vidí vašu IP adresu. Apple s týmito údajmi zaobchádza podľa vlastných [zásad ochrany osobných údajov](apple-privacy)."
+        ]
+      },
+      {
+        "heading": "Obnovovanie na pozadí",
+        "body": [
+          "Keď ste pripojení, iOS môže GoFollow nakrátko spustiť na pozadí, aby si od Apple vyžiadal nové denné reporty a aktualizoval výmenné kurzy. Môžete to vypnúť v apke Nastavenia na iPhone v časti Všeobecné › Obnovovanie apiek na pozadí (Background App Refresh)."
+        ]
+      },
+      {
+        "heading": "Widgety",
+        "body": [
+          "GoFollow ukladá na iPhone pre svoje widgety malý súhrn: názvy a ID apiek, menu a predaj, objednávky a vrátenia peňazí najviac za 14 dní. Nikdy neobsahuje váš kľúč. Widgety môžu byť viditeľné na ploche a zamknutej obrazovke. Sumy môžete skryť v nastaveniach GoFollow."
+        ]
+      },
+      {
+        "heading": "Zámok apky, kopírovanie a zdieľanie",
+        "body": [
+          "Ak zapnete zámok apky, iOS overí vašu tvár, odtlačok prsta alebo prístupový kód a GoFollow oznámi len to, či overenie prebehlo úspešne. Kódy a súbory CSV opustia apku len vtedy, keď ich skopírujete alebo zdieľate, a putujú tam, kam určíte."
+        ]
+      },
+      {
+        "heading": "Vymazanie údajov",
+        "body": [
+          [
+            "**Odpojením** v GoFollow vymažete kľúč, reporty a súhrn pre widgety. Záznamy o kódoch, importované kódy a nastavenia zostanú na iPhone.",
+            "**Vymazaním apky** odstránite všetko okrem kľúča, ktorý môže iOS ponechať v kľúčenke. GoFollow ho vymaže pri prvom otvorení po opätovnej inštalácii. Ak ho chcete odstrániť hneď, pred vymazaním apky sa odpojte.",
+            "**Zrušením kľúča** v App Store Connect ukončíte akýkoľvek prístup, ktorý umožňuje."
+          ],
+          "Nemáme žiadnu kópiu vašich údajov a nevieme ich obnoviť."
+        ]
+      },
+      {
+        "heading": "Táto webová stránka a e-mail",
+        "body": [
+          "Tieto stránky neukladajú súbory cookie a nenačítavajú nič z iných stránok. Sú umiestnené na GitHub Pages a GitHub môže zaznamenať vašu IP adresu podľa svojho [vyhlásenia o ochrane súkromia](github-privacy). Ak nám napíšete e-mail, vašu adresu a správu použijeme len na odpoveď."
+        ]
+      },
+      {
+        "heading": "Deti",
+        "body": [
+          "GoFollow je nástroj pre vývojárov apiek a nie je určený deťom."
+        ]
+      },
+      {
+        "heading": "Zmeny",
+        "body": [
+          "Ak sa tieto zásady zmenia, aktualizujeme túto stránku a jej dátum. Ak by nám niektorá budúca verzia potrebovala posielať vaše údaje, najprv vás požiadame o súhlas."
+        ]
+      },
+      {
+        "heading": "Kontaktujte nás",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Podmienky používania",
+    "description": "Podmienky používania GoFollow, čo obsahuje Pro, automatické obnovovanie, zrušenie a vrátenie peňazí.",
+    "sections": [
+      {
+        "body": [
+          "Tieto podmienky platia medzi vami a Wang Yunzhaom („my“), prevádzkovateľom GoFollow. Dopĺňajú [Štandardnú licenčnú zmluvu koncového používateľa](eula) spoločnosti Apple, ktorá sa na apku vzťahuje. Ak si odporujú, prednosť má zmluva Apple."
+        ]
+      },
+      {
+        "heading": "1. Používanie GoFollow",
+        "body": [
+          [
+            "Pripájajte len účty, ktoré smiete používať, a dodržiavajte svoje zmluvy s Apple.",
+            "Svoj súkromný kľúč chráňte. Ak si myslíte, že ho má niekto iný, zrušte ho v App Store Connect.",
+            "Kódy, ktoré počas pripojenia vytvoríte alebo deaktivujete, hneď zmenia váš účet App Store Connect. Pred potvrdením ich skontrolujte.",
+            "Zodpovedáte za kódy, ktoré rozdáte, a za údaje o príjemcoch, ktoré zadáte."
+          ]
+        ]
+      },
+      {
+        "heading": "2. O číslach",
+        "body": [
+          "Čísla pochádzajú z denných reportov predaja od Apple, ktoré zvyčajne vychádzajú nasledujúci deň a môžu meškať, byť neúplné alebo dodatočne opravené. Predaj sú ceny, ktoré zaplatili zákazníci, pred odpočítaním daní a provízie Apple, a prepočítané sumy sú približné. Slúžia na orientáciu, nie na účtovníctvo ani dane."
+        ]
+      },
+      {
+        "heading": "3. Bezplatná verzia a Pro",
+        "body": [
+          "Bezplatná verzia obsahuje:",
+          [
+            "Súhrn a reporty vždy pre jednu apku, za najnovší deň a za 7 dní",
+            "Import kódov a 5 najnovších záznamov o vydaní",
+            "Widgety a zámok apky"
+          ],
+          "Pro pridáva:",
+          [
+            "Všetky apky spolu a stránku s podrobnosťami o každej apke",
+            "Reporty za 30 dní a 1 rok",
+            "Vytváranie, kopírovanie a vydávanie kódov",
+            "Všetky záznamy o vydaní a export do CSV"
+          ]
+        ]
+      },
+      {
+        "heading": "4. Plány a automatické obnovovanie",
+        "body": [
+          "Pro je k dispozícii ako mesačné, štvrťročné alebo ročné predplatné, prípadne ako jednorazový doživotný nákup. Platí cena zobrazená v apke a v potvrdení platby od Apple.",
+          "**Predplatné sa obnovuje automaticky.** Apple zaúčtuje platbu na váš účet Apple pri potvrdení nákupu a potom znova v posledných 24 hodinách pred koncom každého obdobia, ak predplatné nezrušíte najneskôr 24 hodín pred jeho koncom.",
+          "Ak prejdete na iné predplatné, začne sa po skončení aktuálneho obdobia."
+        ]
+      },
+      {
+        "heading": "5. Zrušenie",
+        "body": [
+          "Zrušiť ho môžete kedykoľvek: v apke Nastavenia na iPhone klepnite na svoje meno › Predplatné › GoFollow. Alebo v GoFollow otvorte Nastavenia › GoFollow Pro › „Spravovať predplatné“. Pro zostane aktívne do konca zaplateného obdobia."
+        ]
+      },
+      {
+        "heading": "6. Doživotne",
+        "body": [
+          "Doživotne je jednorazový nákup, ktorý sa neobnovuje. Zahŕňa funkcie Pro po celý čas, kým bude GoFollow v ponuke. **Aktívne predplatné sa ním nezruší.** Zrušte ho sami, aby ste predišli ďalším platbám."
+        ]
+      },
+      {
+        "heading": "7. Vrátenie peňazí",
+        "body": [
+          "Platby a vrátenie peňazí vybavuje Apple. O vrátenie peňazí požiadajte na stránke Apple [Nahlásiť problém](refund). Po schválení vrátenia sa Pro ukončí."
+        ]
+      },
+      {
+        "heading": "8. Keď sa Pro skončí",
+        "body": [
+          "Znova platia obmedzenia bezplatnej verzie. Vaše reporty, kódy a záznamy sa nevymažú. Staršie záznamy zostanú zamknuté, kým nebudete mať znova Pro."
+        ]
+      },
+      {
+        "heading": "9. Dostupnosť a zodpovednosť",
+        "body": [
+          "GoFollow závisí od služieb Apple a ďalších poskytovateľov, ktoré sa môžu zmeniť alebo skončiť. Snažíme sa, aby fungoval spoľahlivo, ale nemôžeme sľúbiť, že bude vždy dostupný alebo bez chýb. Nemáme žiadnu kópiu vašich údajov a nevieme ich obnoviť. Nič v týchto podmienkach neobmedzuje vaše zákonné práva."
+        ]
+      },
+      {
+        "heading": "10. Zmeny",
+        "body": [
+          "Ak sa tieto podmienky zmenia, aktualizujeme túto stránku a jej dátum. Pozrite si aj [Zásady ochrany osobných údajov](privacy)."
+        ]
+      },
+      {
+        "heading": "Kontaktujte nás",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  }
+}

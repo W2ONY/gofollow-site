@@ -1,0 +1,299 @@
+{
+  "lang": "ro",
+  "app": "GoFollow",
+  "common": {
+    "nav_label": "Pagini",
+    "languages_label": "Limbi",
+    "updated": "Ultima actualizare: {date}",
+    "translation_note": "Această traducere este oferită pentru comoditate. Dacă diferă de versiunea în chineză simplificată, prevalează versiunea în chineză simplificată.",
+    "operator": "Operator:",
+    "email": "E-mail:",
+    "reply": "Răspundem în cel mult 15 zile lucrătoare.",
+    "footer": "GoFollow este o aplicație independentă. Nu este afiliată cu Apple și nu este susținută de Apple. App Store și App Store Connect sunt mărci comerciale ale Apple Inc."
+  },
+  "support": {
+    "title": "Ajutor și contact",
+    "description": "Ajutor pentru GoFollow: conectarea App Store Connect, rapoarte zilnice, coduri de ofertă, widgeturi și Pro.",
+    "sections": [
+      {
+        "heading": "Contactați-ne",
+        "body": [
+          "{contact}",
+          "Vă rugăm să nu ne trimiteți niciodată cheia privată .p8. Nu avem nevoie de ea pentru a vă ajuta."
+        ]
+      },
+      {
+        "heading": "Cum conectez App Store Connect?",
+        "body": [
+          "Aveți nevoie de o cheie API de echipă (un fișier .p8), de Key ID-ul ei, de Issuer ID și de numărul de furnizor. În GoFollow, deschideți Configurări › App Store Connect pentru un ghid ilustrat care arată unde se găsesc toate patru.",
+          "O cheie cu rolul Admin funcționează cu toate funcțiile. Cheile individuale nu pot citi rapoartele de vânzări. Apple permite descărcarea unei chei private o singură dată, așa că păstrați fișierul într-un loc sigur."
+        ]
+      },
+      {
+        "heading": "De ce nu văd vânzările de azi?",
+        "body": [
+          "GoFollow citește rapoartele zilnice de vânzări de la Apple. Apple publică fiecare raport a doua zi, în general până la ora 8:00, ora Pacificului, uneori mai târziu. Și zilele urmează ora Pacificului, așa că data unui raport poate diferi de data dvs. locală."
+        ]
+      },
+      {
+        "heading": "De ce nu corespund sumele cu plățile primite de la Apple?",
+        "body": [
+          "GoFollow afișează ce au plătit clienții, înainte de taxe și de comisionul Apple. Sumele în alte monede, inclusiv cele din zilele trecute, sunt convertite la cel mai recent curs de schimb. Pentru contabilitate, folosiți rapoartele financiare de la Apple."
+        ]
+      },
+      {
+        "heading": "Vânzările sau codurile de ofertă nu se încarcă. Ce ar trebui să verific?",
+        "body": [
+          [
+            "Cheia are rolul Admin și nu a fost revocată.",
+            "Numărul de furnizor este același cu cel din Payments and Financial Reports din App Store Connect.",
+            "iPhone-ul este conectat la internet, iar data și ora sunt setate automat."
+          ],
+          "Apoi trageți în jos pentru a reîmprospăta. Prima descărcare a rapoartelor pe un an întreg durează o vreme."
+        ]
+      },
+      {
+        "heading": "De ce unele secțiuni nu mai apar după conectare?",
+        "body": [
+          "Înainte de conectare, GoFollow afișează date demo. Estimarea de azi, fluxul de activitate, elementele de rezolvat, clasamentul în categorie, abonamentele active și MRR apar doar în datele demo."
+        ]
+      },
+      {
+        "heading": "Când se actualizează widgeturile?",
+        "body": [
+          "Widgeturile afișează cel mai recent raport zilnic, iar data din ele este data acelui raport. GoFollow caută rapoarte noi cât timp este deschis și în fundal, atunci când iOS permite. Dacă un widget pare neactualizat, deschideți GoFollow."
+        ]
+      },
+      {
+        "heading": "Modificările codurilor de ofertă afectează App Store Connect?",
+        "body": [
+          "Da. Când sunteți conectat, codurile create în GoFollow sunt create în App Store Connect. Ele nu pot fi șterse, ci doar dezactivate, iar un cod dezactivat nu mai poate fi reactivat.",
+          "Importarea codurilor, marcarea lor ca emise, valorificate sau invalidate și dezactivarea unui lot importat modifică doar evidența de pe iPhone. Un cod marcat ca invalidat poate fi în continuare valorificat."
+        ]
+      },
+      {
+        "heading": "Pot vedea cine a valorificat un cod?",
+        "body": [
+          "Nu. Apple nu comunică ce coduri au fost folosite, așa că le marcați dvs. ca valorificate."
+        ]
+      },
+      {
+        "heading": "Cum restaurez sau anulez Pro și cum cer o rambursare?",
+        "body": [
+          [
+            "**Restaurare:** deschideți Configurări › GoFollow Pro, apoi atingeți „Restaurați achizițiile”. Folosiți contul Apple cu care ați cumpărat Pro.",
+            "**Anulare:** în aplicația Configurări a iPhone-ului, atingeți numele dvs. › Abonamente › GoFollow. Anulați cu cel puțin 24 de ore înainte de sfârșitul perioadei curente.",
+            "**Rambursare:** de rambursări se ocupă Apple. Trimiteți cererea pe pagina Apple [Raportați o problemă](refund)."
+          ],
+          "Consultați [Termenii de utilizare](terms) pentru a afla ce include Pro."
+        ]
+      },
+      {
+        "heading": "Cum mă deconectez sau îmi șterg datele?",
+        "body": [
+          "Deschideți Configurări › App Store Connect › „Deconectați acest cont”. Astfel sunt șterse de pe iPhone cheia, rapoartele și datele pentru widgeturi. Evidența codurilor și codurile importate rămân, ca să le puteți folosi dacă vă reconectați.",
+          "Ștergerea aplicației GoFollow elimină și aceste înregistrări. Deconectați-vă înainte de a șterge aplicația, deoarece iOS poate păstra cheia în portchei. Pentru ca o cheie să nu mai poată fi folosită nicăieri, revocați-o în App Store Connect."
+        ]
+      },
+      {
+        "heading": "Trec la un iPhone nou. Ce se întâmplă cu datele mele?",
+        "body": [
+          "Cheia, rapoartele și evidența codurilor nu sunt incluse în backupurile iCloud sau de pe computer. Conectați-vă din nou pe noul iPhone, iar rapoartele vor fi descărcate din nou. Evidența codurilor nu poate fi transferată. Cu Pro, o puteți exporta ca fișier CSV pentru a păstra o copie."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Politică de confidențialitate",
+    "description": "Ce stochează GoFollow pe iPhone, ce servicii contactează și cum vă ștergeți datele.",
+    "sections": [
+      {
+        "body": [
+          "GoFollow este dezvoltat și operat de Wang Yunzhao („noi”). Această politică explică modul în care aplicația gestionează informațiile dvs."
+        ]
+      },
+      {
+        "heading": "Pe scurt",
+        "body": [
+          [
+            "GoFollow nu are conturi, iar noi nu operăm niciun server pentru aplicație. Nu vă putem vedea cheia, vânzările sau evidența codurilor.",
+            "iPhone-ul trimite solicitările direct la Apple.",
+            "Nu există reclame, statistici de utilizare, urmărire sau SDK-uri de la terți."
+          ]
+        ]
+      },
+      {
+        "heading": "Ce se stochează pe iPhone",
+        "body": [
+          [
+            "**Date de conectare:** cheia privată .p8, Key ID, Issuer ID și numărul de furnizor. Sunt păstrate doar în portcheiul acestui dispozitiv și nu se sincronizează cu iCloud.",
+            "**Rapoarte:** rapoarte zilnice de vânzări pe cel mult un an, lista aplicațiilor și cursurile de schimb.",
+            "**Evidența codurilor:** codurile importate sau emise, cu destinatarul, canalul, nota și starea introduse de dvs., precum și instrucțiunile de valorificare.",
+            "**Configurări:** de exemplu moneda, aspectul, blocarea aplicației și starea Pro."
+          ],
+          "Rapoartele, evidența codurilor și datele pentru widgeturi nu sunt incluse în backupurile iCloud sau de pe computer. Dacă introduceți numele altor persoane, limitați-vă la strictul necesar."
+        ]
+      },
+      {
+        "heading": "Serviciile contactate de GoFollow",
+        "body": [
+          [
+            "**App Store Connect (Apple):** citește aplicațiile, rapoartele zilnice de vânzări, achizițiile in-app și codurile de ofertă. Modifică ceva doar când creați sau dezactivați coduri. Solicitările sunt semnate cu un token de scurtă durată. Cheia privată în sine nu este trimisă niciodată.",
+            "**App Store (Apple):** un serviciu public de căutare primește ID-urile aplicațiilor dvs. și returnează pictograme, versiuni și evaluări. Achizițiile Pro se fac tot prin App Store.",
+            "**ExchangeRate-API:** furnizează [cursuri de schimb](rates) de la open.er-api.com. Solicitarea nu conține cheia, vânzări sau informații despre aplicații."
+          ],
+          "Ca la orice conexiune la internet, fiecare serviciu vă vede adresa IP. Apple gestionează aceste informații conform propriei [politici de confidențialitate](apple-privacy)."
+        ]
+      },
+      {
+        "heading": "Reîmprospătare în fundal",
+        "body": [
+          "Cât timp sunteți conectat, iOS poate rula scurt GoFollow în fundal pentru a cere de la Apple rapoarte zilnice noi și pentru a actualiza cursurile de schimb. Puteți dezactiva acest lucru în aplicația Configurări a iPhone-ului, în General › Reîmprospătare aplicații în fundal (Background App Refresh)."
+        ]
+      },
+      {
+        "heading": "Widgeturi",
+        "body": [
+          "GoFollow salvează pe iPhone un mic rezumat pentru widgeturi: numele și ID-urile aplicațiilor, moneda și vânzările, comenzile și rambursările din cel mult 14 zile. Nu conține niciodată cheia. Widgeturile sunt vizibile pe ecranul principal și pe ecranul de blocare. Puteți ascunde sumele în configurările GoFollow."
+        ]
+      },
+      {
+        "heading": "Blocarea aplicației, copierea și partajarea",
+        "body": [
+          "Dacă activați blocarea aplicației, iOS vă verifică fața, amprenta sau codul de acces și îi comunică aplicației GoFollow doar dacă verificarea a reușit. Codurile și fișierele CSV părăsesc aplicația numai când le copiați sau le partajați și ajung acolo unde alegeți dvs."
+        ]
+      },
+      {
+        "heading": "Ștergerea datelor",
+        "body": [
+          [
+            "**Deconectarea** în GoFollow șterge cheia, rapoartele și rezumatul pentru widgeturi. Evidența codurilor, codurile importate și configurările rămân pe iPhone.",
+            "**Ștergerea aplicației** elimină totul, cu excepția cheii, pe care iOS o poate păstra în portchei. GoFollow o șterge la prima deschidere după reinstalare. Pentru a o elimina imediat, deconectați-vă înainte de a șterge aplicația.",
+            "**Revocarea cheii** în App Store Connect oprește orice acces cu aceasta."
+          ],
+          "Nu avem nicio copie a datelor dvs. și nu le putem recupera."
+        ]
+      },
+      {
+        "heading": "Acest site și e-mailul",
+        "body": [
+          "Aceste pagini nu setează cookie-uri și nu încarcă nimic de pe alte site-uri. Sunt găzduite pe GitHub Pages, iar GitHub vă poate înregistra adresa IP conform [declarației sale de confidențialitate](github-privacy). Dacă ne scrieți un e-mail, folosim adresa și mesajul dvs. doar pentru a răspunde."
+        ]
+      },
+      {
+        "heading": "Copii",
+        "body": [
+          "GoFollow este un instrument pentru dezvoltatori de aplicații și nu se adresează copiilor."
+        ]
+      },
+      {
+        "heading": "Modificări",
+        "body": [
+          "Dacă această politică se modifică, vom actualiza această pagină și data ei. Dacă o versiune viitoare va trebui să ne trimită informațiile dvs., vă vom cere mai întâi acordul."
+        ]
+      },
+      {
+        "heading": "Contactați-ne",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Termeni de utilizare",
+    "description": "Termenii de utilizare GoFollow, ce include Pro, reînnoirea automată, anularea și rambursările.",
+    "sections": [
+      {
+        "body": [
+          "Acești termeni sunt încheiați între dvs. și Wang Yunzhao („noi”), operatorul GoFollow. Ei completează [Acordul standard de licență pentru utilizatorul final](eula) al Apple, care se aplică aplicației. În caz de conflict, prevalează acordul Apple."
+        ]
+      },
+      {
+        "heading": "1. Utilizarea GoFollow",
+        "body": [
+          [
+            "Conectați doar conturi pe care aveți dreptul să le folosiți și respectați acordurile dvs. cu Apple.",
+            "Păstrați cheia privată în siguranță. Revocați-o în App Store Connect dacă bănuiți că a ajuns la altcineva.",
+            "Codurile create sau dezactivate cât timp sunteți conectat modifică imediat contul dvs. App Store Connect. Verificați-le înainte de confirmare.",
+            "Sunteți responsabil pentru codurile pe care le oferiți și pentru informațiile despre destinatari pe care le introduceți."
+          ]
+        ]
+      },
+      {
+        "heading": "2. Despre cifre",
+        "body": [
+          "Cifrele provin din rapoartele zilnice de vânzări de la Apple, publicate în general a doua zi, care pot întârzia, pot fi incomplete sau corectate ulterior. Vânzările sunt prețurile plătite de clienți, înainte de taxe și de comisionul Apple, iar sumele convertite sunt aproximative. Au rol informativ, nu sunt destinate contabilității sau declarațiilor fiscale."
+        ]
+      },
+      {
+        "heading": "3. Versiunea gratuită și Pro",
+        "body": [
+          "Versiunea gratuită include:",
+          [
+            "Rezumat și rapoarte pentru câte o aplicație, pentru cea mai recentă zi și pentru 7 zile",
+            "Importul codurilor și cele mai recente 5 înregistrări de emitere",
+            "Widgeturi și blocarea aplicației"
+          ],
+          "Pro adaugă:",
+          [
+            "Toate aplicațiile împreună și o pagină de detalii pentru fiecare aplicație",
+            "Rapoarte pentru 30 de zile și 1 an",
+            "Crearea, copierea și emiterea codurilor",
+            "Toate înregistrările de emitere și exportul CSV"
+          ]
+        ]
+      },
+      {
+        "heading": "4. Planuri și reînnoire automată",
+        "body": [
+          "Pro este disponibil ca abonament lunar, trimestrial sau anual ori ca achiziție unică, pe viață. Prețul este cel afișat în aplicație și în confirmarea de plată de la Apple.",
+          "**Abonamentele se reînnoiesc automat.** Apple taxează contul dvs. Apple când confirmați achiziția și din nou în ultimele 24 de ore ale fiecărei perioade, dacă nu anulați cu cel puțin 24 de ore înainte de sfârșitul acesteia.",
+          "Dacă treceți la alt abonament, acesta începe când se încheie perioada curentă."
+        ]
+      },
+      {
+        "heading": "5. Anularea",
+        "body": [
+          "Puteți anula oricând: în aplicația Configurări a iPhone-ului, atingeți numele dvs. › Abonamente › GoFollow. Sau, în GoFollow, deschideți Configurări › GoFollow Pro › „Gestionați abonamentul”. Pro rămâne activ până la sfârșitul perioadei plătite."
+        ]
+      },
+      {
+        "heading": "6. Pe viață",
+        "body": [
+          "Planul Pe viață este o achiziție unică, care nu se reînnoiește. Acoperă funcțiile Pro cât timp GoFollow este oferit. **Nu anulează un abonament activ.** Anulați-l dvs. pentru a evita alte plăți."
+        ]
+      },
+      {
+        "heading": "7. Rambursări",
+        "body": [
+          "Apple se ocupă de plăți și rambursări. Cereți o rambursare pe pagina Apple [Raportați o problemă](refund). Pro se încheie când rambursarea este aprobată."
+        ]
+      },
+      {
+        "heading": "8. Când se încheie Pro",
+        "body": [
+          "Se aplică din nou limitele versiunii gratuite. Rapoartele, codurile și înregistrările nu sunt șterse. Înregistrările mai vechi rămân blocate până când aveți din nou Pro."
+        ]
+      },
+      {
+        "heading": "9. Disponibilitate și răspundere",
+        "body": [
+          "GoFollow depinde de servicii oferite de Apple și de alții, care se pot schimba sau se pot opri. Ne străduim să îl menținem fiabil, dar nu putem promite că este mereu disponibil sau fără erori. Nu avem nicio copie a datelor dvs. și nu le putem recupera. Nimic de aici nu limitează drepturile pe care le aveți conform legii."
+        ]
+      },
+      {
+        "heading": "10. Modificări",
+        "body": [
+          "Dacă acești termeni se modifică, vom actualiza această pagină și data ei. Consultați și [Politica de confidențialitate](privacy)."
+        ]
+      },
+      {
+        "heading": "Contactați-ne",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  }
+}

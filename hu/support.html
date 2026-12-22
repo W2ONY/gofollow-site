@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Súgó és kapcsolat · GoFollow</title>
+<meta name="description" content="Segítség a GoFollow használatához: App Store Connect csatlakoztatása, napi jelentések, ajánlatkódok, widgetek és a Pro.">
+<link rel="canonical" href="https://w2ony.github.io/gofollow-site/hu/support.html">
+<link rel="alternate" hreflang="en" href="https://w2ony.github.io/gofollow-site/en/support.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://w2ony.github.io/gofollow-site/zh-Hans/support.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://w2ony.github.io/gofollow-site/zh-Hant/support.html">
+<link rel="alternate" hreflang="ja" href="https://w2ony.github.io/gofollow-site/ja/support.html">
+<link rel="alternate" hreflang="ko" href="https://w2ony.github.io/gofollow-site/ko/support.html">
+<link rel="alternate" hreflang="es" href="https://w2ony.github.io/gofollow-site/es/support.html">
+<link rel="alternate" hreflang="pt-BR" href="https://w2ony.github.io/gofollow-site/pt-BR/support.html">
+<link rel="alternate" hreflang="fr" href="https://w2ony.github.io/gofollow-site/fr/support.html">
+<link rel="alternate" hreflang="de" href="https://w2ony.github.io/gofollow-site/de/support.html">
+<link rel="alternate" hreflang="it" href="https://w2ony.github.io/gofollow-site/it/support.html">
+<link rel="alternate" hreflang="nl" href="https://w2ony.github.io/gofollow-site/nl/support.html">
+<link rel="alternate" hreflang="da" href="https://w2ony.github.io/gofollow-site/da/support.html">
+<link rel="alternate" hreflang="nb" href="https://w2ony.github.io/gofollow-site/nb/support.html">
+<link rel="alternate" hreflang="sv" href="https://w2ony.github.io/gofollow-site/sv/support.html">
+<link rel="alternate" hreflang="fi" href="https://w2ony.github.io/gofollow-site/fi/support.html">
+<link rel="alternate" hreflang="pl" href="https://w2ony.github.io/gofollow-site/pl/support.html">
+<link rel="alternate" hreflang="cs" href="https://w2ony.github.io/gofollow-site/cs/support.html">
+<link rel="alternate" hreflang="sk" href="https://w2ony.github.io/gofollow-site/sk/support.html">
+<link rel="alternate" hreflang="hu" href="https://w2ony.github.io/gofollow-site/hu/support.html">
+<link rel="alternate" hreflang="ro" href="https://w2ony.github.io/gofollow-site/ro/support.html">
+<link rel="alternate" hreflang="hr" href="https://w2ony.github.io/gofollow-site/hr/support.html">
+<link rel="alternate" hreflang="bg" href="https://w2ony.github.io/gofollow-site/bg/support.html">
+<link rel="alternate" hreflang="ru" href="https://w2ony.github.io/gofollow-site/ru/support.html">
+<link rel="alternate" hreflang="uk" href="https://w2ony.github.io/gofollow-site/uk/support.html">
+<link rel="alternate" hreflang="el" href="https://w2ony.github.io/gofollow-site/el/support.html">
+<link rel="alternate" hreflang="tr" href="https://w2ony.github.io/gofollow-site/tr/support.html">
+<link rel="alternate" hreflang="ar" href="https://w2ony.github.io/gofollow-site/ar/support.html">
+<link rel="alternate" hreflang="id" href="https://w2ony.github.io/gofollow-site/id/support.html">
+<link rel="alternate" hreflang="vi" href="https://w2ony.github.io/gofollow-site/vi/support.html">
+<link rel="alternate" hreflang="th" href="https://w2ony.github.io/gofollow-site/th/support.html">
+<link rel="alternate" hreflang="x-default" href="https://w2ony.github.io/gofollow-site/en/support.html">
+<link rel="icon" href="data:,">
+<style>
+:root { color-scheme: light dark; --paper: #fff; --group: #f4f5f6; --ink: #171a1d; --muted: #575d64; --rule: #e7e9eb; --bar: #2b3036; --bar-ink: #fff; }
+@media (prefers-color-scheme: dark) { :root { --paper: #090a0b; --group: #16181a; --ink: #f1f3f5; --muted: #abb1b8; --rule: #25282b; --bar: #1a1c1f; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+:lang(zh-Hans) { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+:lang(zh-Hant) { font-family: -apple-system, "PingFang HK", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif; }
+:lang(ja) { font-family: -apple-system, "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", sans-serif; }
+:lang(ko) { font-family: -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", sans-serif; word-break: keep-all; }
+:lang(zh) { text-autospace: normal; }
+header { background: var(--bar); color: var(--bar-ink); padding: 22px 0; }
+.inner, main, footer { max-width: 680px; margin: 0 auto; }
+.inner { padding: 0 20px; }
+header p { margin: 0; font-size: 14px; opacity: .8; }
+h1 { margin: 2px 0 0; font-size: 24px; line-height: 1.3; font-weight: 650; }
+main { padding: 16px 20px 24px; }
+h2 { font-size: 18px; line-height: 1.4; font-weight: 650; margin: 30px 0 6px; }
+p { margin: 8px 0; }
+p, li { text-wrap: pretty; overflow-wrap: break-word; }
+ul { margin: 8px 0; padding-inline-start: 1.25em; }
+li { margin: 6px 0; }
+.meta { color: var(--muted); font-size: 14px; }
+.contact { background: var(--group); border-radius: 14px; padding: 12px 16px; list-style: none; }
+a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; border-radius: 3px; }
+nav { margin-top: 28px; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 14px; }
+nav + nav { margin-top: 12px; }
+nav a { display: inline-block; padding: 7px 0; margin-inline-end: 16px; white-space: nowrap; }
+nav a[aria-current] { text-decoration: none; font-weight: 650; }
+footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<header><div class="inner"><p>GoFollow</p><h1>Súgó és kapcsolat</h1></div></header>
+<main>
+<h2>Kapcsolat</h2>
+<ul class="contact">
+<li>Üzemeltető: <bdi>Wang Yunzhao</bdi></li>
+<li>E-mail: <a href="mailto:wzony123@gmail.com"><bdi>wzony123@gmail.com</bdi></a></li>
+</ul>
+<p>15 munkanapon belül válaszolunk.</p>
+<p>Kérjük, soha ne küldje el nekünk a .p8 privát kulcsát. Nincs rá szükségünk ahhoz, hogy segítsünk.</p>
+<h2>Hogyan csatlakoztathatom az App Store Connectet?</h2>
+<p>Szüksége lesz egy csapat API-kulcsára (.p8 fájl), a hozzá tartozó Key ID-ra, az Issuer ID-ra és a szállítói számára. A GoFollow-ban nyissa meg a Beállítások › App Store Connect lehetőséget, ahol képes útmutató mutatja meg, hol található mind a négy.</p>
+<p>Az Admin szerepkörű kulccsal minden funkció működik. Az egyéni kulcsok nem tudják beolvasni az eladási jelentéseket. Az Apple-től a privát kulcs csak egyszer tölthető le, ezért őrizze biztonságos helyen a fájlt.</p>
+<h2>Miért nem látom a mai eladásokat?</h2>
+<p>A GoFollow az Apple napi eladási jelentéseit olvassa be. Az Apple mindegyik jelentést másnap teszi közzé, általában csendes-óceáni idő szerint reggel 8 óráig, néha később. A napok is a csendes-óceáni időt követik, ezért a jelentés dátuma eltérhet a helyi dátumtól.</p>
+<h2>Miért nem egyeznek az összegek az Apple kifizetéseivel?</h2>
+<p>A GoFollow azt mutatja, amit az ügyfelek fizettek, az adók és az Apple jutalékának levonása előtt. A más pénznemben lévő összegeket, a korábbi napokét is, a legutóbbi árfolyamon váltja át. Könyveléshez az Apple pénzügyi jelentéseit használja.</p>
+<h2>Nem töltődnek be az eladások vagy az ajánlatkódok. Mit ellenőrizzek?</h2>
+<ul>
+<li>A kulcs Admin szerepkörű, és nem vonták vissza.</li>
+<li>A szállítói szám megegyezik az App Store Connect Payments and Financial Reports oldalán láthatóval.</li>
+<li>Az iPhone csatlakozik az internethez, és a dátum és az idő beállítása automatikus.</li>
+</ul>
+<p>Ezután húzza le a képernyőt a frissítéshez. Egy teljes év jelentéseinek első letöltése eltart egy ideig.</p>
+<h2>Miért nem látok bizonyos részeket csatlakozás után?</h2>
+<p>Csatlakozás előtt a GoFollow demóadatokat mutat. A mai becslés, a tevékenységek listája, a teendők, a kategóriahelyezés, az aktív előfizetések és az MRR csak a demóadatokban láthatók.</p>
+<h2>Mikor frissülnek a widgetek?</h2>
+<p>A widgetek a legutóbbi napi jelentést mutatják, és a rajtuk látható dátum a jelentés dátuma. A GoFollow akkor keres új jelentéseket, amikor nyitva van, illetve a háttérben, ha az iOS engedi. Ha egy widget elavultnak tűnik, nyissa meg a GoFollow-t.</p>
+<h2>Hatással vannak az ajánlatkódok módosításai az App Store Connectre?</h2>
+<p>Igen. Ha csatlakozott, a GoFollow-ban létrehozott kódok az App Store Connectben jönnek létre. Nem törölhetők, csak inaktiválhatók, és az inaktivált kód nem kapcsolható vissza.</p>
+<p>A kódok importálása, kiadottként, beváltottként vagy érvénytelenként való megjelölése, valamint egy importált kódcsomag inaktiválása csak az iPhone-ján lévő adatokat módosítja. Az érvénytelenként megjelölt kód továbbra is beváltható.</p>
+<h2>Láthatom, ki váltott be egy kódot?</h2>
+<p>Nem. Az Apple nem közli, mely kódokat használták fel, ezért Önnek kell beváltottként megjelölnie őket.</p>
+<h2>Hogyan állíthatom vissza vagy mondhatom le a Pro csomagot, illetve hogyan kérhetek visszatérítést?</h2>
+<ul>
+<li><strong>Visszaállítás:</strong> nyissa meg a Beállítások › GoFollow Pro lehetőséget, majd koppintson a Vásárlások visszaállítása gombra. Azt az Apple-fiókot használja, amellyel a Pro csomagot vásárolta.</li>
+<li><strong>Lemondás:</strong> az iPhone Beállítások appjában koppintson a nevére › Előfizetések › GoFollow. Legalább 24 órával az aktuális időszak vége előtt mondja le.</li>
+<li><strong>Visszatérítés:</strong> a visszatérítéseket az Apple kezeli. Az Apple <a href="https://reportaproblem.apple.com">Probléma jelentése</a> oldalán kérheti.</li>
+</ul>
+<p>A Pro tartalmát a <a href="terms.html">Felhasználási feltételek</a> ismertetik.</p>
+<h2>Hogyan bonthatom a kapcsolatot, vagy törölhetem az adataimat?</h2>
+<p>Nyissa meg a Beállítások › App Store Connect › A fiók leválasztása lehetőséget. Ez törli a kulcsot, a jelentéseket és a widgetek adatait az iPhone-járól. A kódok nyilvántartása és az importált kódok megmaradnak, így újracsatlakozás után ismét használhatja őket.</p>
+<p>A GoFollow törlése ezt a nyilvántartást is eltávolítja. Az app törlése előtt bontsa a kapcsolatot, mert az iOS megtarthatja a kulcsot a kulcskarikán. Ha azt szeretné, hogy a kulcs sehol ne legyen használható, vonja vissza az App Store Connectben.</p>
+<h2>Új iPhone-ra váltok. Mi történik az adataimmal?</h2>
+<p>A kulcs, a jelentések és a kódok nyilvántartása nem kerül be az iCloud- vagy a számítógépes biztonsági mentésekbe. Az új iPhone-on csatlakozzon újra, és a jelentések ismét letöltődnek. A kódok nyilvántartása nem helyezhető át. A Pro csomaggal CSV-fájlba exportálhatja, hogy maradjon róla másolata.</p>
+<nav aria-label="Oldalak">
+<a href="support.html" aria-current="page">Súgó és kapcsolat</a>
+<a href="privacy.html">Adatvédelmi szabályzat</a>
+<a href="terms.html">Felhasználási feltételek</a>
+</nav>
+<nav aria-label="Nyelvek">
+<a href="../en/support.html" hreflang="en" lang="en">English</a>
+<a href="../zh-Hans/support.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+<a href="../zh-Hant/support.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+<a href="../ja/support.html" hreflang="ja" lang="ja">日本語</a>
+<a href="../ko/support.html" hreflang="ko" lang="ko">한국어</a>
+<a href="../es/support.html" hreflang="es" lang="es">Español</a>
+<a href="../pt-BR/support.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+<a href="../fr/support.html" hreflang="fr" lang="fr">Français</a>
+<a href="../de/support.html" hreflang="de" lang="de">Deutsch</a>
+<a href="../it/support.html" hreflang="it" lang="it">Italiano</a>
+<a href="../nl/support.html" hreflang="nl" lang="nl">Nederlands</a>
+<a href="../da/support.html" hreflang="da" lang="da">Dansk</a>
+<a href="../nb/support.html" hreflang="nb" lang="nb">Norsk bokmål</a>
+<a href="../sv/support.html" hreflang="sv" lang="sv">Svenska</a>
+<a href="../fi/support.html" hreflang="fi" lang="fi">Suomi</a>
+<a href="../pl/support.html" hreflang="pl" lang="pl">Polski</a>
+<a href="../cs/support.html" hreflang="cs" lang="cs">Čeština</a>
+<a href="../sk/support.html" hreflang="sk" lang="sk">Slovenčina</a>
+<a href="../hu/support.html" hreflang="hu" lang="hu" aria-current="page">Magyar</a>
+<a href="../ro/support.html" hreflang="ro" lang="ro">Română</a>
+<a href="../hr/support.html" hreflang="hr" lang="hr">Hrvatski</a>
+<a href="../bg/support.html" hreflang="bg" lang="bg">Български</a>
+<a href="../ru/support.html" hreflang="ru" lang="ru">Русский</a>
+<a href="../uk/support.html" hreflang="uk" lang="uk">Українська</a>
+<a href="../el/support.html" hreflang="el" lang="el">Ελληνικά</a>
+<a href="../tr/support.html" hreflang="tr" lang="tr">Türkçe</a>
+<a href="../ar/support.html" hreflang="ar" lang="ar">العربية</a>
+<a href="../id/support.html" hreflang="id" lang="id">Bahasa Indonesia</a>
+<a href="../vi/support.html" hreflang="vi" lang="vi">Tiếng Việt</a>
+<a href="../th/support.html" hreflang="th" lang="th">ไทย</a>
+</nav>
+</main>
+<footer>A GoFollow független app. Nem áll kapcsolatban az Apple-lel, és az Apple nem támogatja vagy ajánlja. Az App Store és az App Store Connect az Apple Inc. védjegye.</footer>
+</body>
+</html>

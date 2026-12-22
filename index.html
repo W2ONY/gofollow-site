@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GoFollow</title>
+<link rel="canonical" href="https://w2ony.github.io/gofollow-site/en/support.html">
+<link rel="icon" href="data:,">
+<style>
+:root { color-scheme: light dark; --paper: #fff; --group: #f4f5f6; --ink: #171a1d; --muted: #575d64; --rule: #e7e9eb; --bar: #2b3036; --bar-ink: #fff; }
+@media (prefers-color-scheme: dark) { :root { --paper: #090a0b; --group: #16181a; --ink: #f1f3f5; --muted: #abb1b8; --rule: #25282b; --bar: #1a1c1f; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+:lang(zh-Hans) { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+:lang(zh-Hant) { font-family: -apple-system, "PingFang HK", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif; }
+:lang(ja) { font-family: -apple-system, "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", sans-serif; }
+:lang(ko) { font-family: -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", sans-serif; word-break: keep-all; }
+:lang(zh) { text-autospace: normal; }
+header { background: var(--bar); color: var(--bar-ink); padding: 22px 0; }
+.inner, main, footer { max-width: 680px; margin: 0 auto; }
+.inner { padding: 0 20px; }
+header p { margin: 0; font-size: 14px; opacity: .8; }
+h1 { margin: 2px 0 0; font-size: 24px; line-height: 1.3; font-weight: 650; }
+main { padding: 16px 20px 24px; }
+h2 { font-size: 18px; line-height: 1.4; font-weight: 650; margin: 30px 0 6px; }
+p { margin: 8px 0; }
+p, li { text-wrap: pretty; overflow-wrap: break-word; }
+ul { margin: 8px 0; padding-inline-start: 1.25em; }
+li { margin: 6px 0; }
+.meta { color: var(--muted); font-size: 14px; }
+.contact { background: var(--group); border-radius: 14px; padding: 12px 16px; list-style: none; }
+a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; border-radius: 3px; }
+nav { margin-top: 28px; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 14px; }
+nav + nav { margin-top: 12px; }
+nav a { display: inline-block; padding: 7px 0; margin-inline-end: 16px; white-space: nowrap; }
+nav a[aria-current] { text-decoration: none; font-weight: 650; }
+footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
+</style>
+<script>
+(function () {
+  var codes = ["en", "zh-Hans", "zh-Hant", "ja", "ko", "es", "pt-BR", "fr", "de", "it", "nl", "da", "nb", "sv", "fi", "pl", "cs", "sk", "hu", "ro", "hr", "bg", "ru", "uk", "el", "tr", "ar", "id", "vi", "th"];
+  function match(tag) {
+    tag = tag.toLowerCase();
+    var base = tag.split("-")[0];
+    if (base === "zh" || base === "yue") {
+      base = /hant|-tw|-hk|-mo/.test(tag) || (base === "yue" && !/hans|-cn/.test(tag)) ? "zh-hant" : "zh-hans";
+      // One Chinese page is better than an English one
+      return find(base) || find("zh-hans");
+    }
+    base = { no: "nb", nn: "nb", "in": "id", pt: "pt-br" }[base] || base;
+    return find(base);
+  }
+  function find(code) {
+    return codes.filter(function (item) { return item.toLowerCase() === code; })[0];
+  }
+  var wanted = navigator.languages || [navigator.language || "en"], code;
+  for (var i = 0; i < wanted.length && !code; i++) code = match(wanted[i]);
+  location.replace((code || "en") + "/support.html");
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=en/support.html"></noscript>
+</head>
+<body>
+<header><div class="inner"><h1>GoFollow</h1></div></header>
+<main>
+<ul>
+<li><a href="en/support.html" lang="en" hreflang="en">English</a></li>
+<li><a href="zh-Hans/support.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+<li><a href="zh-Hant/support.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+<li><a href="ja/support.html" lang="ja" hreflang="ja">日本語</a></li>
+<li><a href="ko/support.html" lang="ko" hreflang="ko">한국어</a></li>
+<li><a href="es/support.html" lang="es" hreflang="es">Español</a></li>
+<li><a href="pt-BR/support.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+<li><a href="fr/support.html" lang="fr" hreflang="fr">Français</a></li>
+<li><a href="de/support.html" lang="de" hreflang="de">Deutsch</a></li>
+<li><a href="it/support.html" lang="it" hreflang="it">Italiano</a></li>
+<li><a href="nl/support.html" lang="nl" hreflang="nl">Nederlands</a></li>
+<li><a href="da/support.html" lang="da" hreflang="da">Dansk</a></li>
+<li><a href="nb/support.html" lang="nb" hreflang="nb">Norsk bokmål</a></li>
+<li><a href="sv/support.html" lang="sv" hreflang="sv">Svenska</a></li>
+<li><a href="fi/support.html" lang="fi" hreflang="fi">Suomi</a></li>
+<li><a href="pl/support.html" lang="pl" hreflang="pl">Polski</a></li>
+<li><a href="cs/support.html" lang="cs" hreflang="cs">Čeština</a></li>
+<li><a href="sk/support.html" lang="sk" hreflang="sk">Slovenčina</a></li>
+<li><a href="hu/support.html" lang="hu" hreflang="hu">Magyar</a></li>
+<li><a href="ro/support.html" lang="ro" hreflang="ro">Română</a></li>
+<li><a href="hr/support.html" lang="hr" hreflang="hr">Hrvatski</a></li>
+<li><a href="bg/support.html" lang="bg" hreflang="bg">Български</a></li>
+<li><a href="ru/support.html" lang="ru" hreflang="ru">Русский</a></li>
+<li><a href="uk/support.html" lang="uk" hreflang="uk">Українська</a></li>
+<li><a href="el/support.html" lang="el" hreflang="el">Ελληνικά</a></li>
+<li><a href="tr/support.html" lang="tr" hreflang="tr">Türkçe</a></li>
+<li><a href="ar/support.html" lang="ar" hreflang="ar">العربية</a></li>
+<li><a href="id/support.html" lang="id" hreflang="id">Bahasa Indonesia</a></li>
+<li><a href="vi/support.html" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+<li><a href="th/support.html" lang="th" hreflang="th">ไทย</a></li>
+</ul>
+</main>
+</body>
+</html>

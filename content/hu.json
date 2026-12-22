@@ -1,0 +1,299 @@
+{
+  "lang": "hu",
+  "app": "GoFollow",
+  "common": {
+    "nav_label": "Oldalak",
+    "languages_label": "Nyelvek",
+    "updated": "Utolsó frissítés: {date}",
+    "translation_note": "Ez a fordítás tájékoztatásul szolgál. Ha eltér az egyszerűsített kínai változattól, az egyszerűsített kínai változat az irányadó.",
+    "operator": "Üzemeltető:",
+    "email": "E-mail:",
+    "reply": "15 munkanapon belül válaszolunk.",
+    "footer": "A GoFollow független app. Nem áll kapcsolatban az Apple-lel, és az Apple nem támogatja vagy ajánlja. Az App Store és az App Store Connect az Apple Inc. védjegye."
+  },
+  "support": {
+    "title": "Súgó és kapcsolat",
+    "description": "Segítség a GoFollow használatához: App Store Connect csatlakoztatása, napi jelentések, ajánlatkódok, widgetek és a Pro.",
+    "sections": [
+      {
+        "heading": "Kapcsolat",
+        "body": [
+          "{contact}",
+          "Kérjük, soha ne küldje el nekünk a .p8 privát kulcsát. Nincs rá szükségünk ahhoz, hogy segítsünk."
+        ]
+      },
+      {
+        "heading": "Hogyan csatlakoztathatom az App Store Connectet?",
+        "body": [
+          "Szüksége lesz egy csapat API-kulcsára (.p8 fájl), a hozzá tartozó Key ID-ra, az Issuer ID-ra és a szállítói számára. A GoFollow-ban nyissa meg a Beállítások › App Store Connect lehetőséget, ahol képes útmutató mutatja meg, hol található mind a négy.",
+          "Az Admin szerepkörű kulccsal minden funkció működik. Az egyéni kulcsok nem tudják beolvasni az eladási jelentéseket. Az Apple-től a privát kulcs csak egyszer tölthető le, ezért őrizze biztonságos helyen a fájlt."
+        ]
+      },
+      {
+        "heading": "Miért nem látom a mai eladásokat?",
+        "body": [
+          "A GoFollow az Apple napi eladási jelentéseit olvassa be. Az Apple mindegyik jelentést másnap teszi közzé, általában csendes-óceáni idő szerint reggel 8 óráig, néha később. A napok is a csendes-óceáni időt követik, ezért a jelentés dátuma eltérhet a helyi dátumtól."
+        ]
+      },
+      {
+        "heading": "Miért nem egyeznek az összegek az Apple kifizetéseivel?",
+        "body": [
+          "A GoFollow azt mutatja, amit az ügyfelek fizettek, az adók és az Apple jutalékának levonása előtt. A más pénznemben lévő összegeket, a korábbi napokét is, a legutóbbi árfolyamon váltja át. Könyveléshez az Apple pénzügyi jelentéseit használja."
+        ]
+      },
+      {
+        "heading": "Nem töltődnek be az eladások vagy az ajánlatkódok. Mit ellenőrizzek?",
+        "body": [
+          [
+            "A kulcs Admin szerepkörű, és nem vonták vissza.",
+            "A szállítói szám megegyezik az App Store Connect Payments and Financial Reports oldalán láthatóval.",
+            "Az iPhone csatlakozik az internethez, és a dátum és az idő beállítása automatikus."
+          ],
+          "Ezután húzza le a képernyőt a frissítéshez. Egy teljes év jelentéseinek első letöltése eltart egy ideig."
+        ]
+      },
+      {
+        "heading": "Miért nem látok bizonyos részeket csatlakozás után?",
+        "body": [
+          "Csatlakozás előtt a GoFollow demóadatokat mutat. A mai becslés, a tevékenységek listája, a teendők, a kategóriahelyezés, az aktív előfizetések és az MRR csak a demóadatokban láthatók."
+        ]
+      },
+      {
+        "heading": "Mikor frissülnek a widgetek?",
+        "body": [
+          "A widgetek a legutóbbi napi jelentést mutatják, és a rajtuk látható dátum a jelentés dátuma. A GoFollow akkor keres új jelentéseket, amikor nyitva van, illetve a háttérben, ha az iOS engedi. Ha egy widget elavultnak tűnik, nyissa meg a GoFollow-t."
+        ]
+      },
+      {
+        "heading": "Hatással vannak az ajánlatkódok módosításai az App Store Connectre?",
+        "body": [
+          "Igen. Ha csatlakozott, a GoFollow-ban létrehozott kódok az App Store Connectben jönnek létre. Nem törölhetők, csak inaktiválhatók, és az inaktivált kód nem kapcsolható vissza.",
+          "A kódok importálása, kiadottként, beváltottként vagy érvénytelenként való megjelölése, valamint egy importált kódcsomag inaktiválása csak az iPhone-ján lévő adatokat módosítja. Az érvénytelenként megjelölt kód továbbra is beváltható."
+        ]
+      },
+      {
+        "heading": "Láthatom, ki váltott be egy kódot?",
+        "body": [
+          "Nem. Az Apple nem közli, mely kódokat használták fel, ezért Önnek kell beváltottként megjelölnie őket."
+        ]
+      },
+      {
+        "heading": "Hogyan állíthatom vissza vagy mondhatom le a Pro csomagot, illetve hogyan kérhetek visszatérítést?",
+        "body": [
+          [
+            "**Visszaállítás:** nyissa meg a Beállítások › GoFollow Pro lehetőséget, majd koppintson a Vásárlások visszaállítása gombra. Azt az Apple-fiókot használja, amellyel a Pro csomagot vásárolta.",
+            "**Lemondás:** az iPhone Beállítások appjában koppintson a nevére › Előfizetések › GoFollow. Legalább 24 órával az aktuális időszak vége előtt mondja le.",
+            "**Visszatérítés:** a visszatérítéseket az Apple kezeli. Az Apple [Probléma jelentése](refund) oldalán kérheti."
+          ],
+          "A Pro tartalmát a [Felhasználási feltételek](terms) ismertetik."
+        ]
+      },
+      {
+        "heading": "Hogyan bonthatom a kapcsolatot, vagy törölhetem az adataimat?",
+        "body": [
+          "Nyissa meg a Beállítások › App Store Connect › A fiók leválasztása lehetőséget. Ez törli a kulcsot, a jelentéseket és a widgetek adatait az iPhone-járól. A kódok nyilvántartása és az importált kódok megmaradnak, így újracsatlakozás után ismét használhatja őket.",
+          "A GoFollow törlése ezt a nyilvántartást is eltávolítja. Az app törlése előtt bontsa a kapcsolatot, mert az iOS megtarthatja a kulcsot a kulcskarikán. Ha azt szeretné, hogy a kulcs sehol ne legyen használható, vonja vissza az App Store Connectben."
+        ]
+      },
+      {
+        "heading": "Új iPhone-ra váltok. Mi történik az adataimmal?",
+        "body": [
+          "A kulcs, a jelentések és a kódok nyilvántartása nem kerül be az iCloud- vagy a számítógépes biztonsági mentésekbe. Az új iPhone-on csatlakozzon újra, és a jelentések ismét letöltődnek. A kódok nyilvántartása nem helyezhető át. A Pro csomaggal CSV-fájlba exportálhatja, hogy maradjon róla másolata."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Adatvédelmi szabályzat",
+    "description": "Mit tárol a GoFollow az iPhone-ján, mely szolgáltatásokhoz kapcsolódik, és hogyan törölheti az adatait.",
+    "sections": [
+      {
+        "body": [
+          "A GoFollow fejlesztője és üzemeltetője Wang Yunzhao („mi”). Ez a szabályzat ismerteti, hogyan kezeli az app az Ön adatait."
+        ]
+      },
+      {
+        "heading": "Összefoglalás",
+        "body": [
+          [
+            "A GoFollow-ban nincsenek fiókok, és nem üzemeltetünk hozzá szervert. Nem látjuk a kulcsát, az eladásait vagy a kódjai nyilvántartását.",
+            "Az iPhone-ja közvetlenül az Apple-nek küldi a kéréseket.",
+            "Nincsenek hirdetések, elemzések, nyomkövetés vagy külső SDK-k."
+          ]
+        ]
+      },
+      {
+        "heading": "Mit tárolunk az iPhone-ján",
+        "body": [
+          [
+            "**Kapcsolati adatok:** a .p8 privát kulcs, a Key ID, az Issuer ID és a szállítói szám. Ezek csak ennek az eszköznek a kulcskarikáján tárolódnak, és nem szinkronizálódnak az iClouddal.",
+            "**Jelentések:** legfeljebb egyévnyi napi eladási jelentés, az appjai listája és az árfolyamok.",
+            "**Kódok nyilvántartása:** az Ön által importált vagy kiadott kódok a megadott címzettel, csatornával, megjegyzéssel és állapottal, valamint a beváltási útmutatóval.",
+            "**Beállítások:** például a pénznem, a megjelenés, az app zárolása és a Pro állapota."
+          ],
+          "A jelentések, a kódok nyilvántartása és a widgetek adatai kimaradnak az iCloud- és a számítógépes biztonsági mentésekből. Ha mások nevét adja meg, csak a szükséges adatokat írja be."
+        ]
+      },
+      {
+        "heading": "Szolgáltatások, amelyekhez a GoFollow kapcsolódik",
+        "body": [
+          [
+            "**App Store Connect (Apple):** beolvassa az appjait, a napi eladási jelentéseket, az appon belüli vásárlásokat és az ajánlatkódokat. Csak akkor módosít bármit, amikor Ön kódokat hoz létre vagy inaktivál. A kéréseket rövid élettartamú token írja alá. Magát a privát kulcsot soha nem küldi el.",
+            "**App Store (Apple):** egy nyilvános lekérdezés megkapja az appjai azonosítóit, és ikonokat, verziókat és értékeléseket ad vissza. A Pro megvásárlása is az App Store-on keresztül történik.",
+            "**ExchangeRate-API:** az open.er-api.com címről szolgáltat [árfolyamokat](rates). A kérés nem tartalmaz kulcsot, eladási adatokat vagy appadatokat."
+          ],
+          "Mint minden internetkapcsolat esetén, a szolgáltatások látják az Ön IP-címét. Az Apple ezeket az adatokat a saját [adatvédelmi szabályzata](apple-privacy) szerint kezeli."
+        ]
+      },
+      {
+        "heading": "Frissítés a háttérben",
+        "body": [
+          "Ha csatlakozott, az iOS rövid időre futtathatja a GoFollow-t a háttérben, hogy új napi jelentéseket kérjen le az Apple-től, és frissítse az árfolyamokat. Ezt az iPhone Beállítások appjában, az Általános › Appfrissítés a háttérben résznél kapcsolhatja ki."
+        ]
+      },
+      {
+        "heading": "Widgetek",
+        "body": [
+          "A GoFollow egy kis összegzést ment az iPhone-jára a widgetekhez: az appok neveit és azonosítóit, a pénznemet, valamint legfeljebb 14 nap eladásait, rendeléseit és visszatérítéseit. A kulcsot soha nem tartalmazza. A widgetek a Főképernyőn és a zárolási képernyőn láthatók. Az összegeket a GoFollow beállításaiban rejtheti el."
+        ]
+      },
+      {
+        "heading": "App zárolása, másolás és megosztás",
+        "body": [
+          "Ha bekapcsolja az app zárolását, az iOS ellenőrzi az arcát, az ujjlenyomatát vagy a jelkódját, és csak azt közli a GoFollow-val, hogy sikeres volt-e az azonosítás. A kódok és a CSV-fájlok csak akkor hagyják el az appot, ha Ön másolja vagy megosztja őket, és oda kerülnek, ahová Ön választja."
+        ]
+      },
+      {
+        "heading": "Az adatok törlése",
+        "body": [
+          [
+            "**A kapcsolat bontása** a GoFollow-ban törli a kulcsot, a jelentéseket és a widgetek összegzését. A kódok nyilvántartása, az importált kódok és a beállítások az iPhone-ján maradnak.",
+            "**Az app törlése** mindent eltávolít, kivéve a kulcsot, amelyet az iOS megtarthat a kulcskarikán. A GoFollow az újratelepítés utáni első megnyitáskor törli. Ha azonnal el szeretné távolítani, az app törlése előtt bontsa a kapcsolatot.",
+            "**A kulcs visszavonása** az App Store Connectben minden hozzáférést megszüntet, amely ezzel a kulccsal történne."
+          ],
+          "Nincs másolatunk az adatairól, és nem tudjuk visszaállítani őket."
+        ]
+      },
+      {
+        "heading": "Ez a webhely és az e-mail",
+        "body": [
+          "Ezek az oldalak nem használnak cookie-kat, és semmit sem töltenek be más webhelyekről. A GitHub Pages szolgáltatásban találhatók, és a GitHub az [adatvédelmi nyilatkozata](github-privacy) szerint naplózhatja az Ön IP-címét. Ha e-mailt küld nekünk, a címét és az üzenetét csak a válaszadáshoz használjuk."
+        ]
+      },
+      {
+        "heading": "Gyermekek",
+        "body": [
+          "A GoFollow appfejlesztőknek készült eszköz, nem gyermekeknek szól."
+        ]
+      },
+      {
+        "heading": "Módosítások",
+        "body": [
+          "Ha ez a szabályzat megváltozik, frissítjük ezt az oldalt és a dátumát. Ha egy későbbi verziónak el kell küldenie nekünk az Ön adatait, előbb a hozzájárulását kérjük."
+        ]
+      },
+      {
+        "heading": "Kapcsolat",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Felhasználási feltételek",
+    "description": "A GoFollow használatának feltételei, a Pro tartalma, automatikus megújulás, lemondás és visszatérítés.",
+    "sections": [
+      {
+        "body": [
+          "Ezek a feltételek Ön és Wang Yunzhao („mi”), a GoFollow üzemeltetője között jönnek létre. Kiegészítik az Apple [szabványos végfelhasználói licencszerződését](eula), amely az appra vonatkozik. Ha a kettő ellentmond egymásnak, az Apple szerződése az irányadó."
+        ]
+      },
+      {
+        "heading": "1. A GoFollow használata",
+        "body": [
+          [
+            "Csak olyan fiókot csatlakoztasson, amelyet jogosult használni, és tartsa be az Apple-lel kötött szerződéseit.",
+            "Tartsa biztonságban a privát kulcsát. Vonja vissza az App Store Connectben, ha úgy gondolja, hogy más is hozzájutott.",
+            "A csatlakoztatott állapotban létrehozott vagy inaktivált kódok azonnal módosítják az App Store Connect-fiókját. Megerősítés előtt ellenőrizze őket.",
+            "Ön felel az Ön által kiadott kódokért és a címzettekről megadott adatokért."
+          ]
+        ]
+      },
+      {
+        "heading": "2. Az adatokról",
+        "body": [
+          "A számok az Apple napi eladási jelentéseiből származnak, amelyek általában másnap jelennek meg, és késhetnek, hiányosak lehetnek, vagy utólag javíthatják őket. Az eladás az ügyfelek által fizetett ár az adók és az Apple jutalékának levonása előtt, az átváltott összegek pedig hozzávetőlegesek. Tájékoztatásra szolgálnak, nem könyveléshez vagy adózáshoz."
+        ]
+      },
+      {
+        "heading": "3. Az ingyenes változat és a Pro",
+        "body": [
+          "Az ingyenes változat tartalma:",
+          [
+            "Összegzés és jelentések egyszerre egy appról, a legutóbbi napra és 7 napra",
+            "Kódok importálása és az 5 legutóbbi kiadási bejegyzés",
+            "Widgetek és az app zárolása"
+          ],
+          "A Pro további tartalma:",
+          [
+            "Az összes app együtt, és részletes oldal minden apphoz",
+            "30 napos és 1 éves jelentések",
+            "Kódok létrehozása, másolása és kiadása",
+            "Az összes kiadási bejegyzés és CSV-exportálás"
+          ]
+        ]
+      },
+      {
+        "heading": "4. Csomagok és automatikus megújulás",
+        "body": [
+          "A Pro havi, negyedéves vagy éves előfizetésként, illetve egyszeri vásárlással, örökös csomagként érhető el. Az appban és az Apple fizetési megerősítésén látható ár érvényes.",
+          "**Az előfizetések automatikusan megújulnak.** Az Apple a vásárlás megerősítésekor megterheli az Apple-fiókját, majd minden időszak vége előtt 24 órán belül újra, hacsak legalább 24 órával az időszak vége előtt le nem mondja.",
+          "Ha másik előfizetésre vált, az a jelenlegi időszak végén kezdődik."
+        ]
+      },
+      {
+        "heading": "5. Lemondás",
+        "body": [
+          "Bármikor lemondhatja: az iPhone Beállítások appjában koppintson a nevére › Előfizetések › GoFollow. Vagy a GoFollow-ban nyissa meg a Beállítások › GoFollow Pro › Előfizetés kezelése lehetőséget. A Pro a kifizetett időszak végéig aktív marad."
+        ]
+      },
+      {
+        "heading": "6. Örökös",
+        "body": [
+          "Az Örökös egyszeri vásárlás, amely nem újul meg. A Pro funkcióit tartalmazza mindaddig, amíg a GoFollow elérhető. **Nem mondja le az aktív előfizetést.** A további terhelések elkerüléséhez azt Önnek kell lemondania."
+        ]
+      },
+      {
+        "heading": "7. Visszatérítések",
+        "body": [
+          "A fizetéseket és a visszatérítéseket az Apple kezeli. Visszatérítést az Apple [Probléma jelentése](refund) oldalán kérhet. A visszatérítés jóváhagyásakor a Pro megszűnik."
+        ]
+      },
+      {
+        "heading": "8. Ha a Pro megszűnik",
+        "body": [
+          "Újra az ingyenes változat korlátai érvényesek. A jelentések, a kódok és a bejegyzések nem törlődnek. A régebbi bejegyzések zárolva maradnak, amíg újra nem lesz Pro csomagja."
+        ]
+      },
+      {
+        "heading": "9. Elérhetőség és felelősség",
+        "body": [
+          "A GoFollow az Apple és mások szolgáltatásaitól függ, amelyek megváltozhatnak vagy megszűnhetnek. Igyekszünk megbízhatóan működtetni, de nem ígérhetjük, hogy mindig elérhető vagy hibamentes lesz. Nincs másolatunk az adatairól, és nem tudjuk visszaállítani őket. E feltételek nem korlátozzák az Önt a törvény alapján megillető jogokat."
+        ]
+      },
+      {
+        "heading": "10. Módosítások",
+        "body": [
+          "Ha ezek a feltételek megváltoznak, frissítjük ezt az oldalt és a dátumát. Lásd még: [Adatvédelmi szabályzat](privacy)."
+        ]
+      },
+      {
+        "heading": "Kapcsolat",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  }
+}

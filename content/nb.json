@@ -1,0 +1,299 @@
+{
+  "lang": "nb",
+  "app": "GoFollow",
+  "common": {
+    "nav_label": "Sider",
+    "languages_label": "Språk",
+    "updated": "Sist oppdatert: {date}",
+    "translation_note": "Denne oversettelsen er ment som en hjelp. Hvis den avviker fra versjonen på forenklet kinesisk, gjelder versjonen på forenklet kinesisk.",
+    "operator": "Ansvarlig:",
+    "email": "E-post:",
+    "reply": "Vi svarer innen 15 virkedager.",
+    "footer": "GoFollow er en uavhengig app. Den er ikke tilknyttet eller godkjent av Apple. App Store og App Store Connect er varemerker for Apple Inc."
+  },
+  "support": {
+    "title": "Hjelp og kontakt",
+    "description": "Hjelp med GoFollow: tilkobling til App Store Connect, daglige rapporter, tilbudskoder, widgeter og Pro.",
+    "sections": [
+      {
+        "heading": "Kontakt oss",
+        "body": [
+          "{contact}",
+          "Send oss aldri den private .p8-nøkkelen din. Vi trenger den ikke for å hjelpe deg."
+        ]
+      },
+      {
+        "heading": "Hvordan kobler jeg til App Store Connect?",
+        "body": [
+          "Du trenger en API-nøkkel for team (en .p8-fil), Key ID-en til nøkkelen, Issuer ID og leverandørnummeret ditt. Åpne Innstillinger › App Store Connect i GoFollow for å se en illustrert veiledning til hvor du finner alle fire.",
+          "En nøkkel med Admin-rollen fungerer med alle funksjoner. Individuelle nøkler kan ikke lese salgsrapporter. Apple lar deg laste ned en privat nøkkel bare én gang, så ta godt vare på filen."
+        ]
+      },
+      {
+        "heading": "Hvorfor ser jeg ikke dagens salg?",
+        "body": [
+          "GoFollow leser de daglige salgsrapportene fra Apple. Apple publiserer hver rapport dagen etter, som regel innen kl. 8 stillehavstid i USA, og noen ganger senere. Dagene følger også stillehavstid, så datoen på en rapport kan avvike fra datoen der du er."
+        ]
+      },
+      {
+        "heading": "Hvorfor stemmer ikke beløpene med utbetalingene fra Apple?",
+        "body": [
+          "GoFollow viser det kundene betalte, før skatter, avgifter og provisjonen til Apple. Beløp i andre valutaer, også fra tidligere dager, regnes om med den nyeste valutakursen. Bruk de økonomiske rapportene fra Apple til regnskap."
+        ]
+      },
+      {
+        "heading": "Salg eller tilbudskoder lastes ikke inn. Hva bør jeg kontrollere?",
+        "body": [
+          [
+            "Nøkkelen har Admin-rollen og er ikke trukket tilbake.",
+            "Leverandørnummeret er det samme som i Payments and Financial Reports i App Store Connect.",
+            "iPhonen er på nett, og dato og klokkeslett angis automatisk."
+          ],
+          "Dra deretter ned for å oppdatere. Den første nedlastingen av et helt år med rapporter tar litt tid."
+        ]
+      },
+      {
+        "heading": "Hvorfor er noen deler borte etter at jeg har koblet til?",
+        "body": [
+          "Før du kobler til, viser GoFollow demodata. Dagens anslag, aktivitetslisten, gjøremål, kategoriplassering, aktive abonnementer og MRR vises bare i demodataene."
+        ]
+      },
+      {
+        "heading": "Når oppdateres widgetene?",
+        "body": [
+          "Widgetene viser den nyeste daglige rapporten, og datoen på dem er datoen for rapporten. GoFollow ser etter nye rapporter når appen er åpen, og i bakgrunnen når iOS tillater det. Åpne GoFollow hvis en widget ser utdatert ut."
+        ]
+      },
+      {
+        "heading": "Påvirker endringer i tilbudskoder App Store Connect?",
+        "body": [
+          "Ja. Når du er tilkoblet og oppretter koder i GoFollow, opprettes de i App Store Connect. De kan ikke slettes, bare deaktiveres, og en deaktivert kode kan ikke aktiveres igjen.",
+          "Når du importerer koder, merker dem som utdelt, innløst eller annullert, eller deaktiverer et importert sett, endres bare opplysningene på iPhonen din. En kode som er merket som annullert, kan fortsatt løses inn."
+        ]
+      },
+      {
+        "heading": "Kan jeg se hvem som har løst inn en kode?",
+        "body": [
+          "Nei. Apple oppgir ikke hvilke koder som er brukt, så du merker dem som innløst selv."
+        ]
+      },
+      {
+        "heading": "Hvordan gjenoppretter jeg Pro, sier opp eller får refusjon?",
+        "body": [
+          [
+            "**Gjenopprett:** Åpne Innstillinger › GoFollow Pro, og trykk på Gjenopprett kjøp. Bruk Apple-kontoen du kjøpte Pro med.",
+            "**Si opp:** Åpne Innstillinger-appen på iPhone, og trykk på navnet ditt › Abonnementer › GoFollow. Si opp minst 24 timer før den gjeldende perioden utløper.",
+            "**Refusjon:** Apple behandler refusjoner. Søk på Apples side [Rapporter et problem](refund)."
+          ],
+          "Se [bruksvilkårene](terms) for hva Pro inneholder."
+        ]
+      },
+      {
+        "heading": "Hvordan kobler jeg fra eller sletter dataene mine?",
+        "body": [
+          "Åpne Innstillinger › App Store Connect › Koble fra denne kontoen. Dette sletter nøkkelen, rapportene og widgetdataene fra iPhonen din. Kodeoversikten og importerte koder beholdes, så du kan bruke dem hvis du kobler til igjen.",
+          "Når du sletter GoFollow, fjernes også denne oversikten. Koble fra før du sletter appen, for iOS kan beholde nøkkelen i nøkkelringen. Hvis nøkkelen ikke skal kunne brukes noe sted, trekker du den tilbake i App Store Connect."
+        ]
+      },
+      {
+        "heading": "Jeg skal bytte til en ny iPhone. Hva skjer med dataene mine?",
+        "body": [
+          "Nøkkelen, rapportene og kodeoversikten tas ikke med i sikkerhetskopier i iCloud eller på datamaskin. Koble til igjen på den nye iPhonen, så lastes rapportene ned på nytt. Kodeoversikten kan ikke flyttes. Med Pro kan du eksportere den som en CSV-fil og ta vare på en kopi."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Retningslinjer for personvern",
+    "description": "Hva GoFollow lagrer på iPhonen din, hvilke tjenester appen kontakter, og hvordan du sletter dataene dine.",
+    "sections": [
+      {
+        "body": [
+          "GoFollow er utviklet og drives av Wang Yunzhao («vi»). Disse retningslinjene forklarer hvordan appen behandler opplysningene dine."
+        ]
+      },
+      {
+        "heading": "Kort oppsummert",
+        "body": [
+          [
+            "GoFollow har ingen kontoer, og vi har ingen tjener for appen. Vi kan ikke se nøkkelen din, salget ditt eller kodeoversikten din.",
+            "iPhonen din sender forespørslene direkte til Apple.",
+            "Det er ingen reklame, analyse, sporing eller SDK-er fra tredjeparter."
+          ]
+        ]
+      },
+      {
+        "heading": "Hva som lagres på iPhonen din",
+        "body": [
+          [
+            "**Tilkoblingsopplysninger:** den private .p8-nøkkelen din, Key ID, Issuer ID og leverandørnummer. De oppbevares bare i nøkkelringen på denne enheten og synkroniseres ikke med iCloud.",
+            "**Rapporter:** opptil et år med daglige salgsrapporter, listen over appene dine og valutakurser.",
+            "**Kodeoversikt:** koder du importerer eller deler ut, med mottakeren, kanalen, notatet og statusen du skriver inn, og innløsningshjelpen din.",
+            "**Innstillinger:** for eksempel valuta, utseende, applås og Pro-status."
+          ],
+          "Rapporter, kodeoversikt og widgetdata utelates fra sikkerhetskopier i iCloud og på datamaskin. Hvis du skriver inn navn på andre personer, bør du holde deg til det du trenger."
+        ]
+      },
+      {
+        "heading": "Tjenester GoFollow kontakter",
+        "body": [
+          [
+            "**App Store Connect (Apple):** leser appene dine, daglige salgsrapporter, kjøp i app og tilbudskoder. Noe endres bare når du oppretter eller deaktiverer koder. Forespørslene signeres med et kortvarig token. Selve den private nøkkelen sendes aldri.",
+            "**App Store (Apple):** et offentlig oppslag mottar app-ID-ene dine og returnerer symboler, versjoner og vurderinger. Kjøp av Pro går også gjennom App Store.",
+            "**ExchangeRate-API:** leverer [valutakurser](rates) fra open.er-api.com. Forespørselen inneholder ingen nøkkel, salgstall eller appopplysninger."
+          ],
+          "Som ved alle internettforbindelser ser hver tjeneste IP-adressen din. Apple behandler disse opplysningene etter sine egne [retningslinjer for personvern](apple-privacy)."
+        ]
+      },
+      {
+        "heading": "Bakgrunnsoppdatering",
+        "body": [
+          "Når du er tilkoblet, kan iOS kjøre GoFollow en kort stund i bakgrunnen for å spørre Apple om nye daglige rapporter og oppdatere valutakurser. Du kan slå av dette i Innstillinger-appen på iPhone under Generelt › Bakgrunnsoppdatering."
+        ]
+      },
+      {
+        "heading": "Widgeter",
+        "body": [
+          "GoFollow lagrer en liten oversikt på iPhonen til widgetene: navn og ID-er for apper, valuta og opptil 14 dager med salg, bestillinger og refusjoner. Den inneholder aldri nøkkelen din. Widgeter kan ses på Hjem-skjermen og låst skjerm. Du kan skjule beløp i innstillingene i GoFollow."
+        ]
+      },
+      {
+        "heading": "Applås, kopiering og deling",
+        "body": [
+          "Hvis du slår på applåsen, kontrollerer iOS ansiktet, fingeravtrykket eller koden din og forteller bare GoFollow om det stemte. Koder og CSV-filer forlater appen bare når du kopierer eller deler dem, og havner der du velger."
+        ]
+      },
+      {
+        "heading": "Slette dataene dine",
+        "body": [
+          [
+            "**Når du kobler fra** i GoFollow, slettes nøkkelen, rapportene og widgetoversikten. Kodeoversikten, importerte koder og innstillinger blir værende på iPhonen.",
+            "**Når du sletter appen**, fjernes alt unntatt nøkkelen, som iOS kan beholde i nøkkelringen. GoFollow sletter den første gang appen åpnes etter at den er installert på nytt. Hvis du vil fjerne nøkkelen med en gang, kobler du fra før du sletter appen.",
+            "**Når du trekker tilbake nøkkelen** i App Store Connect, stoppes all tilgang med den."
+          ],
+          "Vi har ingen kopi av dataene dine og kan ikke gjenopprette dem."
+        ]
+      },
+      {
+        "heading": "Dette nettstedet og e-post",
+        "body": [
+          "Disse sidene bruker ikke informasjonskapsler og laster ikke inn noe fra andre nettsteder. De ligger på GitHub Pages, og GitHub kan loggføre IP-adressen din i henhold til sin [personvernerklæring](github-privacy). Hvis du sender oss e-post, bruker vi adressen og meldingen din bare til å svare."
+        ]
+      },
+      {
+        "heading": "Barn",
+        "body": [
+          "GoFollow er et verktøy for apputviklere og er ikke rettet mot barn."
+        ]
+      },
+      {
+        "heading": "Endringer",
+        "body": [
+          "Hvis disse retningslinjene endres, oppdaterer vi denne siden og datoen. Hvis en senere versjon må sende opplysningene dine til oss, ber vi om samtykke først."
+        ]
+      },
+      {
+        "heading": "Kontakt oss",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Bruksvilkår",
+    "description": "Vilkår for bruk av GoFollow, hva Pro inneholder, automatisk fornyelse, oppsigelse og refusjon.",
+    "sections": [
+      {
+        "body": [
+          "Disse vilkårene gjelder mellom deg og Wang Yunzhao («vi»), som driver GoFollow. De kommer i tillegg til Apples [standard lisensavtale for sluttbrukere](eula), som gjelder for appen. Hvis de er i strid med hverandre, gjelder avtalen fra Apple."
+        ]
+      },
+      {
+        "heading": "1. Bruk av GoFollow",
+        "body": [
+          [
+            "Koble bare til kontoer du har lov til å bruke, og følg avtalene du har med Apple.",
+            "Ta godt vare på den private nøkkelen. Trekk den tilbake i App Store Connect hvis du tror at noen andre har den.",
+            "Koder du oppretter eller deaktiverer mens du er tilkoblet, endrer App Store Connect-kontoen din med en gang. Kontroller dem før du bekrefter.",
+            "Du er ansvarlig for kodene du deler ut, og for opplysningene du skriver inn om mottakere."
+          ]
+        ]
+      },
+      {
+        "heading": "2. Om tallene",
+        "body": [
+          "Tallene kommer fra Apples daglige salgsrapporter, som vanligvis publiseres dagen etter og kan være forsinket, ufullstendige eller bli rettet. Salg er prisene kundene betalte, før skatter, avgifter og provisjonen til Apple, og omregnede beløp er omtrentlige. De er til orientering, ikke til regnskap eller skatt."
+        ]
+      },
+      {
+        "heading": "3. Gratisversjon og Pro",
+        "body": [
+          "Gratisversjonen inneholder:",
+          [
+            "Oppsummering og rapporter for én app om gangen, for den nyeste dagen og 7 dager",
+            "Import av koder og de 5 nyeste oppføringene over utdelte koder",
+            "Widgeter og applås"
+          ],
+          "Pro gir i tillegg:",
+          [
+            "Alle apper samlet og en detaljside for hver app",
+            "Rapporter for 30 dager og 1 år",
+            "Oppretting, kopiering og utdeling av koder",
+            "Alle oppføringer over utdelte koder og CSV-eksport"
+          ]
+        ]
+      },
+      {
+        "heading": "4. Abonnementer og automatisk fornyelse",
+        "body": [
+          "Pro er tilgjengelig som månedlig, kvartalsvis eller årlig abonnement, eller som et engangskjøp som varer livet ut. Prisen er den som vises i appen og i betalingsbekreftelsen fra Apple.",
+          "**Abonnementer fornyes automatisk.** Apple belaster Apple-kontoen din når du bekrefter kjøpet, og på nytt innen 24 timer før hver periode utløper, med mindre du sier opp minst 24 timer før det.",
+          "Hvis du bytter til et annet abonnement, starter det når den gjeldende perioden utløper."
+        ]
+      },
+      {
+        "heading": "5. Oppsigelse",
+        "body": [
+          "Du kan si opp når som helst: Åpne Innstillinger-appen på iPhone, og trykk på navnet ditt › Abonnementer › GoFollow. Eller åpne Innstillinger › GoFollow Pro › Administrer abonnement i GoFollow. Pro er aktivt ut perioden du har betalt for."
+        ]
+      },
+      {
+        "heading": "6. Livstid",
+        "body": [
+          "Livstid er et engangskjøp som ikke fornyes. Det omfatter Pro-funksjonene så lenge GoFollow tilbys. **Det sier ikke opp et aktivt abonnement.** Si det opp selv for å unngå flere belastninger."
+        ]
+      },
+      {
+        "heading": "7. Refusjoner",
+        "body": [
+          "Apple behandler betalinger og refusjoner. Søk om refusjon på Apples side [Rapporter et problem](refund). Pro opphører når refusjonen er innvilget."
+        ]
+      },
+      {
+        "heading": "8. Når Pro opphører",
+        "body": [
+          "Begrensningene i gratisversjonen gjelder igjen. Rapportene, kodene og oppføringene dine slettes ikke. Eldre oppføringer er låst til du har Pro igjen."
+        ]
+      },
+      {
+        "heading": "9. Tilgjengelighet og ansvar",
+        "body": [
+          "GoFollow er avhengig av tjenester fra Apple og andre som kan endres eller opphøre. Vi arbeider for at appen skal være pålitelig, men kan ikke love at den alltid er tilgjengelig eller feilfri. Vi har ingen kopi av dataene dine og kan ikke gjenopprette dem. Ingenting her begrenser rettighetene du har etter loven."
+        ]
+      },
+      {
+        "heading": "10. Endringer",
+        "body": [
+          "Hvis disse vilkårene endres, oppdaterer vi denne siden og datoen. Se også [retningslinjene for personvern](privacy)."
+        ]
+      },
+      {
+        "heading": "Kontakt oss",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  }
+}

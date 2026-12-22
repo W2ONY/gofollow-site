@@ -1,0 +1,299 @@
+{
+  "lang": "hr",
+  "app": "GoFollow",
+  "common": {
+    "nav_label": "Stranice",
+    "languages_label": "Jezici",
+    "updated": "Zadnje ažuriranje: {date}",
+    "translation_note": "Ovaj prijevod služi samo kao pomoć. Ako se razlikuje od verzije na pojednostavljenom kineskom, mjerodavna je verzija na pojednostavljenom kineskom.",
+    "operator": "Operator:",
+    "email": "E-mail:",
+    "reply": "Odgovaramo u roku od 15 radnih dana.",
+    "footer": "GoFollow je nezavisna aplikacija. Nije povezana s tvrtkom Apple niti je Apple podržava. App Store i App Store Connect zaštitni su znakovi tvrtke Apple Inc."
+  },
+  "support": {
+    "title": "Pomoć i kontakt",
+    "description": "Pomoć za GoFollow: povezivanje servisa App Store Connect, dnevna izvješća, kodovi ponude, widgeti i Pro.",
+    "sections": [
+      {
+        "heading": "Kontaktirajte nas",
+        "body": [
+          "{contact}",
+          "Nikad nam nemojte slati svoj privatni ključ .p8. Ne treba nam da bismo vam pomogli."
+        ]
+      },
+      {
+        "heading": "Kako povezati App Store Connect?",
+        "body": [
+          "Trebate timski API ključ (datoteku .p8), njegov Key ID, Issuer ID i broj dobavljača. U aplikaciji GoFollow otvorite Postavke › App Store Connect, gdje ilustrirani vodič pokazuje kako pronaći sva četiri podatka.",
+          "Ključ s ulogom Admin radi sa svim funkcijama. Individualni ključevi ne mogu čitati izvješća o prodaji. Apple dopušta samo jedno preuzimanje privatnog ključa, pa datoteku čuvajte na sigurnom."
+        ]
+      },
+      {
+        "heading": "Zašto ne vidim današnju prodaju?",
+        "body": [
+          "GoFollow čita Appleova dnevna izvješća o prodaji. Apple svako izvješće objavljuje sljedeći dan, obično do 8 sati ujutro po pacifičkom vremenu, a ponekad i kasnije. I dani se računaju po pacifičkom vremenu, pa se datum izvješća može razlikovati od vašeg lokalnog datuma."
+        ]
+      },
+      {
+        "heading": "Zašto se iznosi ne podudaraju s Appleovim isplatama?",
+        "body": [
+          "GoFollow prikazuje koliko su kupci platili, prije poreza i Appleove provizije. Iznosi u drugim valutama, uključujući one iz proteklih dana, preračunavaju se po najnovijem tečaju. Za računovodstvo koristite Appleova financijska izvješća."
+        ]
+      },
+      {
+        "heading": "Prodaja ili kodovi ponude se ne učitavaju. Što trebam provjeriti?",
+        "body": [
+          [
+            "Ključ ima ulogu Admin i nije opozvan.",
+            "Broj dobavljača jednak je onome u odjeljku Payments and Financial Reports na servisu App Store Connect.",
+            "iPhone je povezan s internetom, a datum i vrijeme postavljaju se automatski."
+          ],
+          "Zatim povucite prema dolje za osvježavanje. Prvo preuzimanje izvješća za cijelu godinu potraje neko vrijeme."
+        ]
+      },
+      {
+        "heading": "Zašto nakon povezivanja ne vidim neke odjeljke?",
+        "body": [
+          "Prije povezivanja GoFollow prikazuje demo podatke. Današnja procjena, pregled aktivnosti, stavke za obradu, poredak u kategoriji, aktivne pretplate i MRR pojavljuju se samo u demo podacima."
+        ]
+      },
+      {
+        "heading": "Kad se widgeti ažuriraju?",
+        "body": [
+          "Widgeti prikazuju najnovije dnevno izvješće, a datum na njima datum je tog izvješća. GoFollow provjerava ima li novih izvješća dok je otvoren, a u pozadini kad to iOS dopusti. Ako widget izgleda zastarjelo, otvorite GoFollow."
+        ]
+      },
+      {
+        "heading": "Utječu li promjene kodova ponude na App Store Connect?",
+        "body": [
+          "Da. Kad ste povezani, kodovi stvoreni u aplikaciji GoFollow stvaraju se i u servisu App Store Connect. Ne mogu se izbrisati, samo deaktivirati, a deaktivirani kôd ne može se ponovno uključiti.",
+          "Uvoz kodova, označavanje kodova izdanima, iskorištenima ili nevažećima te deaktiviranje uvezene serije mijenjaju samo evidenciju na vašem iPhoneu. Kôd označen nevažećim i dalje se može iskoristiti."
+        ]
+      },
+      {
+        "heading": "Mogu li vidjeti tko je iskoristio kôd?",
+        "body": [
+          "Ne. Apple ne javlja koji su kodovi iskorišteni, pa ih sami označavate."
+        ]
+      },
+      {
+        "heading": "Kako obnoviti ili otkazati Pro ili dobiti povrat novca?",
+        "body": [
+          [
+            "**Obnova kupnje:** otvorite Postavke › GoFollow Pro, a zatim dodirnite „Obnovi kupnje”. Koristite Apple račun kojim ste kupili Pro.",
+            "**Otkazivanje:** u aplikaciji Postavke na iPhoneu dodirnite svoje ime › Pretplate › GoFollow. Otkažite najmanje 24 sata prije kraja trenutačnog razdoblja.",
+            "**Povrat novca:** povrate obrađuje Apple. Zatražite ga na Appleovoj stranici [Prijavi problem](refund)."
+          ],
+          "Što Pro sadrži, pročitajte u [Uvjetima korištenja](terms)."
+        ]
+      },
+      {
+        "heading": "Kako prekinuti vezu ili izbrisati svoje podatke?",
+        "body": [
+          "Otvorite Postavke › App Store Connect › „Prekini vezu s ovim računom”. Time se s iPhonea brišu ključ, izvješća i podaci widgeta. Evidencija kodova i uvezeni kodovi ostaju, pa ih možete koristiti ako se ponovno povežete.",
+          "Brisanjem aplikacije GoFollow uklanja se i ta evidencija. Prekinite vezu prije brisanja aplikacije jer iOS može zadržati ključ u privjesku ključeva. Da ključ više nigdje ne bi vrijedio, opozovite ga u servisu App Store Connect."
+        ]
+      },
+      {
+        "heading": "Prelazim na novi iPhone. Što je s mojim podacima?",
+        "body": [
+          "Ključ, izvješća i evidencija kodova nisu uključeni u sigurnosne kopije na iCloudu ni na računalu. Na novom iPhoneu ponovno se povežite i izvješća će se ponovno preuzeti. Evidencija kodova ne može se prenijeti. Uz Pro je možete izvesti kao CSV datoteku i sačuvati kopiju."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Pravila privatnosti",
+    "description": "Što GoFollow sprema na vaš iPhone, s kojim se servisima povezuje i kako izbrisati podatke.",
+    "sections": [
+      {
+        "body": [
+          "GoFollow razvija i vodi Wang Yunzhao („mi”). Ova pravila objašnjavaju kako aplikacija postupa s vašim podacima."
+        ]
+      },
+      {
+        "heading": "Ukratko",
+        "body": [
+          [
+            "GoFollow nema korisničke račune, a mi za njega nemamo poslužitelj. Ne vidimo vaš ključ, prodaju ni evidenciju kodova.",
+            "Vaš iPhone šalje zahtjeve izravno Appleu.",
+            "Nema oglasa, analitike, praćenja ni SDK-ova trećih strana."
+          ]
+        ]
+      },
+      {
+        "heading": "Što se sprema na vaš iPhone",
+        "body": [
+          [
+            "**Podaci za povezivanje:** vaš privatni ključ .p8, Key ID, Issuer ID i broj dobavljača. Čuvaju se samo u privjesku ključeva ovog uređaja i ne sinkroniziraju se s iCloudom.",
+            "**Izvješća:** dnevna izvješća o prodaji za najviše godinu dana, popis vaših aplikacija i tečajevi.",
+            "**Evidencija kodova:** kodovi koje uvezete ili izdate, s primateljem, kanalom, bilješkom i statusom koje unesete, te vaše upute za iskorištavanje.",
+            "**Postavke:** na primjer valuta, izgled, zaključavanje aplikacije i status plana Pro."
+          ],
+          "Izvješća, evidencija kodova i podaci widgeta nisu uključeni u sigurnosne kopije na iCloudu ni na računalu. Ako unosite imena drugih osoba, unesite samo ono što vam treba."
+        ]
+      },
+      {
+        "heading": "Servisi s kojima se GoFollow povezuje",
+        "body": [
+          [
+            "**App Store Connect (Apple):** čita vaše aplikacije, dnevna izvješća o prodaji, kupnje unutar aplikacije i kodove ponude. Nešto mijenja samo kad stvorite ili deaktivirate kodove. Zahtjevi se potpisuju kratkotrajnim tokenom. Sam privatni ključ nikad se ne šalje.",
+            "**App Store (Apple):** servis za javno pretraživanje prima ID-ove vaših aplikacija i vraća ikone, verzije i ocjene. Kupnja plana Pro također ide putem trgovine App Store.",
+            "**ExchangeRate-API:** daje [tečajeve](rates) s adrese open.er-api.com. Zahtjev ne sadrži ključ ni podatke o prodaji ili aplikacijama."
+          ],
+          "Kao i kod svake internetske veze, svaki servis vidi vašu IP adresu. Apple te podatke obrađuje prema vlastitim [pravilima privatnosti](apple-privacy)."
+        ]
+      },
+      {
+        "heading": "Osvježavanje u pozadini",
+        "body": [
+          "Dok ste povezani, iOS može nakratko pokrenuti GoFollow u pozadini kako bi od Applea zatražio nova dnevna izvješća i ažurirao tečajeve. To možete isključiti u aplikaciji Postavke na iPhoneu, pod Općenito › Osvježavanje aplikacija u pozadini (Background App Refresh)."
+        ]
+      },
+      {
+        "heading": "Widgeti",
+        "body": [
+          "GoFollow za svoje widgete na iPhoneu sprema mali sažetak: nazive i ID-ove aplikacija, valutu te prodaju, narudžbe i povrate za najviše 14 dana. Nikad ne sadrži vaš ključ. Widgeti se vide na početnom zaslonu i zaključanom zaslonu. Iznose možete sakriti u postavkama aplikacije GoFollow."
+        ]
+      },
+      {
+        "heading": "Zaključavanje aplikacije, kopiranje i dijeljenje",
+        "body": [
+          "Ako uključite zaključavanje aplikacije, iOS provjerava vaše lice, otisak prsta ili šifru i aplikaciji GoFollow javlja samo je li provjera uspjela. Kodovi i CSV datoteke napuštaju aplikaciju samo kad ih kopirate ili podijelite i idu tamo kamo vi odaberete."
+        ]
+      },
+      {
+        "heading": "Brisanje podataka",
+        "body": [
+          [
+            "**Prekid veze** u aplikaciji GoFollow briše ključ, izvješća i sažetak za widgete. Evidencija kodova, uvezeni kodovi i postavke ostaju na iPhoneu.",
+            "**Brisanje aplikacije** uklanja sve osim ključa, koji iOS može zadržati u privjesku ključeva. GoFollow ga briše pri prvom otvaranju nakon ponovne instalacije. Da ga odmah uklonite, prekinite vezu prije brisanja aplikacije.",
+            "**Opoziv ključa** u servisu App Store Connect prekida svaki pristup tim ključem."
+          ],
+          "Nemamo kopiju vaših podataka i ne možemo ih vratiti."
+        ]
+      },
+      {
+        "heading": "Ova web stranica i e-mail",
+        "body": [
+          "Ove stranice ne postavljaju kolačiće i ne učitavaju ništa s drugih stranica. Nalaze se na servisu GitHub Pages, a GitHub može zabilježiti vašu IP adresu prema svojoj [izjavi o privatnosti](github-privacy). Ako nam pišete, vašu adresu i poruku koristimo samo za odgovor."
+        ]
+      },
+      {
+        "heading": "Djeca",
+        "body": [
+          "GoFollow je alat za programere aplikacija i nije namijenjen djeci."
+        ]
+      },
+      {
+        "heading": "Izmjene",
+        "body": [
+          "Ako se ova pravila promijene, ažurirat ćemo ovu stranicu i njezin datum. Ako neka buduća verzija bude trebala slati vaše podatke nama, najprije ćemo zatražiti vaš pristanak."
+        ]
+      },
+      {
+        "heading": "Kontaktirajte nas",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Uvjeti korištenja",
+    "description": "Uvjeti korištenja aplikacije GoFollow, što Pro sadrži, automatska obnova, otkazivanje i povrat novca.",
+    "sections": [
+      {
+        "body": [
+          "Ovi uvjeti vrijede između vas i Wang Yunzhaoa („mi”), operatora aplikacije GoFollow. Dopunjuju Appleov [Standardni licencni ugovor s krajnjim korisnikom](eula), koji vrijedi za aplikaciju. Ako su u suprotnosti, mjerodavan je Appleov ugovor."
+        ]
+      },
+      {
+        "heading": "1. Korištenje aplikacije GoFollow",
+        "body": [
+          [
+            "Povezujte samo račune koje smijete koristiti i pridržavajte se svojih ugovora s Appleom.",
+            "Čuvajte svoj privatni ključ. Opozovite ga u servisu App Store Connect ako mislite da ga ima netko drugi.",
+            "Kodovi koje stvorite ili deaktivirate dok ste povezani odmah mijenjaju vaš račun App Store Connect. Provjerite ih prije potvrde.",
+            "Odgovorni ste za kodove koje dijelite i za podatke o primateljima koje unosite."
+          ]
+        ]
+      },
+      {
+        "heading": "2. O brojkama",
+        "body": [
+          "Brojke dolaze iz Appleovih dnevnih izvješća o prodaji, koja se obično objavljuju sljedeći dan i mogu kasniti, biti nepotpuna ili naknadno ispravljena. Prodaja su cijene koje su kupci platili, prije poreza i Appleove provizije, a preračunati iznosi su približni. Služe kao informacija, a ne za računovodstvo ili porez."
+        ]
+      },
+      {
+        "heading": "3. Besplatna verzija i Pro",
+        "body": [
+          "Besplatna verzija sadrži:",
+          [
+            "Sažetak i izvješća za po jednu aplikaciju, za najnoviji dan i 7 dana",
+            "Uvoz kodova i vaših 5 najnovijih zapisa o izdavanju",
+            "Widgete i zaključavanje aplikacije"
+          ],
+          "Pro dodaje:",
+          [
+            "Sve aplikacije zajedno i stranicu s detaljima za svaku aplikaciju",
+            "Izvješća za 30 dana i 1 godinu",
+            "Stvaranje, kopiranje i izdavanje kodova",
+            "Sve zapise o izdavanju i izvoz u CSV"
+          ]
+        ]
+      },
+      {
+        "heading": "4. Planovi i automatska obnova",
+        "body": [
+          "Pro je dostupan kao mjesečna, tromjesečna ili godišnja pretplata ili kao jednokratna doživotna kupnja. Vrijedi cijena prikazana u aplikaciji i u Appleovoj potvrdi plaćanja.",
+          "**Pretplate se automatski obnavljaju.** Apple tereti vaš Apple račun kad potvrdite kupnju i ponovno unutar 24 sata prije kraja svakog razdoblja, osim ako ne otkažete najmanje 24 sata prije kraja.",
+          "Ako prijeđete na drugu pretplatu, ona počinje kad završi trenutačno razdoblje."
+        ]
+      },
+      {
+        "heading": "5. Otkazivanje",
+        "body": [
+          "Možete otkazati u bilo kojem trenutku: u aplikaciji Postavke na iPhoneu dodirnite svoje ime › Pretplate › GoFollow. Ili u aplikaciji GoFollow otvorite Postavke › GoFollow Pro › „Upravljaj pretplatom”. Pro ostaje aktivan do kraja plaćenog razdoblja."
+        ]
+      },
+      {
+        "heading": "6. Doživotno",
+        "body": [
+          "Doživotno je jednokratna kupnja koja se ne obnavlja. Obuhvaća Pro funkcije sve dok je GoFollow u ponudi. **Ne otkazuje aktivnu pretplatu.** Nju otkažite sami da izbjegnete daljnje naplate."
+        ]
+      },
+      {
+        "heading": "7. Povrat novca",
+        "body": [
+          "Plaćanja i povrate obrađuje Apple. Povrat zatražite na Appleovoj stranici [Prijavi problem](refund). Pro prestaje kad se povrat odobri."
+        ]
+      },
+      {
+        "heading": "8. Kad Pro prestane",
+        "body": [
+          "Ponovno vrijede ograničenja besplatne verzije. Vaša izvješća, kodovi i zapisi ne brišu se. Stariji zapisi ostaju zaključani dok ponovno ne nabavite Pro."
+        ]
+      },
+      {
+        "heading": "9. Dostupnost i odgovornost",
+        "body": [
+          "GoFollow ovisi o servisima Applea i drugih, koji se mogu promijeniti ili prestati raditi. Trudimo se da bude pouzdan, ali ne možemo obećati da će uvijek biti dostupan ili bez pogrešaka. Nemamo kopiju vaših podataka i ne možemo ih vratiti. Ništa ovdje ne ograničava prava koja imate po zakonu."
+        ]
+      },
+      {
+        "heading": "10. Izmjene",
+        "body": [
+          "Ako se ovi uvjeti promijene, ažurirat ćemo ovu stranicu i njezin datum. Pogledajte i [Pravila privatnosti](privacy)."
+        ]
+      },
+      {
+        "heading": "Kontaktirajte nas",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  }
+}

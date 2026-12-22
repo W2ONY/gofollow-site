@@ -1,0 +1,295 @@
+{
+  "lang": "vi",
+  "app": "GoFollow",
+  "common": {
+    "nav_label": "Các trang",
+    "languages_label": "Ngôn ngữ",
+    "updated": "Cập nhật lần cuối: {date}",
+    "translation_note": "Bản dịch này chỉ nhằm mục đích thuận tiện. Nếu có khác biệt với bản tiếng Trung giản thể, bản tiếng Trung giản thể sẽ được ưu tiên áp dụng.",
+    "operator": "Người vận hành:",
+    "email": "Email:",
+    "reply": "Chúng tôi trả lời trong vòng 15 ngày làm việc.",
+    "footer": "GoFollow là ứng dụng độc lập, không liên kết với Apple và không được Apple xác nhận hay bảo trợ. App Store và App Store Connect là nhãn hiệu của Apple Inc."
+  },
+  "support": {
+    "title": "Trợ giúp và liên hệ",
+    "description": "Trợ giúp về GoFollow: kết nối App Store Connect, báo cáo hằng ngày, mã ưu đãi, tiện ích và Pro.",
+    "sections": [
+      {
+        "heading": "Liên hệ với chúng tôi",
+        "body": [
+          "{contact}",
+          "Vui lòng không bao giờ gửi khóa riêng tư .p8 cho chúng tôi. Chúng tôi không cần khóa để hỗ trợ bạn."
+        ]
+      },
+      {
+        "heading": "Làm thế nào để kết nối App Store Connect?",
+        "body": [
+          "Bạn cần có khóa API nhóm (tệp .p8), Key ID của khóa, Issuer ID và số nhà cung cấp. Trong GoFollow, mở Cài đặt › App Store Connect để xem hướng dẫn bằng hình ảnh về cách tìm cả bốn thông tin.",
+          "Khóa có vai trò Admin (Quản trị) dùng được với mọi tính năng. Khóa cá nhân không thể đọc báo cáo doanh số. Apple chỉ cho phép tải về khóa riêng tư một lần, vì vậy hãy cất giữ tệp ở nơi an toàn."
+        ]
+      },
+      {
+        "heading": "Tại sao tôi không thấy doanh số hôm nay?",
+        "body": [
+          "GoFollow đọc báo cáo doanh số hằng ngày của Apple. Apple công bố mỗi báo cáo vào ngày hôm sau, thường là trước 8 giờ sáng theo giờ Thái Bình Dương, đôi khi muộn hơn. Ngày cũng được tính theo giờ Thái Bình Dương, nên ngày của báo cáo có thể khác với ngày tại nơi bạn ở."
+        ]
+      },
+      {
+        "heading": "Tại sao số tiền không khớp với khoản Apple trả cho tôi?",
+        "body": [
+          "GoFollow hiển thị số tiền khách hàng đã trả, chưa trừ thuế và hoa hồng của Apple. Số tiền bằng đơn vị tiền tệ khác, kể cả của những ngày trước, được quy đổi theo tỷ giá mới nhất. Để làm kế toán, hãy dùng báo cáo tài chính của Apple."
+        ]
+      },
+      {
+        "heading": "Không tải được doanh số hoặc mã ưu đãi. Tôi nên kiểm tra những gì?",
+        "body": [
+          [
+            "Khóa có vai trò Admin và chưa bị thu hồi.",
+            "Số nhà cung cấp khớp với số trong Payments and Financial Reports (Thanh toán và báo cáo tài chính) trên App Store Connect.",
+            "iPhone có kết nối mạng và ngày giờ được đặt tự động."
+          ],
+          "Sau đó, kéo xuống để làm mới. Lần đầu tải về báo cáo của cả một năm sẽ mất một lúc."
+        ]
+      },
+      {
+        "heading": "Tại sao có những phần không còn hiển thị sau khi kết nối?",
+        "body": [
+          "Trước khi bạn kết nối, GoFollow hiển thị dữ liệu demo. Ước tính hôm nay, danh sách hoạt động, các mục cần xử lý, thứ hạng danh mục, đăng ký đang hoạt động và MRR chỉ xuất hiện trong dữ liệu demo."
+        ]
+      },
+      {
+        "heading": "Khi nào tiện ích được cập nhật?",
+        "body": [
+          "Tiện ích hiển thị báo cáo hằng ngày mới nhất và ngày trên tiện ích là ngày của báo cáo đó. GoFollow kiểm tra báo cáo mới khi đang mở và trong nền khi iOS cho phép. Nếu tiện ích có vẻ chưa được cập nhật, hãy mở GoFollow."
+        ]
+      },
+      {
+        "heading": "Thay đổi mã ưu đãi có ảnh hưởng đến App Store Connect không?",
+        "body": [
+          "Có. Khi đã kết nối, việc tạo mã trong GoFollow sẽ tạo mã trong App Store Connect. Không thể xóa các mã này, chỉ có thể hủy kích hoạt, và mã đã hủy kích hoạt không thể được bật lại.",
+          "Việc nhập mã, đánh dấu mã là đã phát, đã quy đổi hoặc đã loại bỏ, cũng như hủy kích hoạt lô mã đã nhập, chỉ thay đổi dữ liệu trên iPhone của bạn. Mã được đánh dấu là đã loại bỏ vẫn có thể quy đổi."
+        ]
+      },
+      {
+        "heading": "Tôi có thể xem ai đã quy đổi mã không?",
+        "body": [
+          "Không. Apple không cho biết mã nào đã được sử dụng, vì vậy bạn cần tự đánh dấu mã là đã quy đổi."
+        ]
+      },
+      {
+        "heading": "Làm thế nào để khôi phục, hủy hoặc được hoàn tiền cho Pro?",
+        "body": [
+          [
+            "**Khôi phục:** mở Cài đặt › GoFollow Pro, sau đó chạm vào “Khôi phục mục đã mua”. Hãy dùng Tài khoản Apple mà bạn đã dùng để mua Pro.",
+            "**Hủy:** trong ứng dụng Cài đặt của iPhone, chạm vào tên của bạn › Đăng ký › GoFollow. Hãy hủy ít nhất 24 giờ trước khi kỳ hiện tại kết thúc.",
+            "**Hoàn tiền:** Apple xử lý việc hoàn tiền. Hãy gửi yêu cầu trên trang [Báo cáo sự cố](refund) của Apple."
+          ],
+          "Xem [Điều khoản sử dụng](terms) để biết Pro bao gồm những gì."
+        ]
+      },
+      {
+        "heading": "Làm thế nào để ngắt kết nối hoặc xóa dữ liệu của tôi?",
+        "body": [
+          "Mở Cài đặt › App Store Connect › “Ngắt kết nối tài khoản này”. Thao tác này xóa khóa, các báo cáo và dữ liệu tiện ích khỏi iPhone. Lịch sử phát mã và các mã đã nhập vẫn được giữ lại để bạn dùng khi kết nối lại.",
+          "Việc xóa GoFollow cũng sẽ xóa các dữ liệu đó. Hãy ngắt kết nối trước khi xóa ứng dụng, vì iOS có thể giữ khóa trong chuỗi khóa. Để khóa không thể dùng được ở bất kỳ đâu, hãy thu hồi khóa trong App Store Connect."
+        ]
+      },
+      {
+        "heading": "Tôi chuyển sang iPhone mới. Dữ liệu của tôi sẽ ra sao?",
+        "body": [
+          "Khóa, báo cáo và lịch sử phát mã không nằm trong bản sao lưu iCloud hoặc máy tính. Trên iPhone mới, hãy kết nối lại và các báo cáo sẽ được tải lại. Không thể chuyển lịch sử phát mã. Với Pro, bạn có thể xuất lịch sử ra tệp CSV để giữ một bản sao."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Chính sách quyền riêng tư",
+    "description": "GoFollow lưu những gì trên iPhone, kết nối với dịch vụ nào và cách xóa dữ liệu của bạn.",
+    "sections": [
+      {
+        "body": [
+          "GoFollow do Wang Yunzhao (“chúng tôi”) phát triển và vận hành. Chính sách này giải thích cách ứng dụng xử lý thông tin của bạn."
+        ]
+      },
+      {
+        "heading": "Tóm tắt",
+        "body": [
+          [
+            "GoFollow không có tài khoản và chúng tôi không vận hành máy chủ nào cho ứng dụng. Chúng tôi không thể xem khóa, doanh số hay lịch sử phát mã của bạn.",
+            "iPhone của bạn gửi yêu cầu thẳng đến Apple.",
+            "Không có quảng cáo, phân tích, theo dõi hay SDK của bên thứ ba."
+          ]
+        ]
+      },
+      {
+        "heading": "Những gì được lưu trên iPhone",
+        "body": [
+          [
+            "**Thông tin kết nối:** khóa riêng tư .p8, Key ID, Issuer ID và số nhà cung cấp. Các thông tin này chỉ được giữ trong chuỗi khóa của thiết bị này và không đồng bộ qua iCloud.",
+            "**Báo cáo:** báo cáo doanh số hằng ngày trong tối đa một năm, danh sách ứng dụng và tỷ giá.",
+            "**Dữ liệu về mã:** các mã bạn nhập hoặc phát, cùng với người nhận, kênh, ghi chú và trạng thái mà bạn điền, và hướng dẫn quy đổi của bạn.",
+            "**Cài đặt:** chẳng hạn như đơn vị tiền tệ, giao diện, khóa ứng dụng và trạng thái Pro."
+          ],
+          "Báo cáo, dữ liệu về mã và dữ liệu tiện ích không được đưa vào bản sao lưu iCloud hoặc máy tính. Nếu bạn điền tên người khác, hãy chỉ điền những gì cần thiết."
+        ]
+      },
+      {
+        "heading": "Các dịch vụ GoFollow kết nối",
+        "body": [
+          [
+            "**App Store Connect (Apple):** đọc các ứng dụng, báo cáo doanh số hằng ngày, mục mua in-app và mã ưu đãi của bạn. GoFollow chỉ thay đổi nội dung khi bạn tạo hoặc hủy kích hoạt mã. Các yêu cầu được ký bằng token có thời hạn ngắn. Bản thân khóa riêng tư không bao giờ được gửi đi.",
+            "**App Store (Apple):** dịch vụ tra cứu công khai nhận ID ứng dụng của bạn và trả về biểu tượng, phiên bản và xếp hạng. Việc mua Pro cũng được thực hiện qua App Store.",
+            "**ExchangeRate-API:** cung cấp [tỷ giá](rates) từ open.er-api.com. Yêu cầu không chứa khóa, doanh số hay thông tin ứng dụng."
+          ],
+          "Như với mọi kết nối internet, từng dịch vụ sẽ thấy địa chỉ IP của bạn. Apple xử lý thông tin này theo [chính sách quyền riêng tư](apple-privacy) của Apple."
+        ]
+      },
+      {
+        "heading": "Làm mới trong nền",
+        "body": [
+          "Khi bạn đã kết nối, iOS có thể chạy GoFollow trong nền trong thời gian ngắn để hỏi Apple về báo cáo hằng ngày mới và cập nhật tỷ giá. Bạn có thể tắt tính năng này trong ứng dụng Cài đặt của iPhone, tại Cài đặt chung › Làm mới ứng dụng trong nền."
+        ]
+      },
+      {
+        "heading": "Tiện ích",
+        "body": [
+          "GoFollow lưu một bản tóm tắt nhỏ trên iPhone cho các tiện ích: tên và ID ứng dụng, đơn vị tiền tệ, cùng doanh số, đơn hàng và khoản hoàn tiền trong tối đa 14 ngày. Bản tóm tắt không bao giờ chứa khóa của bạn. Tiện ích hiển thị trên Màn hình chính và Màn hình khóa. Bạn có thể ẩn số tiền trong phần cài đặt của GoFollow."
+        ]
+      },
+      {
+        "heading": "Khóa ứng dụng, sao chép và chia sẻ",
+        "body": [
+          "Nếu bạn bật khóa ứng dụng, iOS sẽ kiểm tra khuôn mặt, vân tay hoặc mật mã của bạn và chỉ cho GoFollow biết có khớp hay không. Mã và tệp CSV chỉ rời khỏi ứng dụng khi bạn sao chép hoặc chia sẻ, và được gửi đến nơi bạn chọn."
+        ]
+      },
+      {
+        "heading": "Xóa dữ liệu của bạn",
+        "body": [
+          [
+            "**Ngắt kết nối** trong GoFollow sẽ xóa khóa, các báo cáo và bản tóm tắt cho tiện ích. Lịch sử phát mã, các mã đã nhập và cài đặt vẫn ở trên iPhone.",
+            "**Xóa ứng dụng** sẽ xóa mọi thứ trừ khóa, vì iOS có thể giữ khóa trong chuỗi khóa. GoFollow sẽ xóa khóa đó trong lần mở đầu tiên sau khi được cài đặt lại. Để xóa ngay, hãy ngắt kết nối trước khi xóa ứng dụng.",
+            "**Thu hồi khóa** trong App Store Connect sẽ chấm dứt mọi quyền truy cập bằng khóa đó."
+          ],
+          "Chúng tôi không có bản sao dữ liệu của bạn và không thể khôi phục."
+        ]
+      },
+      {
+        "heading": "Trang web này và email",
+        "body": [
+          "Các trang này không đặt cookie và không tải nội dung nào từ trang web khác. Trang web được lưu trữ trên GitHub Pages và GitHub có thể ghi lại địa chỉ IP của bạn theo [tuyên bố về quyền riêng tư](github-privacy) của họ. Nếu bạn gửi email cho chúng tôi, chúng tôi chỉ dùng địa chỉ và nội dung thư để trả lời."
+        ]
+      },
+      {
+        "heading": "Trẻ em",
+        "body": [
+          "GoFollow là công cụ dành cho nhà phát triển ứng dụng và không hướng đến trẻ em."
+        ]
+      },
+      {
+        "heading": "Thay đổi",
+        "body": [
+          "Nếu chính sách này thay đổi, chúng tôi sẽ cập nhật trang này và ngày cập nhật. Nếu một phiên bản trong tương lai cần gửi thông tin của bạn cho chúng tôi, chúng tôi sẽ xin sự đồng ý của bạn trước."
+        ]
+      },
+      {
+        "heading": "Liên hệ với chúng tôi",
+        "body": ["{contact}"]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Điều khoản sử dụng",
+    "description": "Điều khoản sử dụng GoFollow, nội dung của Pro, tự động gia hạn, hủy và hoàn tiền.",
+    "sections": [
+      {
+        "body": [
+          "Các điều khoản này là thỏa thuận giữa bạn và Wang Yunzhao (“chúng tôi”), người vận hành GoFollow. Các điều khoản này bổ sung cho [Thỏa thuận cấp phép người dùng cuối tiêu chuẩn](eula) của Apple, vốn áp dụng cho ứng dụng. Nếu có mâu thuẫn, thỏa thuận của Apple được ưu tiên áp dụng."
+        ]
+      },
+      {
+        "heading": "1. Sử dụng GoFollow",
+        "body": [
+          [
+            "Chỉ kết nối những tài khoản bạn được phép sử dụng và tuân thủ các thỏa thuận giữa bạn với Apple.",
+            "Giữ khóa riêng tư an toàn. Hãy thu hồi khóa trong App Store Connect nếu bạn cho rằng người khác đã có khóa.",
+            "Mã bạn tạo hoặc hủy kích hoạt khi đang kết nối sẽ thay đổi tài khoản App Store Connect của bạn ngay lập tức. Hãy kiểm tra trước khi xác nhận.",
+            "Bạn chịu trách nhiệm về các mã bạn gửi đi và về thông tin người nhận mà bạn điền."
+          ]
+        ]
+      },
+      {
+        "heading": "2. Về các số liệu",
+        "body": [
+          "Số liệu lấy từ báo cáo doanh số hằng ngày của Apple. Báo cáo thường được công bố vào ngày hôm sau và có thể bị trễ, thiếu hoặc được chỉnh sửa. Doanh số là số tiền khách hàng đã trả, chưa trừ thuế và hoa hồng của Apple; số tiền quy đổi chỉ là gần đúng. Các số liệu này dùng để tham khảo, không dùng cho kế toán hay thuế."
+        ]
+      },
+      {
+        "heading": "3. Bản miễn phí và Pro",
+        "body": [
+          "Bản miễn phí bao gồm:",
+          [
+            "Tóm tắt và báo cáo cho từng ứng dụng một, trong ngày gần nhất và 7 ngày",
+            "Nhập mã và 5 lượt phát mã gần nhất",
+            "Tiện ích và khóa ứng dụng"
+          ],
+          "Pro có thêm:",
+          [
+            "Xem tất cả ứng dụng cùng lúc và trang chi tiết cho từng ứng dụng",
+            "Báo cáo 30 ngày và 1 năm",
+            "Tạo, sao chép và phát mã",
+            "Toàn bộ lịch sử phát mã và xuất CSV"
+          ]
+        ]
+      },
+      {
+        "heading": "4. Các gói và tự động gia hạn",
+        "body": [
+          "Pro có các gói đăng ký hằng tháng, hằng quý hoặc hằng năm, hoặc gói Trọn đời mua một lần. Giá là giá hiển thị trong ứng dụng và trong phần xác nhận thanh toán của Apple.",
+          "**Đăng ký tự động gia hạn.** Apple tính phí vào Tài khoản Apple của bạn khi bạn xác nhận mua, và tính phí tiếp trong vòng 24 giờ trước khi mỗi kỳ kết thúc, trừ khi bạn hủy ít nhất 24 giờ trước thời điểm đó.",
+          "Nếu bạn chuyển sang gói đăng ký khác, gói mới bắt đầu khi kỳ hiện tại kết thúc."
+        ]
+      },
+      {
+        "heading": "5. Hủy đăng ký",
+        "body": [
+          "Bạn có thể hủy bất kỳ lúc nào: trong ứng dụng Cài đặt của iPhone, chạm vào tên của bạn › Đăng ký › GoFollow. Hoặc trong GoFollow, mở Cài đặt › GoFollow Pro › “Quản lý đăng ký”. Pro vẫn hoạt động đến hết kỳ bạn đã thanh toán."
+        ]
+      },
+      {
+        "heading": "6. Trọn đời",
+        "body": [
+          "Trọn đời là gói mua một lần và không gia hạn. Gói này bao gồm các tính năng Pro trong suốt thời gian GoFollow còn được cung cấp. **Gói này không hủy đăng ký đang hoạt động.** Hãy tự hủy đăng ký để tránh bị tính thêm phí."
+        ]
+      },
+      {
+        "heading": "7. Hoàn tiền",
+        "body": [
+          "Apple xử lý việc thanh toán và hoàn tiền. Hãy yêu cầu hoàn tiền trên trang [Báo cáo sự cố](refund) của Apple. Pro kết thúc khi yêu cầu hoàn tiền được chấp thuận."
+        ]
+      },
+      {
+        "heading": "8. Khi Pro kết thúc",
+        "body": [
+          "Các giới hạn của bản miễn phí được áp dụng lại. Báo cáo, mã và lịch sử phát mã của bạn không bị xóa. Các lượt phát mã cũ hơn bị khóa cho đến khi bạn có lại Pro."
+        ]
+      },
+      {
+        "heading": "9. Tính sẵn có và trách nhiệm",
+        "body": [
+          "GoFollow phụ thuộc vào dịch vụ của Apple và các bên khác, và các dịch vụ này có thể thay đổi hoặc ngừng hoạt động. Chúng tôi cố gắng giữ cho ứng dụng ổn định, nhưng không thể cam kết ứng dụng luôn sẵn có hoặc không có lỗi. Chúng tôi không có bản sao dữ liệu của bạn và không thể khôi phục. Không nội dung nào ở đây hạn chế các quyền bạn có theo pháp luật."
+        ]
+      },
+      {
+        "heading": "10. Thay đổi",
+        "body": [
+          "Nếu các điều khoản này thay đổi, chúng tôi sẽ cập nhật trang này và ngày cập nhật. Xem thêm [Chính sách quyền riêng tư](privacy)."
+        ]
+      },
+      {
+        "heading": "Liên hệ với chúng tôi",
+        "body": ["{contact}"]
+      }
+    ]
+  }
+}

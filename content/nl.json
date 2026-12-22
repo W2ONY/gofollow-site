@@ -1,0 +1,295 @@
+{
+  "lang": "nl",
+  "app": "GoFollow",
+  "common": {
+    "nav_label": "Pagina’s",
+    "languages_label": "Talen",
+    "updated": "Laatst bijgewerkt: {date}",
+    "translation_note": "Deze vertaling is bedoeld als hulpmiddel. Wijkt ze af van de versie in vereenvoudigd Chinees, dan geldt de versie in vereenvoudigd Chinees.",
+    "operator": "Beheerder:",
+    "email": "E-mail:",
+    "reply": "We antwoorden binnen 15 werkdagen.",
+    "footer": "GoFollow is een onafhankelijke app. De app is niet verbonden aan Apple en wordt niet door Apple ondersteund. App Store en App Store Connect zijn handelsmerken van Apple Inc."
+  },
+  "support": {
+    "title": "Hulp en contact",
+    "description": "Hulp bij GoFollow: App Store Connect verbinden, dagrapporten, aanbiedingscodes, widgets en Pro.",
+    "sections": [
+      {
+        "heading": "Contact",
+        "body": [
+          "{contact}",
+          "Stuur ons nooit je .p8-privésleutel. We hebben die niet nodig om je te helpen."
+        ]
+      },
+      {
+        "heading": "Hoe verbind ik App Store Connect?",
+        "body": [
+          "Je hebt een API-teamsleutel (een .p8-bestand) nodig, met de bijbehorende Key ID, de Issuer ID en je leveranciersnummer. Open in GoFollow Instellingen › App Store Connect voor een uitleg met afbeeldingen waarin je ziet waar je alle vier vindt.",
+          "Een sleutel met de rol ‘Admin’ werkt met alle functies. Individuele sleutels kunnen geen verkooprapporten lezen. Je kunt een privésleutel maar één keer bij Apple downloaden, dus bewaar het bestand op een veilige plek."
+        ]
+      },
+      {
+        "heading": "Waarom zie ik de omzet van vandaag niet?",
+        "body": [
+          "GoFollow leest de dagelijkse verkooprapporten van Apple. Apple publiceert elk rapport de volgende dag, meestal vóór 8.00 uur Pacific-tijd (VS) en soms later. Ook de dagen volgen de Pacific-tijd, dus de datum van een rapport kan afwijken van je lokale datum."
+        ]
+      },
+      {
+        "heading": "Waarom komen de bedragen niet overeen met mijn betalingen van Apple?",
+        "body": [
+          "GoFollow toont wat klanten hebben betaald, vóór aftrek van belastingen en de commissie van Apple. Bedragen in andere valuta’s worden omgerekend tegen de nieuwste wisselkoers, ook die van eerdere dagen. Gebruik voor je boekhouding de financiële rapporten van Apple."
+        ]
+      },
+      {
+        "heading": "Omzet of aanbiedingscodes worden niet geladen. Wat moet ik controleren?",
+        "body": [
+          [
+            "De sleutel heeft de rol ‘Admin’ en is niet ingetrokken.",
+            "Het leveranciersnummer is hetzelfde als bij ‘Payments and Financial Reports’ in App Store Connect.",
+            "Je iPhone is online en de datum en tijd worden automatisch ingesteld."
+          ],
+          "Trek daarna omlaag om te vernieuwen. De eerste keer een heel jaar aan rapporten downloaden duurt even."
+        ]
+      },
+      {
+        "heading": "Waarom zie ik sommige onderdelen niet meer nadat ik verbinding heb gemaakt?",
+        "body": [
+          "Voordat je verbinding maakt, toont GoFollow demogegevens. De schatting van vandaag, de activiteitenlijst, taken, posities in categorieën, actieve abonnementen en MRR zie je alleen in de demogegevens."
+        ]
+      },
+      {
+        "heading": "Wanneer worden de widgets bijgewerkt?",
+        "body": [
+          "Widgets tonen het nieuwste dagrapport, en de datum op de widget is de datum van dat rapport. GoFollow zoekt naar nieuwe rapporten als de app open is en op de achtergrond wanneer iOS dat toestaat. Open GoFollow als een widget verouderd lijkt."
+        ]
+      },
+      {
+        "heading": "Hebben wijzigingen in aanbiedingscodes gevolgen voor App Store Connect?",
+        "body": [
+          "Ja. Als je verbonden bent, worden codes die je in GoFollow aanmaakt ook in App Store Connect aangemaakt. Je kunt ze niet verwijderen, alleen deactiveren, en een gedeactiveerde code kun je niet opnieuw activeren.",
+          "Codes importeren, codes markeren als uitgegeven, ingewisseld of ongeldig, en een geïmporteerde batch deactiveren verandert alleen de gegevens op je iPhone. Een code die als ongeldig is gemarkeerd, kan nog steeds worden ingewisseld."
+        ]
+      },
+      {
+        "heading": "Kan ik zien wie een code heeft ingewisseld?",
+        "body": [
+          "Nee. Apple meldt niet welke codes zijn gebruikt, dus je markeert ze zelf als ingewisseld."
+        ]
+      },
+      {
+        "heading": "Hoe kan ik Pro herstellen, opzeggen of laten terugbetalen?",
+        "body": [
+          [
+            "**Herstellen:** open Instellingen › GoFollow Pro en tik op ‘Herstel aankopen’. Gebruik de Apple Account waarmee je Pro hebt gekocht.",
+            "**Opzeggen:** open de app Instellingen op je iPhone en tik op je naam › Abonnementen › GoFollow. Zeg minstens 24 uur vóór het einde van de lopende periode op.",
+            "**Terugbetaling:** Apple handelt terugbetalingen af. Vraag er een aan op Apples pagina [Meld een probleem](refund)."
+          ],
+          "In de [gebruiksvoorwaarden](terms) lees je wat Pro omvat."
+        ]
+      },
+      {
+        "heading": "Hoe verbreek ik de verbinding of verwijder ik mijn gegevens?",
+        "body": [
+          "Open Instellingen › App Store Connect › Verbreek de verbinding. Hiermee verwijder je de sleutel, de rapporten en de widgetgegevens van je iPhone. Je lijst met uitgegeven codes en geïmporteerde codes blijven bewaard, zodat je ze weer kunt gebruiken als je opnieuw verbinding maakt.",
+          "Als je GoFollow verwijdert, verdwijnen ook die gegevens. Verbreek de verbinding voordat je de app verwijdert, want iOS kan de sleutel in de sleutelhanger bewaren. Trek een sleutel in App Store Connect in om hem overal onbruikbaar te maken."
+        ]
+      },
+      {
+        "heading": "Ik stap over op een nieuwe iPhone. Wat gebeurt er met mijn gegevens?",
+        "body": [
+          "De sleutel, rapporten en gegevens over codes zitten niet in iCloud- of computerreservekopieën. Maak op de nieuwe iPhone opnieuw verbinding, dan worden de rapporten opnieuw gedownload. Gegevens over codes kun je niet overzetten. Met Pro kun je ze als CSV-bestand exporteren om een kopie te bewaren."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacybeleid",
+    "description": "Wat GoFollow op je iPhone bewaart, met welke diensten de app verbinding maakt en hoe je je gegevens verwijdert.",
+    "sections": [
+      {
+        "body": [
+          "GoFollow wordt ontwikkeld en beheerd door Wang Yunzhao (‘wij’). In dit beleid leggen we uit hoe de app met je gegevens omgaat."
+        ]
+      },
+      {
+        "heading": "Samenvatting",
+        "body": [
+          [
+            "GoFollow heeft geen accounts en we hebben er geen server voor. We kunnen je sleutel, je omzet en je gegevens over codes niet zien.",
+            "Je iPhone stuurt verzoeken rechtstreeks naar Apple.",
+            "Er zijn geen advertenties, analysediensten, tracking of SDK’s van derden."
+          ]
+        ]
+      },
+      {
+        "heading": "Wat er op je iPhone wordt bewaard",
+        "body": [
+          [
+            "**Verbindingsgegevens:** je .p8-privésleutel, Key ID, Issuer ID en leveranciersnummer. Ze staan alleen in de sleutelhanger van dit apparaat en worden niet gesynchroniseerd met iCloud.",
+            "**Rapporten:** dagelijkse verkooprapporten van maximaal een jaar, de lijst met je apps en wisselkoersen.",
+            "**Gegevens over codes:** codes die je importeert of uitgeeft, met de ontvanger, het kanaal, de notitie en de status die je invoert, en je uitleg voor inwisselen.",
+            "**Instellingen:** bijvoorbeeld je valuta, weergave, appvergrendeling en Pro-status."
+          ],
+          "Rapporten, gegevens over codes en widgetgegevens worden niet opgenomen in iCloud- en computerreservekopieën. Als je namen van anderen invoert, beperk je dan tot wat nodig is."
+        ]
+      },
+      {
+        "heading": "Diensten waarmee GoFollow verbinding maakt",
+        "body": [
+          [
+            "**App Store Connect (Apple):** GoFollow leest je apps, dagelijkse verkooprapporten, in-app-aankopen en aanbiedingscodes. Er verandert alleen iets als je codes aanmaakt of deactiveert. Verzoeken worden ondertekend met een token dat kort geldig is. De privésleutel zelf wordt nooit verstuurd.",
+            "**App Store (Apple):** een openbare zoekdienst ontvangt de ID’s van je apps en geeft symbolen, versies en beoordelingen terug. Ook aankopen van Pro lopen via de App Store.",
+            "**ExchangeRate-API:** levert [wisselkoersen](rates) van open.er-api.com. Het verzoek bevat geen gegevens over je sleutel, omzet of apps."
+          ],
+          "Zoals bij elke internetverbinding ziet elke dienst je IP-adres. Apple verwerkt deze gegevens volgens het eigen [privacybeleid](apple-privacy)."
+        ]
+      },
+      {
+        "heading": "Vernieuwen op de achtergrond",
+        "body": [
+          "Zolang je verbonden bent, kan iOS GoFollow kort op de achtergrond uitvoeren om Apple om nieuwe dagrapporten te vragen en wisselkoersen bij te werken. Je kunt dit uitschakelen in de app Instellingen op je iPhone, via Algemeen › Ververs op achtergrond."
+        ]
+      },
+      {
+        "heading": "Widgets",
+        "body": [
+          "GoFollow bewaart voor de widgets een klein overzicht op je iPhone: namen en ID’s van apps, valuta en maximaal 14 dagen aan omzet, aankopen en terugbetalingen. Je sleutel zit er nooit in. Widgets zijn zichtbaar op het beginscherm en toegangsscherm. Je kunt bedragen verbergen in de instellingen van GoFollow."
+        ]
+      },
+      {
+        "heading": "Appvergrendeling, kopiëren en delen",
+        "body": [
+          "Als je de appvergrendeling inschakelt, controleert iOS je gezicht, vingerafdruk of toegangscode en laat het GoFollow alleen weten of die klopt. Codes en CSV-bestanden verlaten de app alleen als je ze kopieert of deelt, en gaan naar de plek die jij kiest."
+        ]
+      },
+      {
+        "heading": "Je gegevens verwijderen",
+        "body": [
+          [
+            "**De verbinding verbreken** in GoFollow verwijdert de sleutel, de rapporten en het widgetoverzicht. Gegevens over codes, geïmporteerde codes en instellingen blijven op je iPhone.",
+            "**De app verwijderen** wist alles behalve de sleutel, die iOS in de sleutelhanger kan bewaren. GoFollow wist de sleutel zodra je de app na een nieuwe installatie voor het eerst opent. Wil je hem meteen verwijderen, verbreek dan de verbinding voordat je de app verwijdert.",
+            "**De sleutel intrekken** in App Store Connect beëindigt alle toegang met die sleutel."
+          ],
+          "We hebben geen kopie van je gegevens en kunnen ze niet herstellen."
+        ]
+      },
+      {
+        "heading": "Deze website en e-mail",
+        "body": [
+          "Deze pagina’s plaatsen geen cookies en laden niets van andere sites. Ze worden gehost op GitHub Pages, en GitHub kan je IP-adres vastleggen volgens de eigen [privacyverklaring](github-privacy). Als je ons mailt, gebruiken we je adres en bericht alleen om te antwoorden."
+        ]
+      },
+      {
+        "heading": "Kinderen",
+        "body": [
+          "GoFollow is een hulpmiddel voor appontwikkelaars en is niet gericht op kinderen."
+        ]
+      },
+      {
+        "heading": "Wijzigingen",
+        "body": [
+          "Als dit beleid verandert, werken we deze pagina en de datum bij. Als een toekomstige versie gegevens naar ons moet sturen, vragen we eerst je toestemming."
+        ]
+      },
+      {
+        "heading": "Contact",
+        "body": ["{contact}"]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Gebruiksvoorwaarden",
+    "description": "Voorwaarden voor het gebruik van GoFollow, wat Pro omvat, automatische verlenging, opzegging en terugbetalingen.",
+    "sections": [
+      {
+        "body": [
+          "Deze voorwaarden gelden tussen jou en Wang Yunzhao (‘wij’), de beheerder van GoFollow. Ze vormen een aanvulling op Apples [standaardlicentieovereenkomst voor eindgebruikers (EULA)](eula), die op de app van toepassing is. Bij tegenstrijdigheid heeft de overeenkomst van Apple voorrang."
+        ]
+      },
+      {
+        "heading": "1. GoFollow gebruiken",
+        "body": [
+          [
+            "Verbind alleen accounts die je mag gebruiken en houd je aan je overeenkomsten met Apple.",
+            "Bewaar je privésleutel veilig. Trek hem in App Store Connect in als je denkt dat iemand anders hem heeft.",
+            "Codes die je aanmaakt of deactiveert terwijl je verbonden bent, veranderen meteen je App Store Connect-account. Controleer ze voordat je bevestigt.",
+            "Je bent verantwoordelijk voor de codes die je uitgeeft en voor de gegevens over ontvangers die je invoert."
+          ]
+        ]
+      },
+      {
+        "heading": "2. Over de cijfers",
+        "body": [
+          "De cijfers komen uit de dagelijkse verkooprapporten van Apple. Die verschijnen meestal de volgende dag en kunnen te laat, onvolledig of later gecorrigeerd zijn. Omzet is de prijs die klanten hebben betaald, vóór aftrek van belastingen en de commissie van Apple. Omgerekende bedragen zijn een benadering. De cijfers zijn een indicatie en niet bedoeld voor boekhouding of belasting."
+        ]
+      },
+      {
+        "heading": "3. Gratis versie en Pro",
+        "body": [
+          "De gratis versie omvat:",
+          [
+            "Overzicht en rapporten voor één app tegelijk, voor de laatste dag en 7 dagen",
+            "Codes importeren en de 5 laatst uitgegeven codes",
+            "Widgets en de appvergrendeling"
+          ],
+          "Met Pro krijg je ook:",
+          [
+            "Alle apps samen en een detailpagina voor elke app",
+            "Rapporten over 30 dagen en 1 jaar",
+            "Codes aanmaken, kopiëren en uitgeven",
+            "Alle uitgegeven codes en CSV-export"
+          ]
+        ]
+      },
+      {
+        "heading": "4. Abonnementen en automatische verlenging",
+        "body": [
+          "Pro is verkrijgbaar als abonnement per maand, kwartaal of jaar, of als eenmalige aankoop (Levenslang). Je betaalt de prijs die in de app en in Apples betalingsbevestiging staat.",
+          "**Abonnementen worden automatisch verlengd.** Apple brengt de kosten in rekening via je Apple Account wanneer je de aankoop bevestigt, en daarna steeds binnen 24 uur vóór het einde van een periode, tenzij je minstens 24 uur daarvoor opzegt.",
+          "Als je overstapt op een ander abonnement, gaat dat in wanneer de lopende periode eindigt."
+        ]
+      },
+      {
+        "heading": "5. Opzeggen",
+        "body": [
+          "Je kunt op elk moment opzeggen: open de app Instellingen op je iPhone en tik op je naam › Abonnementen › GoFollow. Of open in GoFollow Instellingen › GoFollow Pro › Beheer abonnement. Pro blijft actief tot het einde van de periode waarvoor je hebt betaald."
+        ]
+      },
+      {
+        "heading": "6. Levenslang",
+        "body": [
+          "Levenslang is een eenmalige aankoop die niet wordt verlengd. Je krijgt de Pro-functies zolang GoFollow wordt aangeboden. **Een actief abonnement wordt hierdoor niet opgezegd.** Zeg het zelf op om verdere kosten te voorkomen."
+        ]
+      },
+      {
+        "heading": "7. Terugbetalingen",
+        "body": [
+          "Apple handelt betalingen en terugbetalingen af. Vraag een terugbetaling aan op Apples pagina [Meld een probleem](refund). Pro eindigt zodra een terugbetaling is toegekend."
+        ]
+      },
+      {
+        "heading": "8. Als Pro eindigt",
+        "body": [
+          "De beperkingen van de gratis versie gelden dan weer. Je rapporten, codes en gegevens worden niet verwijderd. Oudere gegevens over uitgegeven codes zijn vergrendeld totdat je weer Pro hebt."
+        ]
+      },
+      {
+        "heading": "9. Beschikbaarheid en aansprakelijkheid",
+        "body": [
+          "GoFollow is afhankelijk van diensten van Apple en anderen, die kunnen veranderen of stoppen. We doen ons best om de app betrouwbaar te houden, maar kunnen niet beloven dat die altijd beschikbaar of foutloos is. We hebben geen kopie van je gegevens en kunnen ze niet herstellen. Niets in deze voorwaarden beperkt je wettelijke rechten."
+        ]
+      },
+      {
+        "heading": "10. Wijzigingen",
+        "body": [
+          "Als deze voorwaarden veranderen, werken we deze pagina en de datum bij. Zie ook het [privacybeleid](privacy)."
+        ]
+      },
+      {
+        "heading": "Contact",
+        "body": ["{contact}"]
+      }
+    ]
+  }
+}

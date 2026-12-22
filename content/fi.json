@@ -1,0 +1,299 @@
+{
+  "lang": "fi",
+  "app": "GoFollow",
+  "common": {
+    "nav_label": "Sivut",
+    "languages_label": "Kielet",
+    "updated": "Päivitetty viimeksi: {date}",
+    "translation_note": "Tämä käännös on tarkoitettu avuksi. Jos se poikkeaa yksinkertaistetun kiinan versiosta, noudatetaan yksinkertaistetun kiinan versiota.",
+    "operator": "Ylläpitäjä:",
+    "email": "Sähköposti:",
+    "reply": "Vastaamme 15 arkipäivän kuluessa.",
+    "footer": "GoFollow on itsenäinen appi. Sillä ei ole yhteyttä Appleen, eikä Apple ole hyväksynyt tai suositellut sitä. App Store ja App Store Connect ovat Apple Inc:n tavaramerkkejä."
+  },
+  "support": {
+    "title": "Ohjeet ja yhteydenotto",
+    "description": "Apua GoFollow’n käyttöön: App Store Connectin yhdistäminen, päivittäiset raportit, tarjouskoodit, widgetit ja Pro.",
+    "sections": [
+      {
+        "heading": "Ota yhteyttä",
+        "body": [
+          "{contact}",
+          "Älä koskaan lähetä meille yksityistä .p8-avaintasi. Emme tarvitse sitä auttaaksemme sinua."
+        ]
+      },
+      {
+        "heading": "Miten yhdistän App Store Connectin?",
+        "body": [
+          "Tarvitset tiimin API-avaimen (.p8-tiedosto), sen Key ID:n, Issuer ID:n ja toimittajanumerosi. Avaa GoFollow’ssa Asetukset › App Store Connect, niin näet kuvaohjeen kaikkien neljän löytämiseen.",
+          "Admin-roolin avaimella toimivat kaikki ominaisuudet. Henkilökohtaisilla avaimilla ei voi lukea myyntiraportteja. Applelta yksityisen avaimen voi ladata vain kerran, joten säilytä tiedosto turvallisessa paikassa."
+        ]
+      },
+      {
+        "heading": "Miksi en näe tämän päivän myyntiä?",
+        "body": [
+          "GoFollow lukee Applen päivittäiset myyntiraportit. Apple julkaisee raportin seuraavana päivänä, yleensä viimeistään klo 8 Yhdysvaltain Tyynenmeren aikaa ja joskus myöhemmin. Myös päivät noudattavat Tyynenmeren aikaa, joten raportin päivä voi poiketa paikallisesta päivästäsi."
+        ]
+      },
+      {
+        "heading": "Miksi summat eivät vastaa Applen minulle maksamia summia?",
+        "body": [
+          "GoFollow näyttää asiakkaiden maksamat summat ennen veroja ja Applen komissiota. Muissa valuutoissa olevat summat, myös aiempien päivien, muunnetaan uusimmalla valuuttakurssilla. Käytä kirjanpidossa Applen talousraportteja."
+        ]
+      },
+      {
+        "heading": "Myynti tai tarjouskoodit eivät lataudu. Mitä tarkistan?",
+        "body": [
+          [
+            "Avaimella on Admin-rooli eikä sitä ole kumottu.",
+            "Toimittajanumero on sama kuin App Store Connectin sivulla Payments and Financial Reports.",
+            "iPhonessasi on verkkoyhteys, ja päivämäärä ja aika asetetaan automaattisesti."
+          ],
+          "Päivitä sitten vetämällä alas. Koko vuoden raporttien ensimmäinen lataus kestää jonkin aikaa."
+        ]
+      },
+      {
+        "heading": "Miksi osa osioista puuttuu yhdistämisen jälkeen?",
+        "body": [
+          "Ennen yhdistämistä GoFollow näyttää esimerkkitietoja. Tämän päivän arvio, tapahtumat, hoidettavat asiat, sijoitus kategoriassa, aktiiviset tilaukset ja MRR näkyvät vain esimerkkitiedoissa."
+        ]
+      },
+      {
+        "heading": "Milloin widgetit päivittyvät?",
+        "body": [
+          "Widgetit näyttävät uusimman päivän raportin, ja niissä näkyvä päivä on raportin päivä. GoFollow tarkistaa uudet raportit, kun se on avoinna, ja taustalla silloin, kun iOS sallii sen. Jos widget näyttää vanhentuneelta, avaa GoFollow."
+        ]
+      },
+      {
+        "heading": "Vaikuttavatko tarjouskoodien muutokset App Store Connectiin?",
+        "body": [
+          "Kyllä. Kun yhteys on muodostettu, GoFollow’ssa luodut koodit luodaan App Store Connectiin. Niitä ei voi poistaa, ainoastaan ottaa pois käytöstä, eikä käytöstä poistettua koodia voi ottaa takaisin käyttöön.",
+          "Koodien tuominen, niiden merkitseminen annetuiksi, lunastetuiksi tai mitätöidyiksi sekä tuodun erän poistaminen käytöstä muuttavat vain iPhonesi tietoja. Mitätöidyksi merkityn koodin voi edelleen lunastaa."
+        ]
+      },
+      {
+        "heading": "Näenkö, kuka lunasti koodin?",
+        "body": [
+          "Et. Apple ei kerro, mitkä koodit on käytetty, joten merkitset ne itse lunastetuiksi."
+        ]
+      },
+      {
+        "heading": "Miten palautan tai perun Pron tai saan siitä hyvityksen?",
+        "body": [
+          [
+            "**Palautus:** avaa Asetukset › GoFollow Pro ja napauta Palauta ostot. Käytä Apple-tiliä, jolla ostit Pron.",
+            "**Peruminen:** napauta iPhonen Asetukset-apissa nimeäsi › Tilaukset › GoFollow. Peru vähintään 24 tuntia ennen nykyisen jakson päättymistä.",
+            "**Hyvitys:** Apple käsittelee hyvitykset. Pyydä hyvitystä Applen [Ilmoita ongelmasta](refund) -sivulla."
+          ],
+          "[Käyttöehdoissa](terms) kerrotaan, mitä Pro sisältää."
+        ]
+      },
+      {
+        "heading": "Miten katkaisen yhteyden tai poistan tietoni?",
+        "body": [
+          "Avaa Asetukset › App Store Connect › Katkaise tämän tilin yhteys. Tämä poistaa avaimen, raportit ja widgetien tiedot iPhonestasi. Kooditiedot ja tuodut koodit säilyvät, joten voit käyttää niitä, jos yhdistät uudelleen.",
+          "GoFollow’n poistaminen poistaa myös nämä tiedot. Katkaise yhteys ennen apin poistamista, sillä iOS voi säilyttää avaimen avainnipussa. Jos haluat, ettei avainta voi käyttää missään, kumoa se App Store Connectissa."
+        ]
+      },
+      {
+        "heading": "Vaihdan uuteen iPhoneen. Mitä tiedoilleni tapahtuu?",
+        "body": [
+          "Avain, raportit ja kooditiedot eivät sisälly iCloud- tai tietokonevarmuuskopioihin. Yhdistä uudessa iPhonessa uudelleen, niin raportit ladataan uudelleen. Kooditietoja ei voi siirtää. Prolla voit viedä ne CSV-tiedostoon ja säilyttää kopion."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Tietosuojakäytäntö",
+    "description": "Mitä GoFollow tallentaa iPhoneesi, mihin palveluihin se on yhteydessä ja miten poistat tietosi.",
+    "sections": [
+      {
+        "body": [
+          "GoFollow’n kehittäjä ja ylläpitäjä on Wang Yunzhao (”me”). Tässä käytännössä kerrotaan, miten appi käsittelee tietojasi."
+        ]
+      },
+      {
+        "heading": "Yhteenveto",
+        "body": [
+          [
+            "GoFollow’ssa ei ole käyttäjätilejä, eikä meillä ole sille palvelinta. Emme näe avaintasi, myyntiäsi tai kooditietojasi.",
+            "iPhonesi lähettää pyynnöt suoraan Applelle.",
+            "Apissa ei ole mainoksia, analytiikkaa, seurantaa tai muiden osapuolten SDK:ita."
+          ]
+        ]
+      },
+      {
+        "heading": "Mitä iPhoneesi tallennetaan",
+        "body": [
+          [
+            "**Yhdistämisen tiedot:** yksityinen .p8-avaimesi, Key ID, Issuer ID ja toimittajanumero. Ne säilytetään vain tämän laitteen avainnipussa, eikä niitä synkronoida iCloudiin.",
+            "**Raportit:** päivittäiset myyntiraportit enintään vuoden ajalta, appiluettelosi ja valuuttakurssit.",
+            "**Kooditiedot:** tuomasi tai antamasi koodit sekä syöttämäsi saaja, kanava, huomautus, tila ja lunastusohje.",
+            "**Asetukset:** esimerkiksi valuutta, ulkoasu, apin lukitus ja Pro-tila."
+          ],
+          "Raportit, kooditiedot ja widgetien tiedot jätetään pois iCloud- ja tietokonevarmuuskopioista. Jos syötät muiden ihmisten nimiä, kirjaa vain tarpeellinen."
+        ]
+      },
+      {
+        "heading": "Palvelut, joihin GoFollow on yhteydessä",
+        "body": [
+          [
+            "**App Store Connect (Apple):** GoFollow lukee appisi, päivittäiset myyntiraportit, appien sisäiset ostot ja tarjouskoodit. Se muuttaa tietoja vain, kun luot koodeja tai poistat niitä käytöstä. Pyynnöt allekirjoitetaan lyhytaikaisella tunnisteella. Itse yksityistä avainta ei koskaan lähetetä.",
+            "**App Store (Apple):** julkinen hakupalvelu saa appiesi tunnukset ja palauttaa kuvakkeet, versiot ja arviot. Myös Pron ostot tehdään App Storen kautta.",
+            "**ExchangeRate-API:** toimittaa [valuuttakurssit](rates) osoitteesta open.er-api.com. Pyynnössä ei ole avainta, myyntitietoja tai tietoja apeistasi."
+          ],
+          "Kuten missä tahansa verkkoyhteydessä, palvelut näkevät IP-osoitteesi. Apple käsittelee näitä tietoja oman [tietosuojakäytäntönsä](apple-privacy) mukaisesti."
+        ]
+      },
+      {
+        "heading": "Päivitys taustalla",
+        "body": [
+          "Kun yhteys on muodostettu, iOS voi käynnistää GoFollow’n hetkeksi taustalla, jotta se voi kysyä Applelta uusia päivittäisiä raportteja ja päivittää valuuttakurssit. Voit laittaa tämän pois päältä iPhonen Asetukset-apissa kohdassa Yleiset › Apin päivitys taustalla."
+        ]
+      },
+      {
+        "heading": "Widgetit",
+        "body": [
+          "GoFollow tallentaa iPhoneesi widgetejä varten pienen yhteenvedon: appien nimet ja tunnukset, valuutan sekä enintään 14 päivän myynnin, ostot ja hyvitykset. Siinä ei koskaan ole avaintasi. Widgetit voivat näkyä Koti-valikossa ja lukitulla näytöllä. Voit piilottaa summat GoFollow’n asetuksissa."
+        ]
+      },
+      {
+        "heading": "Apin lukitus, kopiointi ja jakaminen",
+        "body": [
+          "Jos laitat apin lukituksen päälle, iOS tarkistaa kasvosi, sormenjälkesi tai pääsykoodisi ja kertoo GoFollow’lle vain, onnistuiko tunnistus. Koodit ja CSV-tiedostot poistuvat apista vain, kun kopioit tai jaat ne, ja menevät valitsemaasi paikkaan."
+        ]
+      },
+      {
+        "heading": "Tietojen poistaminen",
+        "body": [
+          [
+            "**Yhteyden katkaiseminen** GoFollow’ssa poistaa avaimen, raportit ja widgetien yhteenvedon. Kooditiedot, tuodut koodit ja asetukset säilyvät iPhonessasi.",
+            "**Apin poistaminen** poistaa kaiken paitsi avaimen, jonka iOS voi säilyttää avainnipussa. GoFollow poistaa sen, kun appi avataan ensimmäisen kerran uudelleenasennuksen jälkeen. Jos haluat poistaa avaimen heti, katkaise yhteys ennen apin poistamista.",
+            "**Avaimen kumoaminen** App Store Connectissa estää kaiken käytön sillä."
+          ],
+          "Meillä ei ole kopiota tiedoistasi, emmekä voi palauttaa niitä."
+        ]
+      },
+      {
+        "heading": "Tämä sivusto ja sähköposti",
+        "body": [
+          "Nämä sivut eivät käytä evästeitä eivätkä lataa mitään muilta sivustoilta. Ne sijaitsevat GitHub Pagesissa, ja GitHub voi kirjata IP-osoitteesi [tietosuojalausuntonsa](github-privacy) mukaisesti. Jos lähetät meille sähköpostia, käytämme osoitettasi ja viestiäsi vain vastaamiseen."
+        ]
+      },
+      {
+        "heading": "Lapset",
+        "body": [
+          "GoFollow on työkalu appien kehittäjille, eikä sitä ole suunnattu lapsille."
+        ]
+      },
+      {
+        "heading": "Muutokset",
+        "body": [
+          "Jos tämä käytäntö muuttuu, päivitämme tämän sivun ja sen päiväyksen. Jos jonkin tulevan version täytyy lähettää tietojasi meille, pyydämme ensin suostumuksesi."
+        ]
+      },
+      {
+        "heading": "Ota yhteyttä",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Käyttöehdot",
+    "description": "GoFollow’n käyttöehdot, Pron sisältö, automaattinen uusiutuminen, peruminen ja hyvitykset.",
+    "sections": [
+      {
+        "body": [
+          "Nämä ehdot ovat sinun ja GoFollow’n ylläpitäjän Wang Yunzhaon (”me”) välisiä. Ne täydentävät Applen [vakiomuotoista loppukäyttäjän käyttöoikeussopimusta](eula), jota sovelletaan appiin. Jos ne ovat ristiriidassa, noudatetaan Applen sopimusta."
+        ]
+      },
+      {
+        "heading": "1. GoFollow’n käyttäminen",
+        "body": [
+          [
+            "Yhdistä vain tilejä, joita sinulla on lupa käyttää, ja noudata Applen kanssa tekemiäsi sopimuksia.",
+            "Säilytä yksityinen avaimesi turvassa. Kumoa se App Store Connectissa, jos epäilet, että joku muu on saanut sen.",
+            "Koodit, jotka luot tai poistat käytöstä yhteyden ollessa muodostettuna, muuttavat App Store Connect -tiliäsi heti. Tarkista ne ennen vahvistamista.",
+            "Vastaat antamistasi koodeista ja syöttämistäsi saajien tiedoista."
+          ]
+        ]
+      },
+      {
+        "heading": "2. Tietoa luvuista",
+        "body": [
+          "Luvut tulevat Applen päivittäisistä myyntiraporteista. Ne julkaistaan yleensä seuraavana päivänä ja voivat olla myöhässä, puutteellisia tai korjattuja. Myynti tarkoittaa asiakkaiden maksamia hintoja ennen veroja ja Applen komissiota, ja muunnetut summat ovat likimääräisiä. Luvut ovat suuntaa antavia, eivät kirjanpitoa tai verotusta varten."
+        ]
+      },
+      {
+        "heading": "3. Ilmaisversio ja Pro",
+        "body": [
+          "Ilmaisversio sisältää:",
+          [
+            "Yhteenvedon ja raportit yhdestä apista kerrallaan, uusimmalta päivältä ja 7 päivältä",
+            "Koodien tuomisen ja 5 uusinta merkintää annetuista koodeista",
+            "Widgetit ja apin lukituksen"
+          ],
+          "Pro lisää:",
+          [
+            "Kaikki apit yhdessä ja tietosivun jokaiselle apille",
+            "Raportit 30 päivältä ja 1 vuodelta",
+            "Koodien luomisen, kopioinnin ja antamisen",
+            "Kaikki merkinnät annetuista koodeista ja CSV-viennin"
+          ]
+        ]
+      },
+      {
+        "heading": "4. Tilaukset ja automaattinen uusiutuminen",
+        "body": [
+          "Pro on saatavilla kuukausi-, neljännesvuosi- tai vuositilauksena tai elinikäisenä kertaostona. Hinta on se, joka näkyy apissa ja Applen maksuvahvistuksessa.",
+          "**Tilaukset uusiutuvat automaattisesti.** Apple veloittaa Apple-tiliäsi, kun vahvistat oston, ja uudelleen 24 tunnin sisällä ennen kunkin jakson päättymistä, ellet peru tilausta vähintään 24 tuntia ennen päättymistä.",
+          "Jos vaihdat toiseen tilaukseen, se alkaa, kun nykyinen jakso päättyy."
+        ]
+      },
+      {
+        "heading": "5. Peruminen",
+        "body": [
+          "Voit perua milloin tahansa: napauta iPhonen Asetukset-apissa nimeäsi › Tilaukset › GoFollow. Tai avaa GoFollow’ssa Asetukset › GoFollow Pro › Hallitse tilausta. Pro on käytössä maksamasi jakson loppuun."
+        ]
+      },
+      {
+        "heading": "6. Elinikäinen",
+        "body": [
+          "Elinikäinen on kertaosto, joka ei uusiudu. Se kattaa Pro-ominaisuudet niin kauan kuin GoFollow on tarjolla. **Se ei peru voimassa olevaa tilausta.** Peru tilaus itse, jotta sinua ei enää veloiteta."
+        ]
+      },
+      {
+        "heading": "7. Hyvitykset",
+        "body": [
+          "Apple käsittelee maksut ja hyvitykset. Pyydä hyvitystä Applen [Ilmoita ongelmasta](refund) -sivulla. Pro päättyy, kun hyvitys myönnetään."
+        ]
+      },
+      {
+        "heading": "8. Kun Pro päättyy",
+        "body": [
+          "Ilmaisversion rajat ovat taas voimassa. Raporttejasi, koodejasi ja merkintöjäsi ei poisteta. Vanhemmat merkinnät ovat lukittuina, kunnes sinulla on taas Pro."
+        ]
+      },
+      {
+        "heading": "9. Saatavuus ja vastuu",
+        "body": [
+          "GoFollow on riippuvainen Applen ja muiden palveluista, jotka voivat muuttua tai päättyä. Pyrimme pitämään sen luotettavana, mutta emme voi luvata, että se on aina käytettävissä tai virheetön. Meillä ei ole kopiota tiedoistasi, emmekä voi palauttaa niitä. Mikään näissä ehdoissa ei rajoita lakisääteisiä oikeuksiasi."
+        ]
+      },
+      {
+        "heading": "10. Muutokset",
+        "body": [
+          "Jos nämä ehdot muuttuvat, päivitämme tämän sivun ja sen päiväyksen. Katso myös [tietosuojakäytäntö](privacy)."
+        ]
+      },
+      {
+        "heading": "Ota yhteyttä",
+        "body": [
+          "{contact}"
+        ]
+      }
+    ]
+  }
+}
