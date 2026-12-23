@@ -194,9 +194,7 @@
       },
       {
         "heading": "Ota yhteyttä",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   },
@@ -249,6 +247,7 @@
         "body": [
           "Pro on saatavilla kuukausi-, neljännesvuosi- tai vuositilauksena tai elinikäisenä kertaostona. Hinta on se, joka näkyy apissa ja Applen maksuvahvistuksessa.",
           "**Tilaukset uusiutuvat automaattisesti.** Apple veloittaa Apple-tiliäsi, kun vahvistat oston, ja uudelleen 24 tunnin sisällä ennen kunkin jakson päättymistä, ellet peru tilausta vähintään 24 tuntia ennen päättymistä.",
+          "Uusilla tilaajilla vuositilaus voi alkaa ilmaisella kokeilujaksolla. Sen pituus näkyy apissa ja Applen maksuvahvistuksessa. Kokeilujakson päättyessä tilaus muuttuu maksulliseksi, ellet peru sitä vähintään 24 tuntia ennen päättymistä.",
           "Jos vaihdat toiseen tilaukseen, se alkaa, kun nykyinen jakso päättyy."
         ]
       },
@@ -290,9 +289,7 @@
       },
       {
         "heading": "Ota yhteyttä",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   }

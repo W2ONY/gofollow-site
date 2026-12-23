@@ -194,9 +194,7 @@
       },
       {
         "heading": "Kontaktirajte nas",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   },
@@ -249,6 +247,7 @@
         "body": [
           "Pro je dostupan kao mjesečna, tromjesečna ili godišnja pretplata ili kao jednokratna doživotna kupnja. Vrijedi cijena prikazana u aplikaciji i u Appleovoj potvrdi plaćanja.",
           "**Pretplate se automatski obnavljaju.** Apple tereti vaš Apple račun kad potvrdite kupnju i ponovno unutar 24 sata prije kraja svakog razdoblja, osim ako ne otkažete najmanje 24 sata prije kraja.",
+          "Godišnja pretplata za nove pretplatnike može započeti besplatnim probnim razdobljem. Vrijedi trajanje prikazano u aplikaciji i u Appleovoj potvrdi plaćanja. Kad probno razdoblje završi, pretplata se počinje naplaćivati, osim ako je ne otkažete najmanje 24 sata prije njegova kraja.",
           "Ako prijeđete na drugu pretplatu, ona počinje kad završi trenutačno razdoblje."
         ]
       },
@@ -290,9 +289,7 @@
       },
       {
         "heading": "Kontaktirajte nas",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   }

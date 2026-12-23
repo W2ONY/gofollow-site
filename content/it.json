@@ -194,9 +194,7 @@
       },
       {
         "heading": "Contattaci",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   },
@@ -249,6 +247,7 @@
         "body": [
           "Pro è disponibile come abbonamento mensile, trimestrale o annuale, oppure come acquisto una tantum a vita. Il prezzo è quello mostrato nell’app e nella conferma di pagamento di Apple.",
           "**Gli abbonamenti si rinnovano automaticamente.** Apple addebita l’importo sul tuo Apple Account quando confermi l’acquisto e poi nelle 24 ore precedenti la fine di ogni periodo, a meno che tu non annulli almeno 24 ore prima della scadenza.",
+          "L’abbonamento annuale può iniziare con una prova gratuita per i nuovi abbonati; la durata è quella mostrata nell’app e nella conferma di pagamento di Apple. Al termine della prova diventa un abbonamento a pagamento, a meno che tu non annulli almeno 24 ore prima della scadenza.",
           "Se passi a un altro abbonamento, il nuovo inizia al termine del periodo in corso."
         ]
       },
@@ -290,9 +289,7 @@
       },
       {
         "heading": "Contattaci",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   }

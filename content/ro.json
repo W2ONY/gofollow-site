@@ -194,9 +194,7 @@
       },
       {
         "heading": "Contactați-ne",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   },
@@ -249,6 +247,7 @@
         "body": [
           "Pro este disponibil ca abonament lunar, trimestrial sau anual ori ca achiziție unică, pe viață. Prețul este cel afișat în aplicație și în confirmarea de plată de la Apple.",
           "**Abonamentele se reînnoiesc automat.** Apple taxează contul dvs. Apple când confirmați achiziția și din nou în ultimele 24 de ore ale fiecărei perioade, dacă nu anulați cu cel puțin 24 de ore înainte de sfârșitul acesteia.",
+          "Abonamentul anual poate începe cu o perioadă de probă gratuită pentru abonații noi; durata este cea afișată în aplicație și în confirmarea de plată de la Apple. La sfârșitul perioadei de probă, acesta devine abonament cu plată, dacă nu anulați cu cel puțin 24 de ore înainte.",
           "Dacă treceți la alt abonament, acesta începe când se încheie perioada curentă."
         ]
       },
@@ -290,9 +289,7 @@
       },
       {
         "heading": "Contactați-ne",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   }

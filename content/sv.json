@@ -247,6 +247,7 @@
         "body": [
           "Pro finns som abonnemang per månad, kvartal eller år, eller som ett engångsköp (Livstid). Priset är det som visas i appen och i Apples betalningsbekräftelse.",
           "**Abonnemang förnyas automatiskt.** Apple debiterar ditt Apple-konto när du bekräftar köpet och därefter inom 24 timmar före slutet av varje period, om du inte säger upp abonnemanget minst 24 timmar i förväg.",
+          "Årsabonnemanget kan börja med en gratis provperiod för nya abonnenter. Hur lång den är visas i appen och i Apples betalningsbekräftelse. När provperioden går ut övergår den i ett betalt abonnemang, om du inte säger upp det minst 24 timmar i förväg.",
           "Om du byter till ett annat abonnemang börjar det gälla när den aktuella perioden går ut."
         ]
       },

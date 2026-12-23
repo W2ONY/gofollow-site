@@ -247,6 +247,7 @@
         "body": [
           "Pro is available as a monthly, quarterly or yearly subscription, or as a one-time lifetime purchase. The price is the one shown in the app and in Apple’s payment confirmation.",
           "**Subscriptions renew automatically.** Apple charges your Apple Account when you confirm the purchase, and again within 24 hours before each period ends, unless you cancel at least 24 hours before then.",
+          "The yearly subscription may start with a free trial for new subscribers; its length is shown in the app and in Apple’s payment confirmation. When the trial ends, it becomes a paid subscription unless you cancel at least 24 hours before then.",
           "If you switch to another subscription, it starts when the current period ends."
         ]
       },

@@ -194,9 +194,7 @@
       },
       {
         "heading": "Kontakt",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   },
@@ -249,6 +247,7 @@
         "body": [
           "Pro jest dostępne w subskrypcji miesięcznej, kwartalnej lub rocznej albo jako jednorazowy zakup na zawsze. Obowiązuje cena widoczna w aplikacji i w potwierdzeniu płatności Apple.",
           "**Subskrypcje odnawiają się automatycznie.** Apple obciąża Twoje konto Apple po potwierdzeniu zakupu, a następnie w ciągu 24 godzin przed końcem każdego okresu, chyba że anulujesz subskrypcję co najmniej 24 godziny przed jego końcem.",
+          "Subskrypcja roczna może obejmować bezpłatny okres próbny dla nowych subskrybentów. Obowiązuje czas trwania widoczny w aplikacji i w potwierdzeniu płatności Apple. Po zakończeniu okresu próbnego subskrypcja staje się płatna, chyba że anulujesz ją co najmniej 24 godziny przed jego końcem.",
           "Jeśli zmienisz subskrypcję na inną, zacznie ona działać po zakończeniu bieżącego okresu."
         ]
       },
@@ -290,9 +289,7 @@
       },
       {
         "heading": "Kontakt",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   }

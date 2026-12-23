@@ -194,9 +194,7 @@
       },
       {
         "heading": "Fale conosco",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   },
@@ -249,6 +247,7 @@
         "body": [
           "O Pro está disponível como assinatura mensal, trimestral ou anual, ou como compra única vitalícia. O preço é o que aparece no app e na confirmação de pagamento da Apple.",
           "**As assinaturas são renovadas automaticamente.** A Apple faz a cobrança na sua Conta Apple quando você confirma a compra e, depois, nas 24 horas anteriores ao fim de cada período, a menos que você cancele pelo menos 24 horas antes do término.",
+          "A assinatura anual pode começar com um teste grátis para novos assinantes; a duração é a que aparece no app e na confirmação de pagamento da Apple. Quando o teste terminar, ela passa a ser uma assinatura paga, a menos que você cancele pelo menos 24 horas antes do término.",
           "Se você mudar para outra assinatura, ela começa quando o período atual terminar."
         ]
       },
@@ -290,9 +289,7 @@
       },
       {
         "heading": "Fale conosco",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   }

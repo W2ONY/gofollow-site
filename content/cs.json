@@ -194,9 +194,7 @@
       },
       {
         "heading": "Kontaktujte nás",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   },
@@ -249,6 +247,7 @@
         "body": [
           "Pro je k dispozici jako měsíční, čtvrtletní nebo roční předplatné, případně jako jednorázový nákup navždy. Platí cena uvedená v aplikaci a v potvrzení platby od Applu.",
           "**Předplatné se obnovuje automaticky.** Apple vám platbu naúčtuje na účet Apple při potvrzení nákupu a potom vždy během 24 hodin před koncem každého období, pokud předplatné nezrušíte nejpozději 24 hodin před jeho koncem.",
+          "Roční předplatné může pro nové předplatitele začínat bezplatnou zkušební dobou. Platí délka uvedená v aplikaci a v potvrzení platby od Applu. Po skončení zkušební doby se předplatné změní na placené, pokud ho nezrušíte nejpozději 24 hodin před jejím koncem.",
           "Pokud přejdete na jiné předplatné, začne platit po skončení současného období."
         ]
       },
@@ -290,9 +289,7 @@
       },
       {
         "heading": "Kontaktujte nás",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   }

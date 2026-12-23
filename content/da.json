@@ -247,6 +247,7 @@
         "body": [
           "Pro fås som månedligt, kvartalsvist eller årligt abonnement eller som et engangskøb (Livstid). Prisen er den, der vises i appen og i Apples betalingsbekræftelse.",
           "**Abonnementer fornyes automatisk.** Apple opkræver betaling via din Apple-konto, når du bekræfter købet, og igen inden for 24 timer før hver periodes udløb, medmindre du opsiger mindst 24 timer før.",
+          "Det årlige abonnement kan starte med en gratis prøveperiode for nye abonnenter. Længden vises i appen og i Apples betalingsbekræftelse. Når prøveperioden udløber, overgår den til et betalt abonnement, medmindre du opsiger mindst 24 timer før.",
           "Hvis du skifter til et andet abonnement, starter det, når den aktuelle periode udløber."
         ]
       },

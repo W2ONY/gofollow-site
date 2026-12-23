@@ -194,9 +194,7 @@
       },
       {
         "heading": "Nous contacter",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   },
@@ -249,6 +247,7 @@
         "body": [
           "Pro est proposé sous forme d’abonnement mensuel, trimestriel ou annuel, ou d’achat unique à vie. Le prix est celui affiché dans l’app et dans la confirmation de paiement d’Apple.",
           "**Les abonnements se renouvellent automatiquement.** Apple débite votre compte Apple lorsque vous confirmez l’achat, puis dans les 24 heures qui précèdent la fin de chaque période, sauf si vous résiliez au moins 24 heures avant cette échéance.",
+          "L’abonnement annuel peut débuter par un essai gratuit pour les nouveaux abonnés ; sa durée est celle affichée dans l’app et dans la confirmation de paiement d’Apple. À la fin de l’essai, il devient un abonnement payant, sauf si vous résiliez au moins 24 heures avant cette échéance.",
           "Si vous changez d’abonnement, le nouveau débute à la fin de la période en cours."
         ]
       },
@@ -290,9 +289,7 @@
       },
       {
         "heading": "Nous contacter",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   }

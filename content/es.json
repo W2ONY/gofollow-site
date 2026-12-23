@@ -194,9 +194,7 @@
       },
       {
         "heading": "Contacto",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   },
@@ -249,6 +247,7 @@
         "body": [
           "Pro está disponible como suscripción mensual, trimestral o anual, o como compra única permanente. El precio es el que se muestra en la app y en la confirmación de pago de Apple.",
           "**Las suscripciones se renuevan automáticamente.** Apple hace el cargo en tu cuenta de Apple cuando confirmas la compra y, después, en las 24 horas previas al final de cada periodo, a menos que canceles al menos 24 horas antes de que termine.",
+          "La suscripción anual puede incluir una prueba gratuita para nuevos suscriptores; su duración es la que se muestra en la app y en la confirmación de pago de Apple. Al terminar la prueba, pasa a ser una suscripción de pago, a menos que canceles al menos 24 horas antes de que termine.",
           "Si cambias a otra suscripción, esta empieza cuando termina el periodo en curso."
         ]
       },
@@ -290,9 +289,7 @@
       },
       {
         "heading": "Contacto",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   }

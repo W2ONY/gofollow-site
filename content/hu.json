@@ -194,9 +194,7 @@
       },
       {
         "heading": "Kapcsolat",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   },
@@ -249,6 +247,7 @@
         "body": [
           "A Pro havi, negyedéves vagy éves előfizetésként, illetve egyszeri vásárlással, örökös csomagként érhető el. Az appban és az Apple fizetési megerősítésén látható ár érvényes.",
           "**Az előfizetések automatikusan megújulnak.** Az Apple a vásárlás megerősítésekor megterheli az Apple-fiókját, majd minden időszak vége előtt 24 órán belül újra, hacsak legalább 24 órával az időszak vége előtt le nem mondja.",
+          "Az éves előfizetés új előfizetőknél ingyenes próbaidőszakkal kezdődhet, amelynek hossza az appban és az Apple fizetési megerősítésén látható. A próbaidőszak végén fizetős előfizetéssé alakul, hacsak legalább 24 órával a próbaidőszak vége előtt le nem mondja.",
           "Ha másik előfizetésre vált, az a jelenlegi időszak végén kezdődik."
         ]
       },
@@ -290,9 +289,7 @@
       },
       {
         "heading": "Kapcsolat",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   }

@@ -194,9 +194,7 @@
       },
       {
         "heading": "Hubungi kami",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   },
@@ -249,6 +247,7 @@
         "body": [
           "Pro tersedia sebagai langganan bulanan, per 3 bulan, atau tahunan, atau sebagai pembelian seumur hidup dengan satu kali bayar. Harganya adalah yang ditampilkan di app dan di konfirmasi pembayaran Apple.",
           "**Langganan diperpanjang secara otomatis.** Apple menagih Akun Apple Anda saat Anda mengonfirmasi pembelian, dan lagi dalam 24 jam sebelum setiap periode berakhir, kecuali Anda membatalkan paling lambat 24 jam sebelum periode berakhir.",
+          "Langganan tahunan dapat diawali dengan uji coba gratis untuk pelanggan baru; durasinya ditampilkan di app dan di konfirmasi pembayaran Apple. Saat uji coba berakhir, langganan menjadi berbayar kecuali Anda membatalkan paling lambat 24 jam sebelum uji coba berakhir.",
           "Jika Anda beralih ke langganan lain, langganan itu dimulai saat periode saat ini berakhir."
         ]
       },
@@ -290,9 +289,7 @@
       },
       {
         "heading": "Hubungi kami",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   }

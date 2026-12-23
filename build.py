@@ -20,7 +20,7 @@ DEFAULT = "en"
 PAGES = ["support", "privacy", "terms"]
 
 # One date for every language. Change it whenever the meaning of a page changes.
-UPDATED = "2026-12-22"
+UPDATED = "2026-12-23"
 # Same operator and contact as the owner's other public sites.
 OPERATOR = "Wang Yunzhao"
 EMAIL = "wzony123@gmail.com"

@@ -194,9 +194,7 @@
       },
       {
         "heading": "Kontakt oss",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   },
@@ -249,6 +247,7 @@
         "body": [
           "Pro er tilgjengelig som månedlig, kvartalsvis eller årlig abonnement, eller som et engangskjøp som varer livet ut. Prisen er den som vises i appen og i betalingsbekreftelsen fra Apple.",
           "**Abonnementer fornyes automatisk.** Apple belaster Apple-kontoen din når du bekrefter kjøpet, og på nytt innen 24 timer før hver periode utløper, med mindre du sier opp minst 24 timer før det.",
+          "Det årlige abonnementet kan starte med en gratis prøveperiode for nye abonnenter. Lengden vises i appen og i betalingsbekreftelsen fra Apple. Når prøveperioden utløper, går den over til et betalt abonnement, med mindre du sier opp minst 24 timer før det.",
           "Hvis du bytter til et annet abonnement, starter det når den gjeldende perioden utløper."
         ]
       },
@@ -290,9 +289,7 @@
       },
       {
         "heading": "Kontakt oss",
-        "body": [
-          "{contact}"
-        ]
+        "body": ["{contact}"]
       }
     ]
   }
