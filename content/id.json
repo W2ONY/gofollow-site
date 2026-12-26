@@ -91,14 +91,14 @@
       {
         "heading": "Bagaimana cara memutuskan koneksi atau menghapus data saya?",
         "body": [
-          "Buka Pengaturan › App Store Connect › Putuskan koneksi. Tindakan ini menghapus kunci, laporan, dan data widget dari iPhone Anda. Catatan kode dan kode yang diimpor tetap ada, sehingga dapat digunakan jika Anda terhubung kembali.",
-          "Menghapus GoFollow juga menghapus catatan tersebut. Putuskan koneksi sebelum menghapus app, karena iOS dapat tetap menyimpan kunci di rantai kunci. Agar kunci tidak bisa digunakan di mana pun, cabut kunci itu di App Store Connect."
+          "Buka Pengaturan › App Store Connect › Putuskan koneksi akun ini. Tindakan ini menghapus kunci, laporan, dan data widget dari iPhone Anda. Catatan kode dan kode yang diimpor tetap ada, sehingga dapat digunakan jika Anda terhubung kembali. Salinan di iCloud juga tetap ada sampai Anda mematikan Sinkronisasi iCloud di halaman yang sama.",
+          "Menghapus GoFollow juga menghapus catatan tersebut. Matikan Sinkronisasi iCloud dan putuskan koneksi sebelum menghapus app, karena jika tidak, kunci dapat tetap tersimpan di rantai kunci dan di iCloud. Agar kunci tidak bisa digunakan di mana pun, cabut kunci itu di App Store Connect."
         ]
       },
       {
         "heading": "Saya pindah ke iPhone baru. Apa yang terjadi dengan data saya?",
         "body": [
-          "Kunci, laporan, dan catatan kode tidak termasuk dalam cadangan iCloud atau komputer. Di iPhone baru, hubungkan lagi dan laporan akan diunduh ulang. Catatan kode tidak dapat dipindahkan. Dengan Pro, Anda dapat mengekspornya sebagai file CSV untuk disimpan."
+          "Jika Sinkronisasi iCloud aktif, GoFollow terhubung kembali di iPhone baru setelah Rantai Kunci iCloud Anda tersedia di sana. Jika tidak aktif, hubungkan lagi sendiri. Dalam kedua kasus, laporan akan diunduh ulang. Catatan kode tidak termasuk dalam cadangan iCloud atau komputer dan tidak dapat dipindahkan. Dengan Pro, Anda dapat mengekspornya sebagai file CSV untuk disimpan."
         ]
       }
     ]
@@ -116,8 +116,8 @@
         "heading": "Ringkasan",
         "body": [
           [
-            "GoFollow tidak memiliki akun, dan kami tidak menjalankan server untuknya. Kami tidak dapat melihat kunci, penjualan, atau catatan kode Anda.",
-            "iPhone Anda mengirim permintaan langsung ke Apple.",
+            "GoFollow tidak memiliki akun. Kami tidak dapat melihat kunci, laporan penjualan, atau catatan kode Anda.",
+            "iPhone Anda mengirim permintaan langsung ke Apple. Pemberitahuan Langsung, jika Anda menyiapkannya, berasal dari server Anda sendiri, dan kami hanya meneruskannya ke Apple.",
             "Tidak ada iklan, analitik, pelacakan, atau SDK pihak ketiga."
           ]
         ]
@@ -126,7 +126,7 @@
         "heading": "Apa yang disimpan di iPhone Anda",
         "body": [
           [
-            "**Detail koneksi:** kunci privat .p8, Key ID, Issuer ID, dan nomor vendor Anda. Semuanya hanya disimpan di rantai kunci perangkat ini dan tidak disinkronkan dengan iCloud.",
+            "**Detail koneksi:** kunci privat .p8, Key ID, Issuer ID, dan nomor vendor Anda, serta alamat dan token akses server Anda jika Anda menggunakan Pemberitahuan Langsung. Semuanya disimpan di rantai kunci. Mulai versi 1.1.0, Sinkronisasi iCloud aktif secara default dan juga menyimpannya di Rantai Kunci iCloud Anda. Di sana semuanya dienkripsi ujung ke ujung, sehingga Apple maupun kami tidak dapat membacanya. Anda dapat mematikan sinkronisasi di Pengaturan › App Store Connect.",
             "**Laporan:** laporan penjualan harian hingga satu tahun, daftar app Anda, dan kurs.",
             "**Catatan kode:** kode yang Anda impor atau berikan, beserta penerima, saluran, catatan, dan status yang Anda masukkan, serta petunjuk penukaran Anda.",
             "**Pengaturan:** misalnya mata uang, tampilan, kunci app, dan status Pro."
@@ -138,11 +138,19 @@
         "heading": "Layanan yang dihubungi GoFollow",
         "body": [
           [
-            "**App Store Connect (Apple):** membaca app, laporan penjualan harian, pembelian di app, dan kode penawaran Anda. Layanan ini hanya mengubah sesuatu saat Anda membuat atau menonaktifkan kode. Permintaan ditandatangani dengan token berumur pendek. Kunci privatnya sendiri tidak pernah dikirim.",
+            "**App Store Connect (Apple):** membaca app, laporan penjualan harian, pembelian di app, dan kode penawaran Anda. Layanan ini hanya mengubah sesuatu saat Anda membuat atau menonaktifkan kode, atau saat Anda menghubungkan app ke Pemberitahuan Langsung, yang memasukkan alamat server Anda ke pengaturan app tersebut. Permintaan ditandatangani dengan token berumur pendek. Kunci privatnya sendiri tidak pernah dikirim.",
             "**App Store (Apple):** layanan pencarian publik menerima App ID Anda dan mengirimkan ikon, versi, serta penilaian. Pembelian Pro juga dilakukan melalui App Store.",
             "**ExchangeRate-API:** menyediakan [kurs](rates) dari open.er-api.com. Permintaannya tidak berisi informasi kunci, penjualan, atau app."
           ],
           "Seperti koneksi internet lainnya, setiap layanan dapat melihat alamat IP Anda. Apple menangani informasi ini berdasarkan [kebijakan privasinya](apple-privacy) sendiri."
+        ]
+      },
+      {
+        "heading": "Pemberitahuan Langsung (opsional)",
+        "body": [
+          "Mulai versi 1.1.0, Anda dapat memasukkan alamat server yang Anda jalankan sendiri. Apple lalu mengirim pemberitahuan pesanan untuk app Anda ke server itu. Server menyimpan app, produk, harga, wilayah, dan waktu setiap pesanan, lalu menghapusnya setelah 30 hari. Server juga menyimpan token push, bahasa, zona waktu, dan pilihan pemberitahuan iPhone Anda.",
+          "Untuk sampai ke iPhone Anda, setiap pemberitahuan melewati layanan penerus kami, yang berjalan di Cloudflare dan menyerahkannya ke Apple. Isinya adalah nama app, produk, jumlah dan wilayah jika ditampilkan, serta token push. Kami hanya meneruskannya dan tidak menyimpannya.",
+          "Anda dapat memutuskan koneksi server di GoFollow kapan saja dan memilih untuk menghapus pesanan yang tersimpan di dalamnya."
         ]
       },
       {
@@ -167,8 +175,8 @@
         "heading": "Menghapus data Anda",
         "body": [
           [
-            "**Memutuskan koneksi** di GoFollow menghapus kunci, laporan, dan ringkasan widget. Catatan kode, kode yang diimpor, dan pengaturan tetap ada di iPhone Anda.",
-            "**Menghapus app** akan menghapus semuanya kecuali kunci, yang dapat tetap disimpan iOS di rantai kunci. GoFollow menghapusnya saat pertama kali dibuka setelah diinstal ulang. Untuk langsung menghapusnya, putuskan koneksi sebelum menghapus app.",
+            "**Memutuskan koneksi** di GoFollow menghapus kunci, laporan, dan ringkasan widget. Catatan kode, kode yang diimpor, dan pengaturan tetap ada di iPhone Anda. Salinan di iCloud juga tetap ada agar Anda dapat terhubung kembali. Mematikan Sinkronisasi iCloud akan menghapusnya dari iCloud.",
+            "**Menghapus app** akan menghapus semuanya kecuali kunci, yang dapat tetap disimpan iOS di rantai kunci. Setelah diinstal ulang, GoFollow menghapus kunci itu saat pertama kali dibuka, tetapi terhubung kembali jika ada salinan di iCloud. Untuk menghapus semuanya, matikan Sinkronisasi iCloud dan putuskan koneksi sebelum menghapus app.",
             "**Mencabut kunci** di App Store Connect menghentikan semua akses dengan kunci tersebut."
           ],
           "Kami tidak memiliki salinan data Anda dan tidak dapat memulihkannya."
@@ -189,12 +197,14 @@
       {
         "heading": "Perubahan",
         "body": [
-          "Jika kebijakan ini berubah, kami akan memperbarui halaman ini beserta tanggalnya. Jika versi mendatang perlu mengirim informasi Anda kepada kami, kami akan meminta persetujuan Anda terlebih dahulu."
+          "Jika kebijakan ini berubah, kami akan memperbarui halaman ini beserta tanggalnya. Jika versi mendatang perlu menyimpan informasi Anda di server kami, kami akan meminta persetujuan Anda terlebih dahulu."
         ]
       },
       {
         "heading": "Hubungi kami",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   },
@@ -227,15 +237,15 @@
       {
         "heading": "3. Versi gratis dan Pro",
         "body": [
-          "Versi gratis mencakup:",
+          "Mulai versi 1.1.0, versi gratis mencakup:",
           [
-            "Rangkuman dan laporan untuk satu app dalam satu waktu, untuk hari terbaru dan 7 hari",
+            "Rangkuman dan laporan untuk semua app sekaligus dan untuk satu app, untuk hari terbaru dan 7 hari. GoFollow memilih app tersebut, dan pilihannya tidak berubah",
             "Mengimpor kode, dan 5 catatan pemberian terbaru Anda",
             "Widget dan kunci app"
           ],
           "Pro menambahkan:",
           [
-            "Semua app sekaligus, dan halaman detail untuk setiap app",
+            "Rangkuman, laporan, dan halaman detail untuk setiap app",
             "Laporan untuk 30 hari dan 1 tahun",
             "Membuat, menyalin, dan memberikan kode",
             "Semua catatan pemberian, dan ekspor CSV"
@@ -289,7 +299,9 @@
       },
       {
         "heading": "Hubungi kami",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   }

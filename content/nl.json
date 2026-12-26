@@ -91,14 +91,14 @@
       {
         "heading": "Hoe verbreek ik de verbinding of verwijder ik mijn gegevens?",
         "body": [
-          "Open Instellingen › App Store Connect › Verbreek de verbinding. Hiermee verwijder je de sleutel, de rapporten en de widgetgegevens van je iPhone. Je lijst met uitgegeven codes en geïmporteerde codes blijven bewaard, zodat je ze weer kunt gebruiken als je opnieuw verbinding maakt.",
-          "Als je GoFollow verwijdert, verdwijnen ook die gegevens. Verbreek de verbinding voordat je de app verwijdert, want iOS kan de sleutel in de sleutelhanger bewaren. Trek een sleutel in App Store Connect in om hem overal onbruikbaar te maken."
+          "Open Instellingen › App Store Connect › Verbreek de verbinding. Hiermee verwijder je de sleutel, de rapporten en de widgetgegevens van je iPhone. Je lijst met uitgegeven codes en geïmporteerde codes blijven bewaard, zodat je ze weer kunt gebruiken als je opnieuw verbinding maakt. De kopie in iCloud blijft ook bewaard totdat je op dezelfde pagina iCloud-synchronisatie uitzet.",
+          "Als je GoFollow verwijdert, verdwijnen ook die gegevens. Zet iCloud-synchronisatie uit en verbreek de verbinding voordat je de app verwijdert, want anders kan de sleutel in de sleutelhanger en in iCloud blijven staan. Trek een sleutel in App Store Connect in om hem overal onbruikbaar te maken."
         ]
       },
       {
         "heading": "Ik stap over op een nieuwe iPhone. Wat gebeurt er met mijn gegevens?",
         "body": [
-          "De sleutel, rapporten en gegevens over codes zitten niet in iCloud- of computerreservekopieën. Maak op de nieuwe iPhone opnieuw verbinding, dan worden de rapporten opnieuw gedownload. Gegevens over codes kun je niet overzetten. Met Pro kun je ze als CSV-bestand exporteren om een kopie te bewaren."
+          "Als iCloud-synchronisatie aanstaat, maakt GoFollow op de nieuwe iPhone opnieuw verbinding zodra je iCloud-sleutelhanger daar beschikbaar is. Staat die uit, maak dan zelf opnieuw verbinding. In beide gevallen worden de rapporten opnieuw gedownload. Gegevens over codes zitten niet in iCloud- of computerreservekopieën en kun je niet overzetten. Met Pro kun je ze als CSV-bestand exporteren om een kopie te bewaren."
         ]
       }
     ]
@@ -116,8 +116,8 @@
         "heading": "Samenvatting",
         "body": [
           [
-            "GoFollow heeft geen accounts en we hebben er geen server voor. We kunnen je sleutel, je omzet en je gegevens over codes niet zien.",
-            "Je iPhone stuurt verzoeken rechtstreeks naar Apple.",
+            "GoFollow heeft geen accounts. We kunnen je sleutel, je verkooprapporten en je gegevens over codes niet zien.",
+            "Je iPhone stuurt verzoeken rechtstreeks naar Apple. Als je Livemeldingen instelt, komen die van je eigen server en geven wij ze alleen door aan Apple.",
             "Er zijn geen advertenties, analysediensten, tracking of SDK’s van derden."
           ]
         ]
@@ -126,7 +126,7 @@
         "heading": "Wat er op je iPhone wordt bewaard",
         "body": [
           [
-            "**Verbindingsgegevens:** je .p8-privésleutel, Key ID, Issuer ID en leveranciersnummer. Ze staan alleen in de sleutelhanger van dit apparaat en worden niet gesynchroniseerd met iCloud.",
+            "**Verbindingsgegevens:** je .p8-privésleutel, Key ID, Issuer ID en leveranciersnummer, en het adres en toegangstoken van je server als je Livemeldingen gebruikt. Ze staan in de sleutelhanger. Vanaf versie 1.1.0 staat iCloud-synchronisatie standaard aan en worden ze ook in je iCloud-sleutelhanger bewaard. Daar zijn ze end-to-end versleuteld, zodat Apple en wij ze niet kunnen lezen. Je kunt de synchronisatie uitzetten via Instellingen › App Store Connect.",
             "**Rapporten:** dagelijkse verkooprapporten van maximaal een jaar, de lijst met je apps en wisselkoersen.",
             "**Gegevens over codes:** codes die je importeert of uitgeeft, met de ontvanger, het kanaal, de notitie en de status die je invoert, en je uitleg voor inwisselen.",
             "**Instellingen:** bijvoorbeeld je valuta, weergave, appvergrendeling en Pro-status."
@@ -138,11 +138,19 @@
         "heading": "Diensten waarmee GoFollow verbinding maakt",
         "body": [
           [
-            "**App Store Connect (Apple):** GoFollow leest je apps, dagelijkse verkooprapporten, in-app-aankopen en aanbiedingscodes. Er verandert alleen iets als je codes aanmaakt of deactiveert. Verzoeken worden ondertekend met een token dat kort geldig is. De privésleutel zelf wordt nooit verstuurd.",
+            "**App Store Connect (Apple):** GoFollow leest je apps, dagelijkse verkooprapporten, in-app-aankopen en aanbiedingscodes. Er verandert alleen iets als je codes aanmaakt of deactiveert, of als je je apps met Livemeldingen verbindt. In dat geval wordt het adres van je server in de instellingen van die apps ingevuld. Verzoeken worden ondertekend met een token dat kort geldig is. De privésleutel zelf wordt nooit verstuurd.",
             "**App Store (Apple):** een openbare zoekdienst ontvangt de ID’s van je apps en geeft symbolen, versies en beoordelingen terug. Ook aankopen van Pro lopen via de App Store.",
             "**ExchangeRate-API:** levert [wisselkoersen](rates) van open.er-api.com. Het verzoek bevat geen gegevens over je sleutel, omzet of apps."
           ],
           "Zoals bij elke internetverbinding ziet elke dienst je IP-adres. Apple verwerkt deze gegevens volgens het eigen [privacybeleid](apple-privacy)."
+        ]
+      },
+      {
+        "heading": "Livemeldingen (optioneel)",
+        "body": [
+          "Vanaf versie 1.1.0 kun je het adres invoeren van een server die je zelf beheert. Apple stuurt dan meldingen over aankopen in je apps naar die server. De server bewaart van elke aankoop de app, het product, de prijs, de regio en het tijdstip en verwijdert deze gegevens na 30 dagen. Ook het pushtoken, de taal, de tijdzone en de meldingskeuzes van je iPhone worden er bewaard.",
+          "Om je iPhone te bereiken, gaat elke melding via onze doorstuurdienst, die op Cloudflare draait en de melding aan Apple doorgeeft. De melding bevat de appnaam, het product, het bedrag en de regio als die worden getoond, en het pushtoken. We geven de melding alleen door en bewaren die niet.",
+          "Je kunt de verbinding met de server op elk moment in GoFollow verbreken en ervoor kiezen om de aankopen die erop staan te verwijderen."
         ]
       },
       {
@@ -167,8 +175,8 @@
         "heading": "Je gegevens verwijderen",
         "body": [
           [
-            "**De verbinding verbreken** in GoFollow verwijdert de sleutel, de rapporten en het widgetoverzicht. Gegevens over codes, geïmporteerde codes en instellingen blijven op je iPhone.",
-            "**De app verwijderen** wist alles behalve de sleutel, die iOS in de sleutelhanger kan bewaren. GoFollow wist de sleutel zodra je de app na een nieuwe installatie voor het eerst opent. Wil je hem meteen verwijderen, verbreek dan de verbinding voordat je de app verwijdert.",
+            "**De verbinding verbreken** in GoFollow verwijdert de sleutel, de rapporten en het widgetoverzicht. Gegevens over codes, geïmporteerde codes en instellingen blijven op je iPhone. De kopie in iCloud blijft ook bewaard, zodat je opnieuw verbinding kunt maken. Als je iCloud-synchronisatie uitzet, wordt die kopie uit iCloud verwijderd.",
+            "**De app verwijderen** wist alles behalve de sleutel, die iOS in de sleutelhanger kan bewaren. Als je GoFollow opnieuw installeert, wist de app die sleutel zodra je hem voor het eerst opent, maar wordt de verbinding hersteld als er een kopie in iCloud staat. Wil je alles verwijderen, zet dan iCloud-synchronisatie uit en verbreek de verbinding voordat je de app verwijdert.",
             "**De sleutel intrekken** in App Store Connect beëindigt alle toegang met die sleutel."
           ],
           "We hebben geen kopie van je gegevens en kunnen ze niet herstellen."
@@ -189,12 +197,14 @@
       {
         "heading": "Wijzigingen",
         "body": [
-          "Als dit beleid verandert, werken we deze pagina en de datum bij. Als een toekomstige versie gegevens naar ons moet sturen, vragen we eerst je toestemming."
+          "Als dit beleid verandert, werken we deze pagina en de datum bij. Als een toekomstige versie je gegevens op onze servers moet bewaren, vragen we eerst je toestemming."
         ]
       },
       {
         "heading": "Contact",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   },
@@ -227,15 +237,15 @@
       {
         "heading": "3. Gratis versie en Pro",
         "body": [
-          "De gratis versie omvat:",
+          "Vanaf versie 1.1.0 omvat de gratis versie:",
           [
-            "Overzicht en rapporten voor één app tegelijk, voor de laatste dag en 7 dagen",
+            "Overzicht en rapporten voor alle apps samen en voor één app, voor de laatste dag en 7 dagen. GoFollow kiest die app en daarna verandert die niet meer",
             "Codes importeren en de 5 laatst uitgegeven codes",
             "Widgets en de appvergrendeling"
           ],
           "Met Pro krijg je ook:",
           [
-            "Alle apps samen en een detailpagina voor elke app",
+            "Overzicht, rapporten en de detailpagina voor elke app",
             "Rapporten over 30 dagen en 1 jaar",
             "Codes aanmaken, kopiëren en uitgeven",
             "Alle uitgegeven codes en CSV-export"
@@ -289,7 +299,9 @@
       },
       {
         "heading": "Contact",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   }

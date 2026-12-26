@@ -73,18 +73,18 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <body>
 <header><div class="inner"><p>GoFollow</p><h1>Retningslinjer for personvern</h1></div></header>
 <main>
-<p class="meta">Sist oppdatert: <time datetime="2026-12-23">2026-12-23</time></p>
+<p class="meta">Sist oppdatert: <time datetime="2026-12-26">2026-12-26</time></p>
 <p class="meta">Denne oversettelsen er ment som en hjelp. Hvis den avviker fra versjonen på forenklet kinesisk, gjelder versjonen på forenklet kinesisk.</p>
 <p>GoFollow er utviklet og drives av Wang Yunzhao («vi»). Disse retningslinjene forklarer hvordan appen behandler opplysningene dine.</p>
 <h2>Kort oppsummert</h2>
 <ul>
-<li>GoFollow har ingen kontoer, og vi har ingen tjener for appen. Vi kan ikke se nøkkelen din, salget ditt eller kodeoversikten din.</li>
-<li>iPhonen din sender forespørslene direkte til Apple.</li>
+<li>GoFollow har ingen kontoer. Vi kan ikke se nøkkelen din, salgsrapportene dine eller kodeoversikten din.</li>
+<li>iPhonen din sender forespørslene direkte til Apple. Hvis du konfigurerer Livevarsler, kommer varslene fra din egen tjener, og vi sender dem bare videre til Apple.</li>
 <li>Det er ingen reklame, analyse, sporing eller SDK-er fra tredjeparter.</li>
 </ul>
 <h2>Hva som lagres på iPhonen din</h2>
 <ul>
-<li><strong>Tilkoblingsopplysninger:</strong> den private .p8-nøkkelen din, Key ID, Issuer ID og leverandørnummer. De oppbevares bare i nøkkelringen på denne enheten og synkroniseres ikke med iCloud.</li>
+<li><strong>Tilkoblingsopplysninger:</strong> den private .p8-nøkkelen din, Key ID, Issuer ID og leverandørnummer, samt adressen og tilgangstokenet til tjeneren din hvis du bruker Livevarsler. De oppbevares i nøkkelringen. Fra og med versjon 1.1.0 er iCloud-synkronisering på som standard og lagrer dem også i iCloud-nøkkelringen din. Der er de ende-til-ende-kryptert, så verken Apple eller vi kan lese dem. Du kan slå av synkroniseringen i Innstillinger › App Store Connect.</li>
 <li><strong>Rapporter:</strong> opptil et år med daglige salgsrapporter, listen over appene dine og valutakurser.</li>
 <li><strong>Kodeoversikt:</strong> koder du importerer eller deler ut, med mottakeren, kanalen, notatet og statusen du skriver inn, og innløsningshjelpen din.</li>
 <li><strong>Innstillinger:</strong> for eksempel valuta, utseende, applås og Pro-status.</li>
@@ -92,11 +92,15 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>Rapporter, kodeoversikt og widgetdata utelates fra sikkerhetskopier i iCloud og på datamaskin. Hvis du skriver inn navn på andre personer, bør du holde deg til det du trenger.</p>
 <h2>Tjenester GoFollow kontakter</h2>
 <ul>
-<li><strong>App Store Connect (Apple):</strong> leser appene dine, daglige salgsrapporter, kjøp i app og tilbudskoder. Noe endres bare når du oppretter eller deaktiverer koder. Forespørslene signeres med et kortvarig token. Selve den private nøkkelen sendes aldri.</li>
+<li><strong>App Store Connect (Apple):</strong> leser appene dine, daglige salgsrapporter, kjøp i app og tilbudskoder. Noe endres bare når du oppretter eller deaktiverer koder, eller når du kobler appene dine til Livevarsler. Da legges adressen til tjeneren din inn i innstillingene for appene. Forespørslene signeres med et kortvarig token. Selve den private nøkkelen sendes aldri.</li>
 <li><strong>App Store (Apple):</strong> et offentlig oppslag mottar app-ID-ene dine og returnerer symboler, versjoner og vurderinger. Kjøp av Pro går også gjennom App Store.</li>
 <li><strong>ExchangeRate-API:</strong> leverer <a href="https://www.exchangerate-api.com">valutakurser</a> fra open.er-api.com. Forespørselen inneholder ingen nøkkel, salgstall eller appopplysninger.</li>
 </ul>
 <p>Som ved alle internettforbindelser ser hver tjeneste IP-adressen din. Apple behandler disse opplysningene etter sine egne <a href="https://www.apple.com/legal/privacy/">retningslinjer for personvern</a>.</p>
+<h2>Livevarsler (valgfritt)</h2>
+<p>Fra og med versjon 1.1.0 kan du oppgi adressen til en tjener du driver selv. Apple sender da bestillingsvarsler for appene dine til denne tjeneren. Den lagrer app, produkt, pris, område og tidspunkt for hver bestilling og sletter dem etter 30 dager. Den lagrer også push-tokenet, språket, tidssonen og varslingsvalgene for iPhonen din.</p>
+<p>For å nå iPhonen din går hvert varsel gjennom videresendingstjenesten vår, som kjører på Cloudflare og leverer det til Apple. Varselet inneholder appnavnet, produktet, beløpet og området hvis de vises, og push-tokenet. Vi sender det bare videre og lagrer det ikke.</p>
+<p>Du kan når som helst koble fra tjeneren i GoFollow og velge å slette bestillingene som er lagret på den.</p>
 <h2>Bakgrunnsoppdatering</h2>
 <p>Når du er tilkoblet, kan iOS kjøre GoFollow en kort stund i bakgrunnen for å spørre Apple om nye daglige rapporter og oppdatere valutakurser. Du kan slå av dette i Innstillinger-appen på iPhone under Generelt › Bakgrunnsoppdatering.</p>
 <h2>Widgeter</h2>
@@ -105,8 +109,8 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>Hvis du slår på applåsen, kontrollerer iOS ansiktet, fingeravtrykket eller koden din og forteller bare GoFollow om det stemte. Koder og CSV-filer forlater appen bare når du kopierer eller deler dem, og havner der du velger.</p>
 <h2>Slette dataene dine</h2>
 <ul>
-<li><strong>Når du kobler fra</strong> i GoFollow, slettes nøkkelen, rapportene og widgetoversikten. Kodeoversikten, importerte koder og innstillinger blir værende på iPhonen.</li>
-<li><strong>Når du sletter appen</strong>, fjernes alt unntatt nøkkelen, som iOS kan beholde i nøkkelringen. GoFollow sletter den første gang appen åpnes etter at den er installert på nytt. Hvis du vil fjerne nøkkelen med en gang, kobler du fra før du sletter appen.</li>
+<li><strong>Når du kobler fra</strong> i GoFollow, slettes nøkkelen, rapportene og widgetoversikten. Kodeoversikten, importerte koder og innstillinger blir værende på iPhonen. Kopien i iCloud beholdes også, så du kan koble til igjen. Når du slår av iCloud-synkronisering, slettes den fra iCloud.</li>
+<li><strong>Når du sletter appen</strong>, fjernes alt unntatt nøkkelen, som iOS kan beholde i nøkkelringen. Når du har installert GoFollow på nytt, sletter appen denne nøkkelen første gang den åpnes, men kobler til igjen hvis det finnes en kopi i iCloud. Hvis du vil fjerne alt, slår du av iCloud-synkronisering og kobler fra før du sletter appen.</li>
 <li><strong>Når du trekker tilbake nøkkelen</strong> i App Store Connect, stoppes all tilgang med den.</li>
 </ul>
 <p>Vi har ingen kopi av dataene dine og kan ikke gjenopprette dem.</p>
@@ -115,7 +119,7 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <h2>Barn</h2>
 <p>GoFollow er et verktøy for apputviklere og er ikke rettet mot barn.</p>
 <h2>Endringer</h2>
-<p>Hvis disse retningslinjene endres, oppdaterer vi denne siden og datoen. Hvis en senere versjon må sende opplysningene dine til oss, ber vi om samtykke først.</p>
+<p>Hvis disse retningslinjene endres, oppdaterer vi denne siden og datoen. Hvis en senere versjon må lagre opplysningene dine på tjenerne våre, ber vi om samtykke først.</p>
 <h2>Kontakt oss</h2>
 <ul class="contact">
 <li>Ansvarlig: <bdi>Wang Yunzhao</bdi></li>

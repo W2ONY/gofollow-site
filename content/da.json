@@ -91,14 +91,14 @@
       {
         "heading": "Hvordan afbryder jeg forbindelsen eller sletter mine data?",
         "body": [
-          "Åbn Indstillinger › App Store Connect › Afbryd forbindelsen. Det sletter nøglen, rapporterne og widgetdataene fra din iPhone. Din liste over udstedte koder og importerede koder bevares, så du kan bruge dem, hvis du opretter forbindelse igen.",
-          "Hvis du sletter GoFollow, fjernes disse oplysninger også. Afbryd forbindelsen, før du sletter appen, for iOS kan beholde nøglen i nøgleringen. Tilbagekald nøglen i App Store Connect, hvis den skal være ubrugelig overalt."
+          "Åbn Indstillinger › App Store Connect › Afbryd forbindelsen. Det sletter nøglen, rapporterne og widgetdataene fra din iPhone. Din liste over udstedte koder og importerede koder bevares, så du kan bruge dem, hvis du opretter forbindelse igen. Kopien i iCloud bevares også, indtil du slår iCloud-synkronisering fra på samme side.",
+          "Hvis du sletter GoFollow, fjernes disse oplysninger også. Slå iCloud-synkronisering fra, og afbryd forbindelsen, før du sletter appen, for ellers kan nøglen blive liggende i nøgleringen og i iCloud. Tilbagekald nøglen i App Store Connect, hvis den skal være ubrugelig overalt."
         ]
       },
       {
         "heading": "Jeg skifter til en ny iPhone. Hvad sker der med mine data?",
         "body": [
-          "Nøglen, rapporterne og kodeoplysningerne indgår ikke i sikkerhedskopier i iCloud eller på en computer. Opret forbindelse igen på den nye iPhone, så hentes rapporterne på ny. Kodeoplysninger kan ikke flyttes. Med Pro kan du eksportere dem som et CSV-arkiv og på den måde beholde en kopi."
+          "Når iCloud-synkronisering er slået til, opretter GoFollow forbindelse igen på den nye iPhone, så snart din iCloud-nøglering er tilgængelig der. Er den slået fra, skal du selv oprette forbindelse igen. I begge tilfælde hentes rapporterne på ny. Kodeoplysninger indgår ikke i sikkerhedskopier i iCloud eller på en computer og kan ikke flyttes. Med Pro kan du eksportere dem som et CSV-arkiv og på den måde beholde en kopi."
         ]
       }
     ]
@@ -116,8 +116,8 @@
         "heading": "Kort fortalt",
         "body": [
           [
-            "GoFollow har ingen brugerkonti, og vi driver ingen server til appen. Vi kan ikke se din nøgle, dit salg eller dine kodeoplysninger.",
-            "Din iPhone sender sine anmodninger direkte til Apple.",
+            "GoFollow har ingen brugerkonti. Vi kan ikke se din nøgle, dine salgsrapporter eller dine kodeoplysninger.",
+            "Din iPhone sender sine anmodninger direkte til Apple. Livenotifikationer kommer, hvis du konfigurerer dem, fra din egen server, og vi giver dem kun videre til Apple.",
             "Der er ingen reklamer, analyseværktøjer, sporing eller SDK’er fra tredjeparter."
           ]
         ]
@@ -126,7 +126,7 @@
         "heading": "Hvad der gemmes på din iPhone",
         "body": [
           [
-            "**Forbindelsesoplysninger:** din private .p8-nøgle, Key ID, Issuer ID og leverandørnummer. De opbevares kun i nøgleringen på denne enhed og synkroniseres ikke med iCloud.",
+            "**Forbindelsesoplysninger:** din private .p8-nøgle, Key ID, Issuer ID og leverandørnummer samt adressen og adgangstokenet til din server, hvis du bruger Livenotifikationer. De opbevares i nøgleringen. I version 1.1.0 og nyere er iCloud-synkronisering slået til som standard og gemmer dem også i din iCloud-nøglering. Der er de beskyttet med end-to-end-kryptering, så hverken Apple eller vi kan læse dem. Du kan slå synkroniseringen fra under Indstillinger › App Store Connect.",
             "**Rapporter:** daglige salgsrapporter for op til et år, listen over dine apps og valutakurser.",
             "**Kodeoplysninger:** koder, du importerer eller udsteder, med den modtager, kanal, note og status, du angiver, og din indløsningsvejledning.",
             "**Indstillinger:** f.eks. valuta, udseende, applås og Pro-status."
@@ -138,11 +138,19 @@
         "heading": "Tjenester, som GoFollow kontakter",
         "body": [
           [
-            "**App Store Connect (Apple):** GoFollow læser dine apps, daglige salgsrapporter, køb i app og tilbudskoder. Der ændres kun noget, når du opretter eller deaktiverer koder. Anmodninger signeres med et token, der kun gælder kort tid. Selve den private nøgle sendes aldrig.",
+            "**App Store Connect (Apple):** GoFollow læser dine apps, daglige salgsrapporter, køb i app og tilbudskoder. Der ændres kun noget, når du opretter eller deaktiverer koder, eller når du slutter dine apps til Livenotifikationer, hvor adressen på din server indsættes i deres indstillinger. Anmodninger signeres med et token, der kun gælder kort tid. Selve den private nøgle sendes aldrig.",
             "**App Store (Apple):** Et offentligt opslag modtager dine apps’ id’er og returnerer symboler, versioner og vurderinger. Køb af Pro foregår også via App Store.",
             "**ExchangeRate-API:** leverer [valutakurser](rates) fra open.er-api.com. Anmodningen indeholder ingen oplysninger om nøgle, salg eller apps."
           ],
           "Som ved enhver internetforbindelse kan hver tjeneste se din IP-adresse. Apple behandler disse oplysninger efter sin egen [anonymitetspolitik](apple-privacy)."
+        ]
+      },
+      {
+        "heading": "Livenotifikationer (valgfrit)",
+        "body": [
+          "I version 1.1.0 og nyere kan du angive adressen på en server, som du selv driver. Apple sender derefter notifikationer om ordrer i dine apps til den server. Den gemmer app, produkt, pris, område og tidspunkt for hver ordre og sletter dem efter 30 dage. Den gemmer også din iPhones push-token, sprog, tidszone og valg for notifikationer.",
+          "For at nå din iPhone sendes hver notifikation gennem vores videresendelsestjeneste, som kører hos Cloudflare og giver den videre til Apple. Den indeholder appens navn, produktet, beløbet og området, hvis de vises, og push-tokenet. Vi sender den kun videre og gemmer den ikke.",
+          "Du kan når som helst afbryde forbindelsen til serveren i GoFollow og vælge at slette de ordrer, der er gemt på den."
         ]
       },
       {
@@ -167,8 +175,8 @@
         "heading": "Sletning af dine data",
         "body": [
           [
-            "**Afbryd forbindelsen** i GoFollow for at slette nøglen, rapporterne og widgetoversigten. Kodeoplysninger, importerede koder og indstillinger bliver på din iPhone.",
-            "**Slet appen** for at fjerne alt undtagen nøglen, som iOS kan beholde i nøgleringen. GoFollow sletter den, første gang appen åbnes efter en ny installation. Hvis den skal fjernes med det samme, skal du afbryde forbindelsen, før du sletter appen.",
+            "**Afbryd forbindelsen** i GoFollow for at slette nøglen, rapporterne og widgetoversigten. Kodeoplysninger, importerede koder og indstillinger bliver på din iPhone. Kopien i iCloud bevares også, så du kan oprette forbindelse igen. Når du slår iCloud-synkronisering fra, slettes den fra iCloud.",
+            "**Slet appen** for at fjerne alt undtagen nøglen, som iOS kan beholde i nøgleringen. Når du har installeret GoFollow igen, sletter appen den nøgle, første gang den åbnes, men opretter forbindelse igen, hvis der er en kopi i iCloud. Hvis alt skal fjernes, skal du slå iCloud-synkronisering fra og afbryde forbindelsen, før du sletter appen.",
             "**Tilbagekald nøglen** i App Store Connect for at stoppe al adgang med den."
           ],
           "Vi har ingen kopi af dine data og kan ikke gendanne dem."
@@ -189,12 +197,14 @@
       {
         "heading": "Ændringer",
         "body": [
-          "Hvis denne politik ændres, opdaterer vi siden og dens dato. Hvis en fremtidig version skal sende dine oplysninger til os, beder vi først om dit samtykke."
+          "Hvis denne politik ændres, opdaterer vi siden og dens dato. Hvis en fremtidig version skal gemme dine oplysninger på vores servere, beder vi først om dit samtykke."
         ]
       },
       {
         "heading": "Kontakt os",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   },
@@ -227,15 +237,15 @@
       {
         "heading": "3. Gratisversion og Pro",
         "body": [
-          "Gratisversionen omfatter:",
+          "Fra version 1.1.0 omfatter gratisversionen:",
           [
-            "Oversigt og rapporter for én app ad gangen, for den seneste dag og 7 dage",
+            "Oversigt og rapporter for alle apps samlet og for én app, for den seneste dag og 7 dage. GoFollow vælger appen, og den ændres ikke",
             "Import af koder og de 5 senest udstedte koder",
             "Widgets og applåsen"
           ],
           "Med Pro får du også:",
           [
-            "Alle apps samlet og en detaljeside for hver app",
+            "Oversigt, rapporter og detaljeside for hver app",
             "Rapporter for 30 dage og 1 år",
             "Oprettelse, kopiering og udstedelse af koder",
             "Alle udstedte koder og CSV-eksport"
@@ -289,7 +299,9 @@
       },
       {
         "heading": "Kontakt os",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   }

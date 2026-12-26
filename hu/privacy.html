@@ -73,18 +73,18 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <body>
 <header><div class="inner"><p>GoFollow</p><h1>Adatvédelmi szabályzat</h1></div></header>
 <main>
-<p class="meta">Utolsó frissítés: <time datetime="2026-12-23">2026-12-23</time></p>
+<p class="meta">Utolsó frissítés: <time datetime="2026-12-26">2026-12-26</time></p>
 <p class="meta">Ez a fordítás tájékoztatásul szolgál. Ha eltér az egyszerűsített kínai változattól, az egyszerűsített kínai változat az irányadó.</p>
 <p>A GoFollow fejlesztője és üzemeltetője Wang Yunzhao („mi”). Ez a szabályzat ismerteti, hogyan kezeli az app az Ön adatait.</p>
 <h2>Összefoglalás</h2>
 <ul>
-<li>A GoFollow-ban nincsenek fiókok, és nem üzemeltetünk hozzá szervert. Nem látjuk a kulcsát, az eladásait vagy a kódjai nyilvántartását.</li>
-<li>Az iPhone-ja közvetlenül az Apple-nek küldi a kéréseket.</li>
+<li>A GoFollow-ban nincsenek fiókok. Nem látjuk a kulcsát, az eladási jelentéseit vagy a kódjai nyilvántartását.</li>
+<li>Az iPhone-ja közvetlenül az Apple-nek küldi a kéréseket. Ha beállítja az élő értesítéseket, azok az Ön saját szerveréről érkeznek, mi csak továbbítjuk őket az Apple-nek.</li>
 <li>Nincsenek hirdetések, elemzések, nyomkövetés vagy külső SDK-k.</li>
 </ul>
 <h2>Mit tárolunk az iPhone-ján</h2>
 <ul>
-<li><strong>Kapcsolati adatok:</strong> a .p8 privát kulcs, a Key ID, az Issuer ID és a szállítói szám. Ezek csak ennek az eszköznek a kulcskarikáján tárolódnak, és nem szinkronizálódnak az iClouddal.</li>
+<li><strong>Kapcsolati adatok:</strong> a .p8 privát kulcs, a Key ID, az Issuer ID és a szállítói szám, valamint élő értesítések használata esetén a szervere címe és hozzáférési tokenje. Ezek a kulcskarikán tárolódnak. Az 1.1.0-s verziótól az iCloud-szinkronizálás alapértelmezés szerint be van kapcsolva, és az iCloud-kulcskarikájára is menti őket. Ott végpontok közötti titkosítás védi őket, így sem az Apple, sem mi nem tudjuk elolvasni. A szinkronizálást a Beállítások › App Store Connect oldalon kapcsolhatja ki.</li>
 <li><strong>Jelentések:</strong> legfeljebb egyévnyi napi eladási jelentés, az appjai listája és az árfolyamok.</li>
 <li><strong>Kódok nyilvántartása:</strong> az Ön által importált vagy kiadott kódok a megadott címzettel, csatornával, megjegyzéssel és állapottal, valamint a beváltási útmutatóval.</li>
 <li><strong>Beállítások:</strong> például a pénznem, a megjelenés, az app zárolása és a Pro állapota.</li>
@@ -92,11 +92,15 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>A jelentések, a kódok nyilvántartása és a widgetek adatai kimaradnak az iCloud- és a számítógépes biztonsági mentésekből. Ha mások nevét adja meg, csak a szükséges adatokat írja be.</p>
 <h2>Szolgáltatások, amelyekhez a GoFollow kapcsolódik</h2>
 <ul>
-<li><strong>App Store Connect (Apple):</strong> beolvassa az appjait, a napi eladási jelentéseket, az appon belüli vásárlásokat és az ajánlatkódokat. Csak akkor módosít bármit, amikor Ön kódokat hoz létre vagy inaktivál. A kéréseket rövid élettartamú token írja alá. Magát a privát kulcsot soha nem küldi el.</li>
+<li><strong>App Store Connect (Apple):</strong> beolvassa az appjait, a napi eladási jelentéseket, az appon belüli vásárlásokat és az ajánlatkódokat. Csak akkor módosít bármit, amikor Ön kódokat hoz létre vagy inaktivál, illetve amikor az appjait az élő értesítésekhez csatlakoztatja; ekkor a szervere címe bekerül az appok beállításaiba. A kéréseket rövid élettartamú token írja alá. Magát a privát kulcsot soha nem küldi el.</li>
 <li><strong>App Store (Apple):</strong> egy nyilvános lekérdezés megkapja az appjai azonosítóit, és ikonokat, verziókat és értékeléseket ad vissza. A Pro megvásárlása is az App Store-on keresztül történik.</li>
 <li><strong>ExchangeRate-API:</strong> az open.er-api.com címről szolgáltat <a href="https://www.exchangerate-api.com">árfolyamokat</a>. A kérés nem tartalmaz kulcsot, eladási adatokat vagy appadatokat.</li>
 </ul>
 <p>Mint minden internetkapcsolat esetén, a szolgáltatások látják az Ön IP-címét. Az Apple ezeket az adatokat a saját <a href="https://www.apple.com/legal/privacy/">adatvédelmi szabályzata</a> szerint kezeli.</p>
+<h2>Élő értesítések (nem kötelező)</h2>
+<p>Az 1.1.0-s verziótól megadhatja egy Ön által üzemeltetett szerver címét. Az Apple ezután erre a szerverre küldi az appjai rendelési értesítéseit. A szerver tárolja az egyes rendelésekhez tartozó appot, terméket, árat, régiót és időpontot, majd 30 nap után törli őket. Tárolja az iPhone-ja push tokenjét, nyelvét, időzónáját és az értesítési beállításokat is.</p>
+<p>Az iPhone-jához vezető úton minden értesítés áthalad a Cloudflare-en futó továbbító szolgáltatásunkon, amely átadja az Apple-nek. Az értesítés tartalmazza az app nevét, a terméket, az összeget és a régiót, ha ezek megjelennek, valamint a push tokent. Mi csak továbbítjuk, és nem tároljuk.</p>
+<p>A szervert bármikor leválaszthatja a GoFollow-ban, és dönthet úgy, hogy törli a rajta tárolt rendeléseket.</p>
 <h2>Frissítés a háttérben</h2>
 <p>Ha csatlakozott, az iOS rövid időre futtathatja a GoFollow-t a háttérben, hogy új napi jelentéseket kérjen le az Apple-től, és frissítse az árfolyamokat. Ezt az iPhone Beállítások appjában, az Általános › Appfrissítés a háttérben résznél kapcsolhatja ki.</p>
 <h2>Widgetek</h2>
@@ -105,8 +109,8 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>Ha bekapcsolja az app zárolását, az iOS ellenőrzi az arcát, az ujjlenyomatát vagy a jelkódját, és csak azt közli a GoFollow-val, hogy sikeres volt-e az azonosítás. A kódok és a CSV-fájlok csak akkor hagyják el az appot, ha Ön másolja vagy megosztja őket, és oda kerülnek, ahová Ön választja.</p>
 <h2>Az adatok törlése</h2>
 <ul>
-<li><strong>A kapcsolat bontása</strong> a GoFollow-ban törli a kulcsot, a jelentéseket és a widgetek összegzését. A kódok nyilvántartása, az importált kódok és a beállítások az iPhone-ján maradnak.</li>
-<li><strong>Az app törlése</strong> mindent eltávolít, kivéve a kulcsot, amelyet az iOS megtarthat a kulcskarikán. A GoFollow az újratelepítés utáni első megnyitáskor törli. Ha azonnal el szeretné távolítani, az app törlése előtt bontsa a kapcsolatot.</li>
+<li><strong>A kapcsolat bontása</strong> a GoFollow-ban törli a kulcsot, a jelentéseket és a widgetek összegzését. A kódok nyilvántartása, az importált kódok és a beállítások az iPhone-ján maradnak. Az iCloudban lévő másolat is megmarad, hogy újra csatlakozhasson. Az iCloud-szinkronizálás kikapcsolása törli az iCloudból.</li>
+<li><strong>Az app törlése</strong> mindent eltávolít, kivéve a kulcsot, amelyet az iOS megtarthat a kulcskarikán. A GoFollow az újratelepítés utáni első megnyitáskor törli ezt a kulcsot, de újra csatlakozik, ha van másolat az iCloudban. Ha mindent el szeretne távolítani, az app törlése előtt kapcsolja ki az iCloud-szinkronizálást, és bontsa a kapcsolatot.</li>
 <li><strong>A kulcs visszavonása</strong> az App Store Connectben minden hozzáférést megszüntet, amely ezzel a kulccsal történne.</li>
 </ul>
 <p>Nincs másolatunk az adatairól, és nem tudjuk visszaállítani őket.</p>
@@ -115,7 +119,7 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <h2>Gyermekek</h2>
 <p>A GoFollow appfejlesztőknek készült eszköz, nem gyermekeknek szól.</p>
 <h2>Módosítások</h2>
-<p>Ha ez a szabályzat megváltozik, frissítjük ezt az oldalt és a dátumát. Ha egy későbbi verziónak el kell küldenie nekünk az Ön adatait, előbb a hozzájárulását kérjük.</p>
+<p>Ha ez a szabályzat megváltozik, frissítjük ezt az oldalt és a dátumát. Ha egy későbbi verziónak a mi szervereinken kell tárolnia az Ön adatait, előbb a hozzájárulását kérjük.</p>
 <h2>Kapcsolat</h2>
 <ul class="contact">
 <li>Üzemeltető: <bdi>Wang Yunzhao</bdi></li>

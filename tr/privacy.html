@@ -73,18 +73,18 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <body>
 <header><div class="inner"><p>GoFollow</p><h1>Gizlilik Politikası</h1></div></header>
 <main>
-<p class="meta">Son güncelleme: <time datetime="2026-12-23">2026-12-23</time></p>
+<p class="meta">Son güncelleme: <time datetime="2026-12-26">2026-12-26</time></p>
 <p class="meta">Bu çeviri kolaylık sağlamak amacıyla sunulmuştur. Basitleştirilmiş Çince sürümden farklılık gösterirse Basitleştirilmiş Çince sürüm geçerlidir.</p>
 <p>GoFollow, Wang Yunzhao (“biz”) tarafından geliştirilir ve işletilir. Bu politika, uygulamanın bilgilerinizi nasıl işlediğini açıklar.</p>
 <h2>Özet</h2>
 <ul>
-<li>GoFollow’da hesap yoktur ve uygulama için bir sunucu çalıştırmayız. Anahtarınızı, satışlarınızı veya kod kayıtlarınızı göremeyiz.</li>
-<li>iPhone’unuz isteklerini doğrudan Apple’a gönderir.</li>
+<li>GoFollow’da hesap yoktur. Anahtarınızı, satış raporlarınızı veya kod kayıtlarınızı göremeyiz.</li>
+<li>iPhone’unuz isteklerini doğrudan Apple’a gönderir. Anlık Bildirimler’i ayarlarsanız bildirimler kendi sunucunuzdan gelir; biz bunları yalnızca Apple’a iletiriz.</li>
 <li>Reklam, analiz, izleme veya üçüncü taraf SDK’ları yoktur.</li>
 </ul>
 <h2>iPhone’unuzda neler saklanır</h2>
 <ul>
-<li><strong>Bağlantı bilgileri:</strong> .p8 özel anahtarınız, Key ID, Issuer ID ve satıcı numaranız. Yalnızca bu aygıtın anahtar zincirinde tutulur ve iCloud ile eşzamanlanmaz.</li>
+<li><strong>Bağlantı bilgileri:</strong> .p8 özel anahtarınız, Key ID, Issuer ID ve satıcı numaranız; Anlık Bildirimler’i kullanıyorsanız sunucunuzun adresi ve erişim jetonu. Anahtar zincirinde tutulurlar. 1.1.0 ve sonraki sürümlerde iCloud eşzamanlama saptanmış olarak açıktır ve bu bilgileri iCloud Anahtar Zinciri’nize de kaydeder. Orada uçtan uca şifrelenirler; ne Apple ne de biz okuyabiliriz. Eşzamanlamayı Ayarlar › App Store Connect bölümünden kapatabilirsiniz.</li>
 <li><strong>Raporlar:</strong> bir yıla kadar günlük satış raporu, uygulama listeniz ve döviz kurları.</li>
 <li><strong>Kod kayıtları:</strong> içe aktardığınız veya verdiğiniz kodlar; girdiğiniz alıcı, kanal, not ve durum; ayrıca kodun nasıl kullanılacağına dair açıklamanız.</li>
 <li><strong>Ayarlar:</strong> örneğin para biriminiz, görünüş, uygulama kilidi ve Pro durumu.</li>
@@ -92,11 +92,15 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>Raporlar, kod kayıtları ve araç takımı verileri iCloud ve bilgisayar yedeklerinin dışında tutulur. Başka kişilerin adlarını girerseniz gerektiği kadarıyla sınırlı tutun.</p>
 <h2>GoFollow’un bağlandığı servisler</h2>
 <ul>
-<li><strong>App Store Connect (Apple):</strong> uygulamalarınızı, günlük satış raporlarınızı, uygulama içi satın alımlarınızı ve teklif kodlarınızı okur. Yalnızca siz kod oluşturduğunuzda veya devre dışı bıraktığınızda bir değişiklik yapar. İstekler kısa ömürlü bir jetonla imzalanır. Özel anahtarın kendisi hiçbir zaman gönderilmez.</li>
+<li><strong>App Store Connect (Apple):</strong> uygulamalarınızı, günlük satış raporlarınızı, uygulama içi satın alımlarınızı ve teklif kodlarınızı okur. Yalnızca siz kod oluşturduğunuzda veya devre dışı bıraktığınızda ya da uygulamalarınızı Anlık Bildirimler’e bağladığınızda bir değişiklik yapar; bağladığınızda sunucunuzun adresi bu uygulamaların ayarlarına girilir. İstekler kısa ömürlü bir jetonla imzalanır. Özel anahtarın kendisi hiçbir zaman gönderilmez.</li>
 <li><strong>App Store (Apple):</strong> herkese açık bir arama servisi App ID’lerinizi alır; simgeleri, sürümleri ve puanları döndürür. Pro satın alma işlemleri de App Store üzerinden yapılır.</li>
 <li><strong>ExchangeRate-API:</strong> open.er-api.com adresinden <a href="https://www.exchangerate-api.com">döviz kurlarını</a> sağlar. İstek; anahtar, satış veya uygulama bilgisi içermez.</li>
 </ul>
 <p>Her internet bağlantısında olduğu gibi, her servis IP adresinizi görür. Apple bu bilgileri kendi <a href="https://www.apple.com/legal/privacy/">gizlilik politikasına</a> göre işler.</p>
+<h2>Anlık Bildirimler (isteğe bağlı)</h2>
+<p>1.1.0 ve sonraki sürümlerde, kendi çalıştırdığınız bir sunucunun adresini girebilirsiniz. Apple, uygulamalarınızın sipariş bildirimlerini bu sunucuya gönderir. Sunucu her siparişin uygulamasını, ürününü, fiyatını, bölgesini ve saatini saklar ve 30 gün sonra siler. Ayrıca iPhone’unuzun push jetonunu, dilini, saat dilimini ve bildirim tercihlerinizi saklar.</p>
+<p>Her bildirim, iPhone’unuza ulaşmak için Cloudflare üzerinde çalışan aktarma servisimizden geçer ve Apple’a teslim edilir. Bildirimde uygulama adı, ürün, gösteriliyorsa tutar ve bölge ile push jetonu bulunur. Bildirimi yalnızca iletiriz, saklamayız.</p>
+<p>GoFollow’da sunucunun bağlantısını istediğiniz zaman kesebilir ve üzerinde saklanan siparişleri silmeyi seçebilirsiniz.</p>
 <h2>Arka planda yenileme</h2>
 <p>Bağlıyken iOS, Apple’dan yeni günlük raporları istemek ve döviz kurlarını güncellemek için GoFollow’u arka planda kısa süreliğine çalıştırabilir. Bunu iPhone’un Ayarlar uygulamasında Genel › Arka Planda Uygulama Yenile bölümünden kapatabilirsiniz.</p>
 <h2>Araç takımları</h2>
@@ -105,8 +109,8 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>Uygulama kilidini açarsanız iOS yüzünüzü, parmak izinizi veya parolanızı denetler ve GoFollow’a yalnızca eşleşip eşleşmediğini bildirir. Kodlar ve CSV dosyaları yalnızca siz kopyaladığınızda veya paylaştığınızda uygulamadan çıkar ve seçtiğiniz yere gider.</p>
 <h2>Verilerinizi silme</h2>
 <ul>
-<li>GoFollow’da <strong>bağlantıyı kesmek</strong> anahtarı, raporları ve araç takımı özetini siler. Kod kayıtları, içe aktarılan kodlar ve ayarlar iPhone’unuzda kalır.</li>
-<li><strong>Uygulamayı silmek</strong>, iOS’in anahtar zincirinde tutabileceği anahtar dışında her şeyi siler. GoFollow, yeniden yüklendikten sonra ilk açılışında anahtarı da siler. Anahtarı hemen kaldırmak için uygulamayı silmeden önce bağlantıyı kesin.</li>
+<li>GoFollow’da <strong>bağlantıyı kesmek</strong> anahtarı, raporları ve araç takımı özetini siler. Kod kayıtları, içe aktarılan kodlar ve ayarlar iPhone’unuzda kalır. Yeniden bağlanabilmeniz için iCloud’daki kopya da kalır. iCloud eşzamanlamayı kapatmak bu kopyayı iCloud’dan siler.</li>
+<li><strong>Uygulamayı silmek</strong>, iOS’in anahtar zincirinde tutabileceği anahtar dışında her şeyi siler. GoFollow, yeniden yüklendikten sonra ilk açılışında bu anahtarı siler, ancak iCloud’da bir kopya varsa yeniden bağlanır. Her şeyi kaldırmak için uygulamayı silmeden önce iCloud eşzamanlamayı kapatın ve bağlantıyı kesin.</li>
 <li>App Store Connect’te <strong>anahtarı iptal etmek</strong>, bu anahtarla yapılan tüm erişimi durdurur.</li>
 </ul>
 <p>Verilerinizin bir kopyası bizde yoktur ve onları kurtaramayız.</p>
@@ -115,7 +119,7 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <h2>Çocuklar</h2>
 <p>GoFollow, uygulama geliştiricilere yönelik bir araçtır ve çocuklara yönelik değildir.</p>
 <h2>Değişiklikler</h2>
-<p>Bu politika değişirse bu sayfayı ve tarihini güncelleriz. Gelecekteki bir sürümün bilgilerinizi bize göndermesi gerekirse önce onayınızı isteriz.</p>
+<p>Bu politika değişirse bu sayfayı ve tarihini güncelleriz. Gelecekteki bir sürümün bilgilerinizi sunucularımızda saklaması gerekirse önce onayınızı isteriz.</p>
 <h2>Bize ulaşın</h2>
 <ul class="contact">
 <li>İşleten: <bdi>Wang Yunzhao</bdi></li>

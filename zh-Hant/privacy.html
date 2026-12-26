@@ -73,18 +73,18 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <body>
 <header><div class="inner"><p>够追</p><h1>隱私權政策</h1></div></header>
 <main>
-<p class="meta">最近更新：<time datetime="2026-12-23">2026-12-23</time></p>
+<p class="meta">最近更新：<time datetime="2026-12-26">2026-12-26</time></p>
 <p class="meta">本譯文僅為方便閱讀而提供。如與簡體中文版有出入，以簡體中文版為準。</p>
 <p>够追由 Wang Yunzhao（以下稱「我們」）開發和營運。本政策說明够追如何處理你的資訊。</p>
 <h2>摘要</h2>
 <ul>
-<li>够追沒有帳號系統，我們也沒有為它架設伺服器。我們看不到你的密鑰、銷售資料和發放記錄。</li>
-<li>你的 iPhone 直接向 Apple 傳送要求。</li>
+<li>够追沒有帳號系統。我們看不到你的密鑰、銷售日報和發放記錄。</li>
+<li>你的 iPhone 直接向 Apple 傳送要求。如果你設定了即時通知，通知會來自你自己的伺服器，我們只負責轉交給 Apple。</li>
 <li>沒有廣告、數據分析、追蹤，也沒有第三方 SDK。</li>
 </ul>
 <h2>儲存在 iPhone 上的內容</h2>
 <ul>
-<li><strong>連線資料：</strong>.p8 專用密鑰、Key ID、Issuer ID 和供應商編號，只存放在這部裝置的鑰匙圈中，不會透過 iCloud 同步。</li>
+<li><strong>連線資料：</strong>.p8 專用密鑰、Key ID、Issuer ID 和供應商編號；使用即時通知時，還包括你的伺服器位址和存取權杖。這些資料存放在鑰匙圈中。從 1.1.0 版起，iCloud 同步預設為開啟，也會將它們存進你的 iCloud 鑰匙圈。內容經過端對端加密，Apple 和我們都無法讀取。你可以在「設定 › App Store Connect」中關閉同步。</li>
 <li><strong>報告：</strong>最多一年的銷售日報、App 列表和匯率。</li>
 <li><strong>代碼記錄：</strong>你匯入或發放的代碼，你填寫的收件人、管道、備註和狀態，以及兌換說明。</li>
 <li><strong>設定：</strong>例如貨幣、外觀、App 鎖定和 Pro 狀態。</li>
@@ -92,11 +92,15 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>報告、代碼記錄和小工具資料不會包含在 iCloud 或電腦備份中。填寫他人的姓名時，請只填必要的內容。</p>
 <h2>够追會連接的服務</h2>
 <ul>
-<li><strong>App Store Connect（Apple）：</strong>讀取你的 App、銷售日報、App 內購買和優惠代碼；只有在你建立或停用代碼時才會更改內容。要求以短期權杖簽署，專用密鑰本身絕不會傳送出去。</li>
+<li><strong>App Store Connect（Apple）：</strong>讀取你的 App、銷售日報、App 內購買和優惠代碼；只有在你建立或停用代碼，或將 App 接上即時通知時才會更改內容。接上時，會將你的伺服器位址填入這些 App 的設定。要求以短期權杖簽署，專用密鑰本身絕不會傳送出去。</li>
 <li><strong>App Store（Apple）：</strong>公開的查詢介面會收到你的 App ID，並傳回圖示、版本和評分。購買 Pro 也透過 App Store 進行。</li>
 <li><strong>ExchangeRate-API：</strong>透過 open.er-api.com 提供<a href="https://www.exchangerate-api.com">匯率</a>。要求中不含密鑰、銷售資料或 App 資訊。</li>
 </ul>
 <p>與任何網路連線一樣，這些服務會看到你的 IP 位址。Apple 依據其<a href="https://www.apple.com/legal/privacy/">隱私權政策</a>處理這些資訊。</p>
+<h2>即時通知（選用）</h2>
+<p>從 1.1.0 版起，你可以填寫自行架設的伺服器位址，Apple 會將你的 App 的訂單通知傳送到那部伺服器。伺服器會儲存每筆訂單的 App、產品、價格、地區和時間，並在 30 天後刪除；也會儲存你 iPhone 的推播權杖、語言、時區和通知選項。</p>
+<p>通知要送達你的 iPhone，會先經過我們的轉送服務，再交給 Apple。轉送服務在 Cloudflare 上執行。通知包含 App 名稱、產品、推播權杖，以及你選擇顯示的金額和地區。我們只負責轉送，不會儲存。</p>
+<p>你可以隨時在够追中中斷伺服器連線，並選擇刪除伺服器上儲存的訂單。</p>
 <h2>背景重新整理</h2>
 <p>連線後，iOS 可能會讓够追在背景短暫執行，向 Apple 查詢新的日報並更新匯率。你可以在 iPhone 的「設定 › 一般 › 背景 App 重新整理」中關閉。</p>
 <h2>小工具</h2>
@@ -105,8 +109,8 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>打開 App 鎖定後，由 iOS 驗證你的面容、指紋或密碼，只會告訴够追是否相符。優惠代碼和 CSV 檔案只有在你拷貝或分享時才會離開够追，傳到哪裡由你決定。</p>
 <h2>刪除資料</h2>
 <ul>
-<li>在够追中<strong>中斷連線</strong>，會刪除密鑰、報告和小工具摘要。發放記錄、匯入的代碼和設定會保留在 iPhone 上。</li>
-<li><strong>刪除 App</strong> 會移除密鑰以外的所有內容。iOS 可能會將密鑰保留在鑰匙圈中；重新安裝後第一次打開時，够追會將它清除。如要立即移除，請先中斷連線再刪除 App。</li>
+<li>在够追中<strong>中斷連線</strong>，會刪除密鑰、報告和小工具摘要。發放記錄、匯入的代碼和設定會保留在 iPhone 上。iCloud 中的副本也會保留，方便你重新連線；關閉 iCloud 同步後，會從 iCloud 刪除。</li>
+<li><strong>刪除 App</strong> 會移除密鑰以外的所有內容。iOS 可能會將密鑰保留在鑰匙圈中；重新安裝後第一次打開時，够追會將它清除，但如果 iCloud 中有副本，就會重新連線。如要移除所有內容，請先關閉 iCloud 同步並中斷連線，再刪除 App。</li>
 <li>在 App Store Connect 中<strong>撤銷密鑰</strong>，會終止使用該密鑰的所有存取。</li>
 </ul>
 <p>我們沒有你的資料副本，也無法協助復原。</p>
@@ -115,7 +119,7 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <h2>兒童</h2>
 <p>够追是供 App 開發者使用的工具，並非以兒童為對象。</p>
 <h2>政策變更</h2>
-<p>本政策如有變更，我們會更新本頁和日期。如果未來的版本需要將你的資訊傳送給我們，會先徵得你的同意。</p>
+<p>本政策如有變更，我們會更新本頁和日期。如果未來的版本需要將你的資訊儲存在我們的伺服器上，會先徵得你的同意。</p>
 <h2>聯絡我們</h2>
 <ul class="contact">
 <li>營運者：<bdi>Wang Yunzhao</bdi></li>

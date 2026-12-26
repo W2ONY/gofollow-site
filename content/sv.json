@@ -91,14 +91,14 @@
       {
         "heading": "Hur kopplar jag från eller raderar mina data?",
         "body": [
-          "Öppna Inställningar › App Store Connect › Koppla från kontot. Då raderas nyckeln, rapporterna och widgetdata från din iPhone. Listan över utlämnade koder och importerade koder finns kvar, så att du kan använda dem om du ansluter igen.",
-          "Om du raderar GoFollow tas även de uppgifterna bort. Koppla från innan du raderar appen, eftersom iOS kan behålla nyckeln i nyckelringen. Återkalla nyckeln i App Store Connect om den ska bli obrukbar överallt."
+          "Öppna Inställningar › App Store Connect › Koppla från kontot. Då raderas nyckeln, rapporterna och widgetdata från din iPhone. Listan över utlämnade koder och importerade koder finns kvar, så att du kan använda dem om du ansluter igen. Kopian i iCloud finns också kvar tills du stänger av iCloud-synkning på samma sida.",
+          "Om du raderar GoFollow tas även de uppgifterna bort. Stäng av iCloud-synkning och koppla från innan du raderar appen, eftersom nyckeln annars kan finnas kvar i nyckelringen och i iCloud. Återkalla nyckeln i App Store Connect om den ska bli obrukbar överallt."
         ]
       },
       {
         "heading": "Jag byter till en ny iPhone. Vad händer med mina data?",
         "body": [
-          "Nyckeln, rapporterna och kodregistret ingår inte i säkerhetskopior i iCloud eller på datorn. Anslut igen på den nya iPhonen så hämtas rapporterna på nytt. Kodregistret kan inte flyttas. Med Pro kan du exportera det som en CSV-fil och på så sätt behålla en kopia."
+          "Om iCloud-synkning är på ansluter GoFollow igen på den nya iPhonen när din iCloud-nyckelring är tillgänglig där. Om den är av ansluter du själv igen. I båda fallen hämtas rapporterna på nytt. Kodregistret ingår inte i säkerhetskopior i iCloud eller på datorn och kan inte flyttas. Med Pro kan du exportera det som en CSV-fil och på så sätt behålla en kopia."
         ]
       }
     ]
@@ -116,8 +116,8 @@
         "heading": "Sammanfattning",
         "body": [
           [
-            "GoFollow har inga användarkonton och vi driver ingen server för appen. Vi kan inte se din nyckel, din försäljning eller ditt kodregister.",
-            "Din iPhone skickar sina förfrågningar direkt till Apple.",
+            "GoFollow har inga användarkonton. Vi kan inte se din nyckel, dina försäljningsrapporter eller ditt kodregister.",
+            "Din iPhone skickar sina förfrågningar direkt till Apple. Om du ställer in Livenotiser kommer de från din egen server, och vi skickar dem bara vidare till Apple.",
             "Det finns inga annonser, inga analysverktyg, ingen spårning och inga SDK:er från tredje part."
           ]
         ]
@@ -126,7 +126,7 @@
         "heading": "Vad som sparas på din iPhone",
         "body": [
           [
-            "**Anslutningsuppgifter:** din privata .p8-nyckel, Key ID, Issuer ID och leverantörsnummer. De sparas bara i nyckelringen på den här enheten och synkroniseras inte med iCloud.",
+            "**Anslutningsuppgifter:** din privata .p8-nyckel, Key ID, Issuer ID och leverantörsnummer samt adressen och åtkomsttoken till din server om du använder Livenotiser. De sparas i nyckelringen. I version 1.1.0 och senare är iCloud-synkning på som standard och sparar dem även i din iCloud-nyckelring. Där skyddas de med end-to-end-kryptering, så varken Apple eller vi kan läsa dem. Du kan stänga av synkningen under Inställningar › App Store Connect.",
             "**Rapporter:** dagliga försäljningsrapporter för upp till ett år, listan över dina appar och växelkurser.",
             "**Kodregister:** koder som du importerar eller lämnar ut, med den mottagare, kanal, anteckning och status du anger, och din inlösningsanvisning.",
             "**Inställningar:** till exempel valuta, utseende, applås och Pro-status."
@@ -138,11 +138,19 @@
         "heading": "Tjänster som GoFollow kontaktar",
         "body": [
           [
-            "**App Store Connect (Apple):** GoFollow läser dina appar, dagliga försäljningsrapporter, köp i app och erbjudandekoder. Något ändras bara när du skapar eller avaktiverar koder. Förfrågningar signeras med en token som gäller en kort tid. Själva den privata nyckeln skickas aldrig.",
+            "**App Store Connect (Apple):** GoFollow läser dina appar, dagliga försäljningsrapporter, köp i app och erbjudandekoder. Något ändras bara när du skapar eller avaktiverar koder, eller när du ansluter dina appar till Livenotiser, då adressen till din server läggs in i apparnas inställningar. Förfrågningar signeras med en token som gäller en kort tid. Själva den privata nyckeln skickas aldrig.",
             "**App Store (Apple):** en öppen söktjänst tar emot dina appars ID:n och returnerar symboler, versioner och betyg. Köp av Pro går också via App Store.",
             "**ExchangeRate-API:** tillhandahåller [växelkurser](rates) från open.er-api.com. Förfrågan innehåller inga uppgifter om nyckel, försäljning eller appar."
           ],
           "Som vid all internetanslutning ser varje tjänst din IP-adress. Apple hanterar dessa uppgifter enligt sin egen [integritetspolicy](apple-privacy)."
+        ]
+      },
+      {
+        "heading": "Livenotiser (valfritt)",
+        "body": [
+          "I version 1.1.0 och senare kan du ange adressen till en server som du själv driver. Apple skickar då notiser om beställningar i dina appar till den servern. Den sparar app, produkt, pris, region och tid för varje beställning och raderar uppgifterna efter 30 dagar. Den sparar även din iPhones push-token, språk, tidszon och notisval.",
+          "För att nå din iPhone går varje notis via vår förmedlingstjänst, som körs hos Cloudflare och lämnar över den till Apple. Notisen innehåller appens namn, produkten, belopp och region om de visas samt push-token. Vi skickar den bara vidare och sparar den inte.",
+          "Du kan när som helst koppla från servern i GoFollow och välja att radera beställningarna som är sparade på den."
         ]
       },
       {
@@ -167,8 +175,8 @@
         "heading": "Radera dina data",
         "body": [
           [
-            "**Koppla från** i GoFollow för att radera nyckeln, rapporterna och widgetöversikten. Kodregister, importerade koder och inställningar finns kvar på din iPhone.",
-            "**Radera appen** för att ta bort allt utom nyckeln, som iOS kan behålla i nyckelringen. GoFollow raderar den första gången appen öppnas efter en ny installation. Om du vill ta bort den direkt kopplar du från innan du raderar appen.",
+            "**Koppla från** i GoFollow för att radera nyckeln, rapporterna och widgetöversikten. Kodregister, importerade koder och inställningar finns kvar på din iPhone. Kopian i iCloud finns också kvar, så att du kan ansluta igen. Den raderas från iCloud när du stänger av iCloud-synkning.",
+            "**Radera appen** för att ta bort allt utom nyckeln, som iOS kan behålla i nyckelringen. När du har installerat GoFollow igen raderas den nyckeln första gången appen öppnas, men appen ansluter igen om det finns en kopia i iCloud. Om du vill ta bort allt stänger du av iCloud-synkning och kopplar från innan du raderar appen.",
             "**Återkalla nyckeln** i App Store Connect för att stoppa all åtkomst med den."
           ],
           "Vi har ingen kopia av dina data och kan inte återskapa dem."
@@ -189,12 +197,14 @@
       {
         "heading": "Ändringar",
         "body": [
-          "Om policyn ändras uppdaterar vi den här sidan och dess datum. Om en framtida version behöver skicka dina uppgifter till oss ber vi först om ditt samtycke."
+          "Om policyn ändras uppdaterar vi den här sidan och dess datum. Om en framtida version behöver spara dina uppgifter på våra servrar ber vi först om ditt samtycke."
         ]
       },
       {
         "heading": "Kontakta oss",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   },
@@ -227,15 +237,15 @@
       {
         "heading": "3. Gratisversionen och Pro",
         "body": [
-          "I gratisversionen ingår:",
+          "Från och med version 1.1.0 ingår i gratisversionen:",
           [
-            "Översikt och rapporter för en app i taget, för den senaste dagen och 7 dagar",
+            "Översikt och rapporter för alla appar tillsammans och för en app, för den senaste dagen och 7 dagar. GoFollow väljer appen, och den ändras inte",
             "Import av koder och de 5 senast utlämnade koderna",
             "Widgetar och applåset"
           ],
           "Med Pro får du även:",
           [
-            "Alla appar tillsammans och en detaljsida för varje app",
+            "Översikt, rapporter och detaljsidan för varje app",
             "Rapporter för 30 dagar och 1 år",
             "Skapa, kopiera och lämna ut koder",
             "Alla utlämnade koder och CSV-export"
@@ -289,7 +299,9 @@
       },
       {
         "heading": "Kontakta oss",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   }

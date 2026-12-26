@@ -91,14 +91,14 @@
       {
         "heading": "Comment me déconnecter ou supprimer mes données ?",
         "body": [
-          "Ouvrez Réglages › App Store Connect › Déconnecter ce compte. La clé, les rapports et les données des widgets sont alors supprimés de votre iPhone. Le registre des codes et les codes importés sont conservés : vous les retrouverez si vous vous reconnectez.",
-          "Supprimer GoFollow efface aussi ce registre. Déconnectez-vous avant de supprimer l’app, car iOS peut conserver la clé dans le trousseau. Pour rendre une clé inutilisable partout, révoquez-la dans App Store Connect."
+          "Ouvrez Réglages › App Store Connect › Déconnecter ce compte. La clé, les rapports et les données des widgets sont alors supprimés de votre iPhone. Le registre des codes et les codes importés sont conservés : vous les retrouverez si vous vous reconnectez. La copie dans iCloud est également conservée jusqu’à ce que vous désactiviez la synchronisation iCloud sur la même page.",
+          "Supprimer GoFollow efface aussi ce registre. Désactivez la synchronisation iCloud et déconnectez-vous avant de supprimer l’app, sinon la clé peut rester dans le trousseau et dans iCloud. Pour rendre une clé inutilisable partout, révoquez-la dans App Store Connect."
         ]
       },
       {
         "heading": "Je change d’iPhone. Que deviennent mes données ?",
         "body": [
-          "La clé, les rapports et le registre des codes ne sont pas inclus dans les sauvegardes iCloud ou sur ordinateur. Sur le nouvel iPhone, connectez-vous à nouveau et les rapports seront retéléchargés. Le registre des codes ne peut pas être transféré. Avec Pro, vous pouvez l’exporter dans un fichier CSV pour en garder une copie."
+          "Si la synchronisation iCloud est activée, GoFollow se reconnecte sur le nouvel iPhone dès que votre trousseau iCloud y est disponible. Sinon, connectez-vous à nouveau vous-même. Dans les deux cas, les rapports sont retéléchargés. Le registre des codes n’est pas inclus dans les sauvegardes iCloud ou sur ordinateur et ne peut pas être transféré. Avec Pro, vous pouvez l’exporter dans un fichier CSV pour en garder une copie."
         ]
       }
     ]
@@ -116,8 +116,8 @@
         "heading": "En bref",
         "body": [
           [
-            "GoFollow n’a pas de comptes et nous n’exploitons aucun serveur pour l’app. Nous ne pouvons voir ni votre clé, ni vos ventes, ni votre registre des codes.",
-            "Votre iPhone envoie ses requêtes directement à Apple.",
+            "GoFollow n’a pas de comptes. Nous ne pouvons voir ni votre clé, ni vos rapports des ventes, ni votre registre des codes.",
+            "Votre iPhone envoie ses requêtes directement à Apple. Si vous configurez les notifications en temps réel, elles proviennent de votre propre serveur et nous ne faisons que les transmettre à Apple.",
             "Il n’y a ni publicité, ni analyse d’audience, ni suivi, ni SDK tiers."
           ]
         ]
@@ -126,7 +126,7 @@
         "heading": "Ce qui est enregistré sur votre iPhone",
         "body": [
           [
-            "**Informations de connexion :** votre clé privée .p8, le Key ID, l’Issuer ID et le numéro de fournisseur. Elles sont conservées uniquement dans le trousseau de cet appareil et ne sont pas synchronisées avec iCloud.",
+            "**Informations de connexion :** votre clé privée .p8, le Key ID, l’Issuer ID et le numéro de fournisseur, ainsi que l’adresse et le jeton d’accès de votre serveur si vous utilisez les notifications en temps réel. Elles sont conservées dans le trousseau. À partir de la version 1.1.0, la synchronisation iCloud est activée par défaut et les enregistre aussi dans votre trousseau iCloud. Elles y sont chiffrées de bout en bout : ni Apple ni nous ne pouvons les lire. Vous pouvez désactiver la synchronisation dans Réglages › App Store Connect.",
             "**Rapports :** jusqu’à un an de rapports quotidiens des ventes, la liste de vos apps et les taux de change.",
             "**Registre des codes :** les codes que vous importez ou attribuez, avec le destinataire, le canal, la note et l’état que vous saisissez, ainsi que votre mode d’emploi pour les utiliser.",
             "**Réglages :** par exemple la devise, l’apparence, le verrouillage de l’app et l’état de Pro."
@@ -138,11 +138,19 @@
         "heading": "Services contactés par GoFollow",
         "body": [
           [
-            "**App Store Connect (Apple) :** lit vos apps, les rapports quotidiens des ventes, les achats intégrés et les codes d’offre. Rien n’est modifié, sauf quand vous créez ou désactivez des codes. Les requêtes sont signées avec un jeton de courte durée. La clé privée elle-même n’est jamais envoyée.",
+            "**App Store Connect (Apple) :** lit vos apps, les rapports quotidiens des ventes, les achats intégrés et les codes d’offre. Rien n’est modifié, sauf quand vous créez ou désactivez des codes, ou quand vous connectez vos apps aux notifications en temps réel, ce qui inscrit l’adresse de votre serveur dans leurs réglages. Les requêtes sont signées avec un jeton de courte durée. La clé privée elle-même n’est jamais envoyée.",
             "**App Store (Apple) :** une recherche publique reçoit les identifiants de vos apps et renvoie les icônes, les versions et les notes. Les achats de Pro passent aussi par l’App Store.",
             "**ExchangeRate-API :** fournit les [taux de change](rates) depuis open.er-api.com. La requête ne contient ni clé, ni ventes, ni informations sur les apps."
           ],
           "Comme pour toute connexion à Internet, chaque service voit votre adresse IP. Apple traite ces informations selon sa propre [politique de confidentialité](apple-privacy)."
+        ]
+      },
+      {
+        "heading": "Notifications en temps réel (facultatif)",
+        "body": [
+          "À partir de la version 1.1.0, vous pouvez saisir l’adresse d’un serveur que vous exploitez vous-même. Apple envoie alors à ce serveur les notifications de commande de vos apps. Il enregistre l’app, le produit, le prix, la région et l’heure de chaque commande, puis les supprime au bout de 30 jours. Il enregistre aussi le jeton push de votre iPhone, sa langue, son fuseau horaire et vos choix de notification.",
+          "Pour atteindre votre iPhone, chaque notification passe par notre service de relais, hébergé chez Cloudflare, qui la remet à Apple. Elle contient le nom de l’app, le produit, le montant et la région s’ils sont affichés, ainsi que le jeton push. Nous ne faisons que la transmettre, sans la conserver.",
+          "Vous pouvez déconnecter le serveur dans GoFollow à tout moment et choisir de supprimer les commandes qui y sont enregistrées."
         ]
       },
       {
@@ -167,8 +175,8 @@
         "heading": "Suppression de vos données",
         "body": [
           [
-            "**Vous déconnecter** dans GoFollow supprime la clé, les rapports et le résumé des widgets. Le registre des codes, les codes importés et les réglages restent sur votre iPhone.",
-            "**Supprimer l’app** efface tout sauf la clé, qu’iOS peut conserver dans le trousseau. GoFollow l’efface à sa première ouverture après une réinstallation. Pour la supprimer tout de suite, déconnectez-vous avant de supprimer l’app.",
+            "**Vous déconnecter** dans GoFollow supprime la clé, les rapports et le résumé des widgets. Le registre des codes, les codes importés et les réglages restent sur votre iPhone. La copie dans iCloud est également conservée pour que vous puissiez vous reconnecter. Désactiver la synchronisation iCloud la supprime d’iCloud.",
+            "**Supprimer l’app** efface tout sauf la clé, qu’iOS peut conserver dans le trousseau. Après une réinstallation, GoFollow efface cette clé à sa première ouverture, mais se reconnecte s’il existe une copie dans iCloud. Pour tout supprimer, désactivez la synchronisation iCloud et déconnectez-vous avant de supprimer l’app.",
             "**Révoquer la clé** dans App Store Connect bloque tout accès avec celle-ci."
           ],
           "Nous n’avons aucune copie de vos données et ne pouvons pas les récupérer."
@@ -189,12 +197,14 @@
       {
         "heading": "Modifications",
         "body": [
-          "Si cette politique change, nous mettrons à jour cette page et sa date. Si une future version doit nous envoyer vos informations, nous vous demanderons d’abord votre consentement."
+          "Si cette politique change, nous mettrons à jour cette page et sa date. Si une future version doit enregistrer vos informations sur nos serveurs, nous vous demanderons d’abord votre consentement."
         ]
       },
       {
         "heading": "Nous contacter",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   },
@@ -227,15 +237,15 @@
       {
         "heading": "3. Version gratuite et Pro",
         "body": [
-          "La version gratuite comprend :",
+          "À partir de la version 1.1.0, la version gratuite comprend :",
           [
-            "Le résumé et les rapports d’une app à la fois, pour le dernier jour et 7 jours",
+            "Le résumé et les rapports de toutes les apps ensemble et d’une seule app, pour le dernier jour et 7 jours. GoFollow choisit cette app, et elle ne change pas",
             "L’importation de codes et vos 5 attributions les plus récentes",
             "Les widgets et le verrouillage de l’app"
           ],
           "Pro ajoute :",
           [
-            "Toutes les apps ensemble et une page de détails pour chaque app",
+            "Le résumé, les rapports et la page de détails de chaque app",
             "Les rapports sur 30 jours et 1 an",
             "La création, la copie et l’attribution de codes",
             "Toutes les attributions enregistrées et l’export CSV"
@@ -289,7 +299,9 @@
       },
       {
         "heading": "Nous contacter",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   }

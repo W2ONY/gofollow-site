@@ -73,18 +73,18 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <body>
 <header><div class="inner"><p>GoFollow</p><h1>Privacybeleid</h1></div></header>
 <main>
-<p class="meta">Laatst bijgewerkt: <time datetime="2026-12-23">2026-12-23</time></p>
+<p class="meta">Laatst bijgewerkt: <time datetime="2026-12-26">2026-12-26</time></p>
 <p class="meta">Deze vertaling is bedoeld als hulpmiddel. Wijkt ze af van de versie in vereenvoudigd Chinees, dan geldt de versie in vereenvoudigd Chinees.</p>
 <p>GoFollow wordt ontwikkeld en beheerd door Wang Yunzhao (‘wij’). In dit beleid leggen we uit hoe de app met je gegevens omgaat.</p>
 <h2>Samenvatting</h2>
 <ul>
-<li>GoFollow heeft geen accounts en we hebben er geen server voor. We kunnen je sleutel, je omzet en je gegevens over codes niet zien.</li>
-<li>Je iPhone stuurt verzoeken rechtstreeks naar Apple.</li>
+<li>GoFollow heeft geen accounts. We kunnen je sleutel, je verkooprapporten en je gegevens over codes niet zien.</li>
+<li>Je iPhone stuurt verzoeken rechtstreeks naar Apple. Als je Livemeldingen instelt, komen die van je eigen server en geven wij ze alleen door aan Apple.</li>
 <li>Er zijn geen advertenties, analysediensten, tracking of SDK’s van derden.</li>
 </ul>
 <h2>Wat er op je iPhone wordt bewaard</h2>
 <ul>
-<li><strong>Verbindingsgegevens:</strong> je .p8-privésleutel, Key ID, Issuer ID en leveranciersnummer. Ze staan alleen in de sleutelhanger van dit apparaat en worden niet gesynchroniseerd met iCloud.</li>
+<li><strong>Verbindingsgegevens:</strong> je .p8-privésleutel, Key ID, Issuer ID en leveranciersnummer, en het adres en toegangstoken van je server als je Livemeldingen gebruikt. Ze staan in de sleutelhanger. Vanaf versie 1.1.0 staat iCloud-synchronisatie standaard aan en worden ze ook in je iCloud-sleutelhanger bewaard. Daar zijn ze end-to-end versleuteld, zodat Apple en wij ze niet kunnen lezen. Je kunt de synchronisatie uitzetten via Instellingen › App Store Connect.</li>
 <li><strong>Rapporten:</strong> dagelijkse verkooprapporten van maximaal een jaar, de lijst met je apps en wisselkoersen.</li>
 <li><strong>Gegevens over codes:</strong> codes die je importeert of uitgeeft, met de ontvanger, het kanaal, de notitie en de status die je invoert, en je uitleg voor inwisselen.</li>
 <li><strong>Instellingen:</strong> bijvoorbeeld je valuta, weergave, appvergrendeling en Pro-status.</li>
@@ -92,11 +92,15 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>Rapporten, gegevens over codes en widgetgegevens worden niet opgenomen in iCloud- en computerreservekopieën. Als je namen van anderen invoert, beperk je dan tot wat nodig is.</p>
 <h2>Diensten waarmee GoFollow verbinding maakt</h2>
 <ul>
-<li><strong>App Store Connect (Apple):</strong> GoFollow leest je apps, dagelijkse verkooprapporten, in-app-aankopen en aanbiedingscodes. Er verandert alleen iets als je codes aanmaakt of deactiveert. Verzoeken worden ondertekend met een token dat kort geldig is. De privésleutel zelf wordt nooit verstuurd.</li>
+<li><strong>App Store Connect (Apple):</strong> GoFollow leest je apps, dagelijkse verkooprapporten, in-app-aankopen en aanbiedingscodes. Er verandert alleen iets als je codes aanmaakt of deactiveert, of als je je apps met Livemeldingen verbindt. In dat geval wordt het adres van je server in de instellingen van die apps ingevuld. Verzoeken worden ondertekend met een token dat kort geldig is. De privésleutel zelf wordt nooit verstuurd.</li>
 <li><strong>App Store (Apple):</strong> een openbare zoekdienst ontvangt de ID’s van je apps en geeft symbolen, versies en beoordelingen terug. Ook aankopen van Pro lopen via de App Store.</li>
 <li><strong>ExchangeRate-API:</strong> levert <a href="https://www.exchangerate-api.com">wisselkoersen</a> van open.er-api.com. Het verzoek bevat geen gegevens over je sleutel, omzet of apps.</li>
 </ul>
 <p>Zoals bij elke internetverbinding ziet elke dienst je IP-adres. Apple verwerkt deze gegevens volgens het eigen <a href="https://www.apple.com/legal/privacy/">privacybeleid</a>.</p>
+<h2>Livemeldingen (optioneel)</h2>
+<p>Vanaf versie 1.1.0 kun je het adres invoeren van een server die je zelf beheert. Apple stuurt dan meldingen over aankopen in je apps naar die server. De server bewaart van elke aankoop de app, het product, de prijs, de regio en het tijdstip en verwijdert deze gegevens na 30 dagen. Ook het pushtoken, de taal, de tijdzone en de meldingskeuzes van je iPhone worden er bewaard.</p>
+<p>Om je iPhone te bereiken, gaat elke melding via onze doorstuurdienst, die op Cloudflare draait en de melding aan Apple doorgeeft. De melding bevat de appnaam, het product, het bedrag en de regio als die worden getoond, en het pushtoken. We geven de melding alleen door en bewaren die niet.</p>
+<p>Je kunt de verbinding met de server op elk moment in GoFollow verbreken en ervoor kiezen om de aankopen die erop staan te verwijderen.</p>
 <h2>Vernieuwen op de achtergrond</h2>
 <p>Zolang je verbonden bent, kan iOS GoFollow kort op de achtergrond uitvoeren om Apple om nieuwe dagrapporten te vragen en wisselkoersen bij te werken. Je kunt dit uitschakelen in de app Instellingen op je iPhone, via Algemeen › Ververs op achtergrond.</p>
 <h2>Widgets</h2>
@@ -105,8 +109,8 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>Als je de appvergrendeling inschakelt, controleert iOS je gezicht, vingerafdruk of toegangscode en laat het GoFollow alleen weten of die klopt. Codes en CSV-bestanden verlaten de app alleen als je ze kopieert of deelt, en gaan naar de plek die jij kiest.</p>
 <h2>Je gegevens verwijderen</h2>
 <ul>
-<li><strong>De verbinding verbreken</strong> in GoFollow verwijdert de sleutel, de rapporten en het widgetoverzicht. Gegevens over codes, geïmporteerde codes en instellingen blijven op je iPhone.</li>
-<li><strong>De app verwijderen</strong> wist alles behalve de sleutel, die iOS in de sleutelhanger kan bewaren. GoFollow wist de sleutel zodra je de app na een nieuwe installatie voor het eerst opent. Wil je hem meteen verwijderen, verbreek dan de verbinding voordat je de app verwijdert.</li>
+<li><strong>De verbinding verbreken</strong> in GoFollow verwijdert de sleutel, de rapporten en het widgetoverzicht. Gegevens over codes, geïmporteerde codes en instellingen blijven op je iPhone. De kopie in iCloud blijft ook bewaard, zodat je opnieuw verbinding kunt maken. Als je iCloud-synchronisatie uitzet, wordt die kopie uit iCloud verwijderd.</li>
+<li><strong>De app verwijderen</strong> wist alles behalve de sleutel, die iOS in de sleutelhanger kan bewaren. Als je GoFollow opnieuw installeert, wist de app die sleutel zodra je hem voor het eerst opent, maar wordt de verbinding hersteld als er een kopie in iCloud staat. Wil je alles verwijderen, zet dan iCloud-synchronisatie uit en verbreek de verbinding voordat je de app verwijdert.</li>
 <li><strong>De sleutel intrekken</strong> in App Store Connect beëindigt alle toegang met die sleutel.</li>
 </ul>
 <p>We hebben geen kopie van je gegevens en kunnen ze niet herstellen.</p>
@@ -115,7 +119,7 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <h2>Kinderen</h2>
 <p>GoFollow is een hulpmiddel voor appontwikkelaars en is niet gericht op kinderen.</p>
 <h2>Wijzigingen</h2>
-<p>Als dit beleid verandert, werken we deze pagina en de datum bij. Als een toekomstige versie gegevens naar ons moet sturen, vragen we eerst je toestemming.</p>
+<p>Als dit beleid verandert, werken we deze pagina en de datum bij. Als een toekomstige versie je gegevens op onze servers moet bewaren, vragen we eerst je toestemming.</p>
 <h2>Contact</h2>
 <ul class="contact">
 <li>Beheerder: <bdi>Wang Yunzhao</bdi></li>

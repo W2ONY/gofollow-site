@@ -91,14 +91,14 @@
       {
         "heading": "Cum mă deconectez sau îmi șterg datele?",
         "body": [
-          "Deschideți Configurări › App Store Connect › „Deconectați acest cont”. Astfel sunt șterse de pe iPhone cheia, rapoartele și datele pentru widgeturi. Evidența codurilor și codurile importate rămân, ca să le puteți folosi dacă vă reconectați.",
-          "Ștergerea aplicației GoFollow elimină și aceste înregistrări. Deconectați-vă înainte de a șterge aplicația, deoarece iOS poate păstra cheia în portchei. Pentru ca o cheie să nu mai poată fi folosită nicăieri, revocați-o în App Store Connect."
+          "Deschideți Configurări › App Store Connect › „Deconectați acest cont”. Astfel sunt șterse de pe iPhone cheia, rapoartele și datele pentru widgeturi. Evidența codurilor și codurile importate rămân, ca să le puteți folosi dacă vă reconectați. Rămâne și copia din iCloud, până când dezactivați Sincronizare iCloud pe aceeași pagină.",
+          "Ștergerea aplicației GoFollow elimină și aceste înregistrări. Dezactivați Sincronizare iCloud și deconectați-vă înainte de a șterge aplicația, deoarece altfel cheia poate rămâne în portchei și în iCloud. Pentru ca o cheie să nu mai poată fi folosită nicăieri, revocați-o în App Store Connect."
         ]
       },
       {
         "heading": "Trec la un iPhone nou. Ce se întâmplă cu datele mele?",
         "body": [
-          "Cheia, rapoartele și evidența codurilor nu sunt incluse în backupurile iCloud sau de pe computer. Conectați-vă din nou pe noul iPhone, iar rapoartele vor fi descărcate din nou. Evidența codurilor nu poate fi transferată. Cu Pro, o puteți exporta ca fișier CSV pentru a păstra o copie."
+          "Cu Sincronizare iCloud activată, GoFollow se reconectează pe noul iPhone imediat ce portcheiul dvs. iCloud este disponibil acolo. Dacă este dezactivată, reconectați-vă manual. În ambele cazuri, rapoartele vor fi descărcate din nou. Evidența codurilor nu este inclusă în backupurile iCloud sau de pe computer și nu poate fi transferată. Cu Pro, o puteți exporta ca fișier CSV pentru a păstra o copie."
         ]
       }
     ]
@@ -116,8 +116,8 @@
         "heading": "Pe scurt",
         "body": [
           [
-            "GoFollow nu are conturi, iar noi nu operăm niciun server pentru aplicație. Nu vă putem vedea cheia, vânzările sau evidența codurilor.",
-            "iPhone-ul trimite solicitările direct la Apple.",
+            "GoFollow nu are conturi. Nu vă putem vedea cheia, rapoartele de vânzări sau evidența codurilor.",
+            "iPhone-ul trimite solicitările direct la Apple. Notificările în timp real, dacă le configurați, vin de la propriul dvs. server, iar noi doar le transmitem mai departe către Apple.",
             "Nu există reclame, statistici de utilizare, urmărire sau SDK-uri de la terți."
           ]
         ]
@@ -126,7 +126,7 @@
         "heading": "Ce se stochează pe iPhone",
         "body": [
           [
-            "**Date de conectare:** cheia privată .p8, Key ID, Issuer ID și numărul de furnizor. Sunt păstrate doar în portcheiul acestui dispozitiv și nu se sincronizează cu iCloud.",
+            "**Date de conectare:** cheia privată .p8, Key ID, Issuer ID și numărul de furnizor, precum și adresa și tokenul de acces ale serverului dvs., dacă folosiți Notificări în timp real. Sunt păstrate în portchei. Începând cu versiunea 1.1.0, Sincronizare iCloud este activată implicit și le stochează și în portcheiul dvs. iCloud. Acolo sunt criptate integral, astfel că nici Apple, nici noi nu le putem citi. Puteți dezactiva sincronizarea în Configurări › App Store Connect.",
             "**Rapoarte:** rapoarte zilnice de vânzări pe cel mult un an, lista aplicațiilor și cursurile de schimb.",
             "**Evidența codurilor:** codurile importate sau emise, cu destinatarul, canalul, nota și starea introduse de dvs., precum și instrucțiunile de valorificare.",
             "**Configurări:** de exemplu moneda, aspectul, blocarea aplicației și starea Pro."
@@ -138,11 +138,19 @@
         "heading": "Serviciile contactate de GoFollow",
         "body": [
           [
-            "**App Store Connect (Apple):** citește aplicațiile, rapoartele zilnice de vânzări, achizițiile in-app și codurile de ofertă. Modifică ceva doar când creați sau dezactivați coduri. Solicitările sunt semnate cu un token de scurtă durată. Cheia privată în sine nu este trimisă niciodată.",
+            "**App Store Connect (Apple):** citește aplicațiile, rapoartele zilnice de vânzări, achizițiile in-app și codurile de ofertă. Modifică ceva doar când creați sau dezactivați coduri ori când vă conectați aplicațiile la Notificări în timp real, ceea ce introduce adresa serverului dvs. în configurările lor. Solicitările sunt semnate cu un token de scurtă durată. Cheia privată în sine nu este trimisă niciodată.",
             "**App Store (Apple):** un serviciu public de căutare primește ID-urile aplicațiilor dvs. și returnează pictograme, versiuni și evaluări. Achizițiile Pro se fac tot prin App Store.",
             "**ExchangeRate-API:** furnizează [cursuri de schimb](rates) de la open.er-api.com. Solicitarea nu conține cheia, vânzări sau informații despre aplicații."
           ],
           "Ca la orice conexiune la internet, fiecare serviciu vă vede adresa IP. Apple gestionează aceste informații conform propriei [politici de confidențialitate](apple-privacy)."
+        ]
+      },
+      {
+        "heading": "Notificări în timp real (opțional)",
+        "body": [
+          "Începând cu versiunea 1.1.0, puteți introduce adresa unui server pe care îl operați dvs. Apple trimite apoi către acel server notificările despre comenzile din aplicațiile dvs. Serverul stochează aplicația, produsul, prețul, regiunea și ora fiecărei comenzi și le șterge după 30 de zile. Stochează și tokenul push, limba, fusul orar și opțiunile de notificare ale iPhone-ului dvs.",
+          "Pentru a ajunge pe iPhone, fiecare notificare trece prin serviciul nostru de retransmitere, care rulează pe Cloudflare și o predă către Apple. Conține numele aplicației, produsul, suma și regiunea, dacă sunt afișate, și tokenul push. Noi doar o transmitem mai departe și nu o stocăm.",
+          "Puteți deconecta oricând serverul în GoFollow și puteți alege să ștergeți comenzile stocate pe el."
         ]
       },
       {
@@ -167,8 +175,8 @@
         "heading": "Ștergerea datelor",
         "body": [
           [
-            "**Deconectarea** în GoFollow șterge cheia, rapoartele și rezumatul pentru widgeturi. Evidența codurilor, codurile importate și configurările rămân pe iPhone.",
-            "**Ștergerea aplicației** elimină totul, cu excepția cheii, pe care iOS o poate păstra în portchei. GoFollow o șterge la prima deschidere după reinstalare. Pentru a o elimina imediat, deconectați-vă înainte de a șterge aplicația.",
+            "**Deconectarea** în GoFollow șterge cheia, rapoartele și rezumatul pentru widgeturi. Evidența codurilor, codurile importate și configurările rămân pe iPhone. Rămâne și copia din iCloud, ca să vă puteți reconecta. Dezactivarea opțiunii Sincronizare iCloud o șterge din iCloud.",
+            "**Ștergerea aplicației** elimină totul, cu excepția cheii, pe care iOS o poate păstra în portchei. După reinstalare, GoFollow șterge această cheie la prima deschidere, dar se reconectează dacă există o copie în iCloud. Pentru a elimina totul, dezactivați Sincronizare iCloud și deconectați-vă înainte de a șterge aplicația.",
             "**Revocarea cheii** în App Store Connect oprește orice acces cu aceasta."
           ],
           "Nu avem nicio copie a datelor dvs. și nu le putem recupera."
@@ -189,12 +197,14 @@
       {
         "heading": "Modificări",
         "body": [
-          "Dacă această politică se modifică, vom actualiza această pagină și data ei. Dacă o versiune viitoare va trebui să ne trimită informațiile dvs., vă vom cere mai întâi acordul."
+          "Dacă această politică se modifică, vom actualiza această pagină și data ei. Dacă o versiune viitoare va trebui să stocheze informațiile dvs. pe serverele noastre, vă vom cere mai întâi acordul."
         ]
       },
       {
         "heading": "Contactați-ne",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   },
@@ -227,15 +237,15 @@
       {
         "heading": "3. Versiunea gratuită și Pro",
         "body": [
-          "Versiunea gratuită include:",
+          "Începând cu versiunea 1.1.0, versiunea gratuită include:",
           [
-            "Rezumat și rapoarte pentru câte o aplicație, pentru cea mai recentă zi și pentru 7 zile",
+            "Rezumat și rapoarte pentru toate aplicațiile împreună și pentru o singură aplicație, pentru cea mai recentă zi și pentru 7 zile. GoFollow alege această aplicație, iar ea rămâne aceeași",
             "Importul codurilor și cele mai recente 5 înregistrări de emitere",
             "Widgeturi și blocarea aplicației"
           ],
           "Pro adaugă:",
           [
-            "Toate aplicațiile împreună și o pagină de detalii pentru fiecare aplicație",
+            "Rezumat, rapoarte și pagina de detalii pentru fiecare aplicație",
             "Rapoarte pentru 30 de zile și 1 an",
             "Crearea, copierea și emiterea codurilor",
             "Toate înregistrările de emitere și exportul CSV"
@@ -289,7 +299,9 @@
       },
       {
         "heading": "Contactați-ne",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   }

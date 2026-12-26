@@ -91,14 +91,14 @@
       {
         "heading": "Jak účet odpojím nebo smažu svoje data?",
         "body": [
-          "Otevřete Nastavení › App Store Connect › Odpojit tento účet. Z iPhonu se smaže klíč, reporty a data widgetů. Záznamy o kódech a importované kódy zůstanou, takže je po opětovném připojení můžete dál používat.",
-          "Smazáním GoFollow se odstraní i tyto záznamy. Před smazáním aplikace účet odpojte, protože iOS může klíč ponechat v klíčence. Aby klíč přestal fungovat všude, odvolejte ho v App Store Connect."
+          "Otevřete Nastavení › App Store Connect › Odpojit tento účet. Z iPhonu se smaže klíč, reporty a data widgetů. Záznamy o kódech a importované kódy zůstanou, takže je po opětovném připojení můžete dál používat. Zůstane i kopie na iCloudu, dokud na stejné stránce nevypnete Synchronizaci s iCloudem.",
+          "Smazáním GoFollow se odstraní i tyto záznamy. Před smazáním aplikace vypněte Synchronizaci s iCloudem a účet odpojte, protože jinak může klíč zůstat v klíčence a na iCloudu. Aby klíč přestal fungovat všude, odvolejte ho v App Store Connect."
         ]
       },
       {
         "heading": "Přecházím na nový iPhone. Co bude s mými daty?",
         "body": [
-          "Klíč, reporty a záznamy o kódech nejsou součástí záloh na iCloudu ani v počítači. Na novém iPhonu se znovu připojte a reporty se stáhnou znovu. Záznamy o kódech přenést nelze. S Pro je můžete exportovat do souboru CSV a uschovat si kopii."
+          "Se zapnutou Synchronizací s iCloudem se GoFollow na novém iPhonu znovu připojí, jakmile tam bude dostupná vaše Klíčenka na iCloudu. Pokud je vypnutá, připojte se znovu sami. V obou případech se reporty stáhnou znovu. Záznamy o kódech nejsou součástí záloh na iCloudu ani v počítači a přenést je nelze. S Pro je můžete exportovat do souboru CSV a uschovat si kopii."
         ]
       }
     ]
@@ -116,8 +116,8 @@
         "heading": "Shrnutí",
         "body": [
           [
-            "GoFollow nemá uživatelské účty a neprovozujeme pro ni žádný server. Nevidíme váš klíč, vaše prodeje ani záznamy o kódech.",
-            "Váš iPhone posílá požadavky přímo Applu.",
+            "GoFollow nemá uživatelské účty. Nevidíme váš klíč, vaše reporty prodejů ani záznamy o kódech.",
+            "Váš iPhone posílá požadavky přímo Applu. Živá oznámení, pokud si je nastavíte, přicházejí z vašeho vlastního serveru a my je jen předáváme Applu.",
             "Nejsou tu žádné reklamy, analytika, sledování ani SDK třetích stran."
           ]
         ]
@@ -126,7 +126,7 @@
         "heading": "Co se ukládá na vašem iPhonu",
         "body": [
           [
-            "**Údaje o připojení:** soukromý klíč .p8, Key ID, Issuer ID a číslo dodavatele. Jsou uložené jen v klíčence tohoto zařízení a nesynchronizují se s iCloudem.",
+            "**Údaje o připojení:** soukromý klíč .p8, Key ID, Issuer ID a číslo dodavatele, a pokud používáte Živá oznámení, také adresa a přístupový token vašeho serveru. Jsou uložené v klíčence. Ve verzi 1.1.0 a novějších je Synchronizace s iCloudem ve výchozím stavu zapnutá a ukládá je také do vaší Klíčenky na iCloudu. Tam jsou chráněné koncovým šifrováním, takže je nepřečte Apple ani my. Synchronizaci můžete vypnout v Nastavení › App Store Connect.",
             "**Reporty:** denní reporty prodejů až za jeden rok, seznam vašich aplikací a směnné kurzy.",
             "**Záznamy o kódech:** kódy, které importujete nebo vydáte, spolu s příjemcem, kanálem, poznámkou a stavem, které zadáte, a váš návod k uplatnění.",
             "**Nastavení:** například měna, vzhled, zámek aplikace a stav Pro."
@@ -138,11 +138,19 @@
         "heading": "Služby, ke kterým se GoFollow připojuje",
         "body": [
           [
-            "**App Store Connect (Apple):** čte vaše aplikace, denní reporty prodejů, nákupy v aplikacích a kódy nabídek. Něco změní, jen když vytvoříte nebo deaktivujete kódy. Požadavky se podepisují krátkodobým tokenem. Samotný soukromý klíč se nikdy neodesílá.",
+            "**App Store Connect (Apple):** čte vaše aplikace, denní reporty prodejů, nákupy v aplikacích a kódy nabídek. Něco změní, jen když vytvoříte nebo deaktivujete kódy nebo když své aplikace připojíte k Živým oznámením, čímž se do jejich nastavení zapíše adresa vašeho serveru. Požadavky se podepisují krátkodobým tokenem. Samotný soukromý klíč se nikdy neodesílá.",
             "**App Store (Apple):** veřejné vyhledávání dostane ID vašich aplikací a vrátí ikony, verze a hodnocení. Přes App Store probíhá i nákup Pro.",
             "**ExchangeRate-API:** poskytuje [směnné kurzy](rates) z open.er-api.com. Požadavek neobsahuje klíč, prodeje ani informace o aplikacích."
           ],
           "Jako u každého připojení k internetu vidí každá služba vaši IP adresu. Apple s těmito informacemi nakládá podle vlastních [zásad ochrany soukromí](apple-privacy)."
+        ]
+      },
+      {
+        "heading": "Živá oznámení (volitelné)",
+        "body": [
+          "Ve verzi 1.1.0 a novějších můžete zadat adresu serveru, který sami provozujete. Apple pak na tento server posílá oznámení o objednávkách z vašich aplikací. Server ukládá aplikaci, produkt, cenu, oblast a čas každé objednávky a po 30 dnech je smaže. Ukládá také push token vašeho iPhonu, jazyk, časové pásmo a zvolené možnosti oznámení.",
+          "Aby se oznámení dostalo na váš iPhone, prochází naší předávací službou, která běží na Cloudflare a předá ho Applu. Obsahuje název aplikace, produkt, částku a oblast, pokud se zobrazují, a push token. Jen ho předáváme a neukládáme.",
+          "Server můžete v GoFollow kdykoli odpojit a zvolit smazání objednávek, které jsou na něm uložené."
         ]
       },
       {
@@ -167,8 +175,8 @@
         "heading": "Smazání dat",
         "body": [
           [
-            "**Odpojení účtu** v GoFollow smaže klíč, reporty a souhrn pro widgety. Záznamy o kódech, importované kódy a nastavení na iPhonu zůstanou.",
-            "**Smazání aplikace** odstraní vše kromě klíče, který iOS může ponechat v klíčence. GoFollow ho vymaže při prvním otevření po nové instalaci. Chcete-li ho odstranit hned, odpojte účet před smazáním aplikace.",
+            "**Odpojení účtu** v GoFollow smaže klíč, reporty a souhrn pro widgety. Záznamy o kódech, importované kódy a nastavení na iPhonu zůstanou. Zůstane i kopie na iCloudu, abyste se mohli znovu připojit. Vypnutím Synchronizace s iCloudem se z iCloudu smaže.",
+            "**Smazání aplikace** odstraní vše kromě klíče, který iOS může ponechat v klíčence. Po nové instalaci GoFollow tento klíč při prvním otevření vymaže, ale pokud je na iCloudu kopie, znovu se připojí. Chcete-li odstranit vše, vypněte před smazáním aplikace Synchronizaci s iCloudem a odpojte účet.",
             "**Odvolání klíče** v App Store Connect ukončí veškerý přístup s tímto klíčem."
           ],
           "Kopii vašich dat nemáme a nemůžeme je obnovit."
@@ -189,12 +197,14 @@
       {
         "heading": "Změny",
         "body": [
-          "Pokud se tyto zásady změní, aktualizujeme tuto stránku i její datum. Pokud bude budoucí verze potřebovat posílat nám vaše informace, nejdřív vás požádáme o souhlas."
+          "Pokud se tyto zásady změní, aktualizujeme tuto stránku i její datum. Pokud bude budoucí verze potřebovat ukládat vaše informace na našich serverech, nejdřív vás požádáme o souhlas."
         ]
       },
       {
         "heading": "Kontaktujte nás",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   },
@@ -227,15 +237,15 @@
       {
         "heading": "3. Bezplatná verze a Pro",
         "body": [
-          "Bezplatná verze obsahuje:",
+          "Od verze 1.1.0 bezplatná verze obsahuje:",
           [
-            "Souhrn a reporty vždy pro jednu aplikaci, za poslední den a 7 dní",
+            "Souhrn a reporty pro všechny aplikace najednou a pro jednu aplikaci, za poslední den a 7 dní. Tuto aplikaci vybírá GoFollow a dál se nemění",
             "Import kódů a 5 posledních záznamů o vydání",
             "Widgety a zámek aplikace"
           ],
           "Pro přidává:",
           [
-            "Všechny aplikace najednou a stránku s podrobnostmi o každé z nich",
+            "Souhrn, reporty a stránku s podrobnostmi pro každou aplikaci",
             "Reporty za 30 dní a 1 rok",
             "Vytváření, kopírování a vydávání kódů",
             "Všechny záznamy o vydání a export do CSV"
@@ -289,7 +299,9 @@
       },
       {
         "heading": "Kontaktujte nás",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   }

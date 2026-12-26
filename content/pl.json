@@ -91,14 +91,14 @@
       {
         "heading": "Jak rozłączyć konto lub usunąć dane?",
         "body": [
-          "Otwórz Ustawienia › App Store Connect › Rozłącz to konto. Spowoduje to usunięcie z iPhone’a klucza, raportów i danych widżetów. Zapisy o kodach i zaimportowane kody pozostaną, więc możesz z nich korzystać po ponownym połączeniu.",
-          "Usunięcie GoFollow usuwa także te zapisy. Rozłącz konto przed usunięciem aplikacji, ponieważ iOS może zachować klucz w pęku kluczy. Aby klucz przestał działać wszędzie, unieważnij go w App Store Connect."
+          "Otwórz Ustawienia › App Store Connect › Rozłącz to konto. Spowoduje to usunięcie z iPhone’a klucza, raportów i danych widżetów. Zapisy o kodach i zaimportowane kody pozostaną, więc możesz z nich korzystać po ponownym połączeniu. Kopia w iCloud także pozostanie, dopóki nie wyłączysz synchronizacji z iCloud na tej samej stronie.",
+          "Usunięcie GoFollow usuwa także te zapisy. Wyłącz synchronizację z iCloud i rozłącz konto przed usunięciem aplikacji, ponieważ w przeciwnym razie klucz może pozostać w pęku kluczy i w iCloud. Aby klucz przestał działać wszędzie, unieważnij go w App Store Connect."
         ]
       },
       {
         "heading": "Przenoszę się na nowego iPhone’a. Co z moimi danymi?",
         "body": [
-          "Klucz, raporty i zapisy o kodach nie trafiają do backupów w iCloud ani na komputerze. Na nowym iPhonie połącz się ponownie, a raporty zostaną pobrane jeszcze raz. Zapisów o kodach nie można przenieść. Z Pro możesz je wyeksportować do pliku CSV i zachować kopię."
+          "Gdy synchronizacja z iCloud jest włączona, GoFollow połączy się ponownie na nowym iPhonie, gdy tylko będzie tam dostępny Twój pęk kluczy iCloud. Gdy jest wyłączona, połącz się ponownie samodzielnie. W obu przypadkach raporty zostaną pobrane jeszcze raz. Zapisy o kodach nie trafiają do backupów w iCloud ani na komputerze i nie można ich przenieść. Z Pro możesz je wyeksportować do pliku CSV i zachować kopię."
         ]
       }
     ]
@@ -116,8 +116,8 @@
         "heading": "W skrócie",
         "body": [
           [
-            "GoFollow nie ma kont użytkowników, a my nie prowadzimy dla niej serwera. Nie widzimy Twojego klucza, sprzedaży ani zapisów o kodach.",
-            "Twój iPhone wysyła zapytania bezpośrednio do Apple.",
+            "GoFollow nie ma kont użytkowników. Nie widzimy Twojego klucza, raportów o sprzedaży ani zapisów o kodach.",
+            "Twój iPhone wysyła zapytania bezpośrednio do Apple. Powiadomienia na żywo, jeśli je skonfigurujesz, pochodzą z Twojego własnego serwera, a my tylko przekazujemy je do Apple.",
             "Nie ma reklam, analityki, śledzenia ani zewnętrznych SDK."
           ]
         ]
@@ -126,7 +126,7 @@
         "heading": "Co jest przechowywane na iPhonie",
         "body": [
           [
-            "**Dane połączenia:** klucz prywatny .p8, Key ID, Issuer ID i numer dostawcy. Są przechowywane tylko w pęku kluczy tego urządzenia i nie synchronizują się z iCloud.",
+            "**Dane połączenia:** klucz prywatny .p8, Key ID, Issuer ID i numer dostawcy, a jeśli używasz funkcji Powiadomienia na żywo, także adres i token dostępu Twojego serwera. Są przechowywane w pęku kluczy. Od wersji 1.1.0 synchronizacja z iCloud jest domyślnie włączona i zapisuje je również w Twoim pęku kluczy iCloud. Są tam szyfrowane end-to-end, więc ani Apple, ani my nie możemy ich odczytać. Synchronizację możesz wyłączyć w sekcji Ustawienia › App Store Connect.",
             "**Raporty:** dzienne raporty o sprzedaży z maksymalnie roku, lista Twoich aplikacji i kursy walut.",
             "**Zapisy o kodach:** zaimportowane lub wydane kody wraz z podanym odbiorcą, kanałem, notatką i stanem oraz Twoja instrukcja realizacji.",
             "**Ustawienia:** na przykład waluta, wygląd, blokada aplikacji i stan Pro."
@@ -138,11 +138,19 @@
         "heading": "Usługi, z którymi łączy się GoFollow",
         "body": [
           [
-            "**App Store Connect (Apple):** odczyt Twoich aplikacji, dziennych raportów o sprzedaży, zakupów w aplikacji i kodów ofert. Zmiany następują tylko wtedy, gdy tworzysz lub dezaktywujesz kody. Zapytania są podpisywane krótkotrwałym tokenem. Sam klucz prywatny nigdy nie jest wysyłany.",
+            "**App Store Connect (Apple):** odczyt Twoich aplikacji, dziennych raportów o sprzedaży, zakupów w aplikacji i kodów ofert. Zmiany następują tylko wtedy, gdy tworzysz lub dezaktywujesz kody albo gdy łączysz aplikacje z funkcją Powiadomienia na żywo, co powoduje wpisanie adresu Twojego serwera w ich ustawieniach. Zapytania są podpisywane krótkotrwałym tokenem. Sam klucz prywatny nigdy nie jest wysyłany.",
             "**App Store (Apple):** publiczne wyszukiwanie otrzymuje identyfikatory Twoich aplikacji i zwraca ikony, wersje i oceny. Zakup Pro również odbywa się przez App Store.",
             "**ExchangeRate-API:** udostępnia [kursy walut](rates) z open.er-api.com. Zapytanie nie zawiera klucza, danych o sprzedaży ani informacji o aplikacjach."
           ],
           "Jak przy każdym połączeniu z internetem, każda z usług widzi Twój adres IP. Apple przetwarza te informacje zgodnie z własną [polityką prywatności](apple-privacy)."
+        ]
+      },
+      {
+        "heading": "Powiadomienia na żywo (opcjonalnie)",
+        "body": [
+          "Od wersji 1.1.0 możesz podać adres serwera, który prowadzisz samodzielnie. Apple wysyła wtedy na ten serwer powiadomienia o zamówieniach z Twoich aplikacji. Serwer przechowuje aplikację, produkt, cenę, region i czas każdego zamówienia i usuwa te dane po 30 dniach. Przechowuje też token push, język, strefę czasową i ustawienia powiadomień Twojego iPhone’a.",
+          "Aby dotrzeć na Twojego iPhone’a, każde powiadomienie przechodzi przez naszą usługę pośredniczącą, która działa na platformie Cloudflare i przekazuje je do Apple. Zawiera ono nazwę aplikacji, produkt, kwotę i region, jeśli są pokazywane, oraz token push. Tylko je przekazujemy i nigdzie go nie przechowujemy.",
+          "W każdej chwili możesz rozłączyć serwer w GoFollow i zdecydować o usunięciu zapisanych na nim zamówień."
         ]
       },
       {
@@ -167,8 +175,8 @@
         "heading": "Usuwanie danych",
         "body": [
           [
-            "**Rozłączenie konta** w GoFollow usuwa klucz, raporty i podsumowanie dla widżetów. Zapisy o kodach, zaimportowane kody i ustawienia pozostają na iPhonie.",
-            "**Usunięcie aplikacji** usuwa wszystko oprócz klucza, który iOS może zachować w pęku kluczy. GoFollow wymaże go przy pierwszym otwarciu po ponownej instalacji. Aby usunąć go od razu, rozłącz konto przed usunięciem aplikacji.",
+            "**Rozłączenie konta** w GoFollow usuwa klucz, raporty i podsumowanie dla widżetów. Zapisy o kodach, zaimportowane kody i ustawienia pozostają na iPhonie. Kopia w iCloud także pozostaje, więc możesz połączyć się ponownie. Wyłączenie synchronizacji z iCloud usuwa ją z iCloud.",
+            "**Usunięcie aplikacji** usuwa wszystko oprócz klucza, który iOS może zachować w pęku kluczy. Po ponownej instalacji GoFollow wymaże ten klucz przy pierwszym otwarciu, ale połączy się ponownie, jeśli w iCloud jest kopia. Aby usunąć wszystko, wyłącz synchronizację z iCloud i rozłącz konto przed usunięciem aplikacji.",
             "**Unieważnienie klucza** w App Store Connect kończy wszelki dostęp za jego pomocą."
           ],
           "Nie mamy kopii Twoich danych i nie możemy ich odzyskać."
@@ -189,12 +197,14 @@
       {
         "heading": "Zmiany",
         "body": [
-          "Jeśli ta polityka się zmieni, uaktualnimy tę stronę i jej datę. Jeśli przyszła wersja będzie musiała wysyłać nam Twoje informacje, najpierw poprosimy o zgodę."
+          "Jeśli ta polityka się zmieni, uaktualnimy tę stronę i jej datę. Jeśli przyszła wersja będzie musiała przechowywać Twoje informacje na naszych serwerach, najpierw poprosimy o zgodę."
         ]
       },
       {
         "heading": "Kontakt",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   },
@@ -227,15 +237,15 @@
       {
         "heading": "3. Wersja darmowa i Pro",
         "body": [
-          "Wersja darmowa obejmuje:",
+          "Od wersji 1.1.0 wersja darmowa obejmuje:",
           [
-            "Podsumowanie i raporty dla jednej aplikacji naraz, za ostatni dzień i 7 dni",
+            "Podsumowanie i raporty dla wszystkich aplikacji razem i dla jednej aplikacji, za ostatni dzień i 7 dni. Tę aplikację wybiera GoFollow i później się ona nie zmienia",
             "Importowanie kodów i 5 ostatnich zapisów o wydaniu",
             "Widżety i blokadę aplikacji"
           ],
           "Pro dodaje:",
           [
-            "Wszystkie aplikacje razem i stronę ze szczegółami każdej z nich",
+            "Podsumowanie, raporty i stronę ze szczegółami każdej aplikacji",
             "Raporty z 30 dni i 1 roku",
             "Tworzenie, kopiowanie i wydawanie kodów",
             "Wszystkie zapisy o wydaniu i eksport do CSV"
@@ -289,7 +299,9 @@
       },
       {
         "heading": "Kontakt",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   }

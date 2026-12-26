@@ -73,18 +73,18 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <body>
 <header><div class="inner"><p>GoFollow</p><h1>Pravila privatnosti</h1></div></header>
 <main>
-<p class="meta">Zadnje ažuriranje: <time datetime="2026-12-23">2026-12-23</time></p>
+<p class="meta">Zadnje ažuriranje: <time datetime="2026-12-26">2026-12-26</time></p>
 <p class="meta">Ovaj prijevod služi samo kao pomoć. Ako se razlikuje od verzije na pojednostavljenom kineskom, mjerodavna je verzija na pojednostavljenom kineskom.</p>
 <p>GoFollow razvija i vodi Wang Yunzhao („mi”). Ova pravila objašnjavaju kako aplikacija postupa s vašim podacima.</p>
 <h2>Ukratko</h2>
 <ul>
-<li>GoFollow nema korisničke račune, a mi za njega nemamo poslužitelj. Ne vidimo vaš ključ, prodaju ni evidenciju kodova.</li>
-<li>Vaš iPhone šalje zahtjeve izravno Appleu.</li>
+<li>GoFollow nema korisničke račune. Ne vidimo vaš ključ, izvješća o prodaji ni evidenciju kodova.</li>
+<li>Vaš iPhone šalje zahtjeve izravno Appleu. Ako postavite obavijesti uživo, one dolaze s vašeg poslužitelja, a mi ih samo prosljeđujemo Appleu.</li>
 <li>Nema oglasa, analitike, praćenja ni SDK-ova trećih strana.</li>
 </ul>
 <h2>Što se sprema na vaš iPhone</h2>
 <ul>
-<li><strong>Podaci za povezivanje:</strong> vaš privatni ključ .p8, Key ID, Issuer ID i broj dobavljača. Čuvaju se samo u privjesku ključeva ovog uređaja i ne sinkroniziraju se s iCloudom.</li>
+<li><strong>Podaci za povezivanje:</strong> vaš privatni ključ .p8, Key ID, Issuer ID i broj dobavljača te adresa i pristupni token vašeg poslužitelja ako koristite obavijesti uživo. Čuvaju se u privjesku ključeva. Od verzije 1.1.0 iCloud sinkronizacija uključena je prema zadanim postavkama i sprema ih i u vaš iCloud privjesak ključeva. Ondje su šifrirani s kraja na kraj pa ih ne možemo pročitati ni Apple ni mi. Sinkronizaciju možete isključiti u odjeljku Postavke › App Store Connect.</li>
 <li><strong>Izvješća:</strong> dnevna izvješća o prodaji za najviše godinu dana, popis vaših aplikacija i tečajevi.</li>
 <li><strong>Evidencija kodova:</strong> kodovi koje uvezete ili izdate, s primateljem, kanalom, bilješkom i statusom koje unesete, te vaše upute za iskorištavanje.</li>
 <li><strong>Postavke:</strong> na primjer valuta, izgled, zaključavanje aplikacije i status plana Pro.</li>
@@ -92,11 +92,15 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>Izvješća, evidencija kodova i podaci widgeta nisu uključeni u sigurnosne kopije na iCloudu ni na računalu. Ako unosite imena drugih osoba, unesite samo ono što vam treba.</p>
 <h2>Servisi s kojima se GoFollow povezuje</h2>
 <ul>
-<li><strong>App Store Connect (Apple):</strong> čita vaše aplikacije, dnevna izvješća o prodaji, kupnje unutar aplikacije i kodove ponude. Nešto mijenja samo kad stvorite ili deaktivirate kodove. Zahtjevi se potpisuju kratkotrajnim tokenom. Sam privatni ključ nikad se ne šalje.</li>
+<li><strong>App Store Connect (Apple):</strong> čita vaše aplikacije, dnevna izvješća o prodaji, kupnje unutar aplikacije i kodove ponude. Nešto mijenja samo kad stvorite ili deaktivirate kodove ili kad svoje aplikacije povežete s obavijestima uživo, pri čemu se adresa vašeg poslužitelja upisuje u njihove postavke. Zahtjevi se potpisuju kratkotrajnim tokenom. Sam privatni ključ nikad se ne šalje.</li>
 <li><strong>App Store (Apple):</strong> servis za javno pretraživanje prima ID-ove vaših aplikacija i vraća ikone, verzije i ocjene. Kupnja plana Pro također ide putem trgovine App Store.</li>
 <li><strong>ExchangeRate-API:</strong> daje <a href="https://www.exchangerate-api.com">tečajeve</a> s adrese open.er-api.com. Zahtjev ne sadrži ključ ni podatke o prodaji ili aplikacijama.</li>
 </ul>
 <p>Kao i kod svake internetske veze, svaki servis vidi vašu IP adresu. Apple te podatke obrađuje prema vlastitim <a href="https://www.apple.com/legal/privacy/">pravilima privatnosti</a>.</p>
+<h2>Obavijesti uživo (neobavezno)</h2>
+<p>Od verzije 1.1.0 možete unijeti adresu poslužitelja koji sami održavate. Apple tada na taj poslužitelj šalje obavijesti o narudžbama za vaše aplikacije. Poslužitelj sprema aplikaciju, proizvod, cijenu, regiju i vrijeme svake narudžbe te ih briše nakon 30 dana. Sprema i push token vašeg iPhonea, jezik, vremensku zonu i odabrane postavke obavijesti.</p>
+<p>Na putu do vašeg iPhonea svaka obavijest prolazi kroz naš posrednički servis, koji radi na Cloudflareu i predaje je Appleu. Sadrži naziv aplikacije, proizvod, iznos i regiju ako se prikazuju te push token. Mi je samo prosljeđujemo i ne spremamo je.</p>
+<p>Vezu s poslužiteljem možete u aplikaciji GoFollow prekinuti u bilo kojem trenutku i odabrati brisanje narudžbi spremljenih na njemu.</p>
 <h2>Osvježavanje u pozadini</h2>
 <p>Dok ste povezani, iOS može nakratko pokrenuti GoFollow u pozadini kako bi od Applea zatražio nova dnevna izvješća i ažurirao tečajeve. To možete isključiti u aplikaciji Postavke na iPhoneu, pod Općenito › Osvježavanje aplikacija u pozadini (Background App Refresh).</p>
 <h2>Widgeti</h2>
@@ -105,8 +109,8 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>Ako uključite zaključavanje aplikacije, iOS provjerava vaše lice, otisak prsta ili šifru i aplikaciji GoFollow javlja samo je li provjera uspjela. Kodovi i CSV datoteke napuštaju aplikaciju samo kad ih kopirate ili podijelite i idu tamo kamo vi odaberete.</p>
 <h2>Brisanje podataka</h2>
 <ul>
-<li><strong>Prekid veze</strong> u aplikaciji GoFollow briše ključ, izvješća i sažetak za widgete. Evidencija kodova, uvezeni kodovi i postavke ostaju na iPhoneu.</li>
-<li><strong>Brisanje aplikacije</strong> uklanja sve osim ključa, koji iOS može zadržati u privjesku ključeva. GoFollow ga briše pri prvom otvaranju nakon ponovne instalacije. Da ga odmah uklonite, prekinite vezu prije brisanja aplikacije.</li>
+<li><strong>Prekid veze</strong> u aplikaciji GoFollow briše ključ, izvješća i sažetak za widgete. Evidencija kodova, uvezeni kodovi i postavke ostaju na iPhoneu. Ostaje i kopija na iCloudu kako biste se mogli ponovno povezati. Isključivanjem iCloud sinkronizacije ona se briše s iClouda.</li>
+<li><strong>Brisanje aplikacije</strong> uklanja sve osim ključa, koji iOS može zadržati u privjesku ključeva. Nakon ponovne instalacije GoFollow briše taj ključ pri prvom otvaranju, ali se ponovno povezuje ako na iCloudu postoji kopija. Da uklonite sve, isključite iCloud sinkronizaciju i prekinite vezu prije brisanja aplikacije.</li>
 <li><strong>Opoziv ključa</strong> u servisu App Store Connect prekida svaki pristup tim ključem.</li>
 </ul>
 <p>Nemamo kopiju vaših podataka i ne možemo ih vratiti.</p>
@@ -115,7 +119,7 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <h2>Djeca</h2>
 <p>GoFollow je alat za programere aplikacija i nije namijenjen djeci.</p>
 <h2>Izmjene</h2>
-<p>Ako se ova pravila promijene, ažurirat ćemo ovu stranicu i njezin datum. Ako neka buduća verzija bude trebala slati vaše podatke nama, najprije ćemo zatražiti vaš pristanak.</p>
+<p>Ako se ova pravila promijene, ažurirat ćemo ovu stranicu i njezin datum. Ako neka buduća verzija bude trebala spremati vaše podatke na naše poslužitelje, najprije ćemo zatražiti vaš pristanak.</p>
 <h2>Kontaktirajte nas</h2>
 <ul class="contact">
 <li>Operator: <bdi>Wang Yunzhao</bdi></li>

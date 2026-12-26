@@ -91,14 +91,14 @@
       {
         "heading": "Kako prekinuti vezu ili izbrisati svoje podatke?",
         "body": [
-          "Otvorite Postavke › App Store Connect › „Prekini vezu s ovim računom”. Time se s iPhonea brišu ključ, izvješća i podaci widgeta. Evidencija kodova i uvezeni kodovi ostaju, pa ih možete koristiti ako se ponovno povežete.",
-          "Brisanjem aplikacije GoFollow uklanja se i ta evidencija. Prekinite vezu prije brisanja aplikacije jer iOS može zadržati ključ u privjesku ključeva. Da ključ više nigdje ne bi vrijedio, opozovite ga u servisu App Store Connect."
+          "Otvorite Postavke › App Store Connect › „Prekini vezu s ovim računom”. Time se s iPhonea brišu ključ, izvješća i podaci widgeta. Evidencija kodova i uvezeni kodovi ostaju, pa ih možete koristiti ako se ponovno povežete. Kopija na iCloudu također ostaje dok na istoj stranici ne isključite iCloud sinkronizaciju.",
+          "Brisanjem aplikacije GoFollow uklanja se i ta evidencija. Isključite iCloud sinkronizaciju i prekinite vezu prije brisanja aplikacije jer ključ inače može ostati u privjesku ključeva i na iCloudu. Da ključ više nigdje ne bi vrijedio, opozovite ga u servisu App Store Connect."
         ]
       },
       {
         "heading": "Prelazim na novi iPhone. Što je s mojim podacima?",
         "body": [
-          "Ključ, izvješća i evidencija kodova nisu uključeni u sigurnosne kopije na iCloudu ni na računalu. Na novom iPhoneu ponovno se povežite i izvješća će se ponovno preuzeti. Evidencija kodova ne može se prenijeti. Uz Pro je možete izvesti kao CSV datoteku i sačuvati kopiju."
+          "Ako je iCloud sinkronizacija uključena, GoFollow se na novom iPhoneu ponovno povezuje čim ondje bude dostupan vaš iCloud privjesak ključeva. Ako je isključena, ponovno se povežite sami. U oba slučaja izvješća se ponovno preuzimaju. Evidencija kodova nije uključena u sigurnosne kopije na iCloudu ni na računalu i ne može se prenijeti. Uz Pro je možete izvesti kao CSV datoteku i sačuvati kopiju."
         ]
       }
     ]
@@ -116,8 +116,8 @@
         "heading": "Ukratko",
         "body": [
           [
-            "GoFollow nema korisničke račune, a mi za njega nemamo poslužitelj. Ne vidimo vaš ključ, prodaju ni evidenciju kodova.",
-            "Vaš iPhone šalje zahtjeve izravno Appleu.",
+            "GoFollow nema korisničke račune. Ne vidimo vaš ključ, izvješća o prodaji ni evidenciju kodova.",
+            "Vaš iPhone šalje zahtjeve izravno Appleu. Ako postavite obavijesti uživo, one dolaze s vašeg poslužitelja, a mi ih samo prosljeđujemo Appleu.",
             "Nema oglasa, analitike, praćenja ni SDK-ova trećih strana."
           ]
         ]
@@ -126,7 +126,7 @@
         "heading": "Što se sprema na vaš iPhone",
         "body": [
           [
-            "**Podaci za povezivanje:** vaš privatni ključ .p8, Key ID, Issuer ID i broj dobavljača. Čuvaju se samo u privjesku ključeva ovog uređaja i ne sinkroniziraju se s iCloudom.",
+            "**Podaci za povezivanje:** vaš privatni ključ .p8, Key ID, Issuer ID i broj dobavljača te adresa i pristupni token vašeg poslužitelja ako koristite obavijesti uživo. Čuvaju se u privjesku ključeva. Od verzije 1.1.0 iCloud sinkronizacija uključena je prema zadanim postavkama i sprema ih i u vaš iCloud privjesak ključeva. Ondje su šifrirani s kraja na kraj pa ih ne možemo pročitati ni Apple ni mi. Sinkronizaciju možete isključiti u odjeljku Postavke › App Store Connect.",
             "**Izvješća:** dnevna izvješća o prodaji za najviše godinu dana, popis vaših aplikacija i tečajevi.",
             "**Evidencija kodova:** kodovi koje uvezete ili izdate, s primateljem, kanalom, bilješkom i statusom koje unesete, te vaše upute za iskorištavanje.",
             "**Postavke:** na primjer valuta, izgled, zaključavanje aplikacije i status plana Pro."
@@ -138,11 +138,19 @@
         "heading": "Servisi s kojima se GoFollow povezuje",
         "body": [
           [
-            "**App Store Connect (Apple):** čita vaše aplikacije, dnevna izvješća o prodaji, kupnje unutar aplikacije i kodove ponude. Nešto mijenja samo kad stvorite ili deaktivirate kodove. Zahtjevi se potpisuju kratkotrajnim tokenom. Sam privatni ključ nikad se ne šalje.",
+            "**App Store Connect (Apple):** čita vaše aplikacije, dnevna izvješća o prodaji, kupnje unutar aplikacije i kodove ponude. Nešto mijenja samo kad stvorite ili deaktivirate kodove ili kad svoje aplikacije povežete s obavijestima uživo, pri čemu se adresa vašeg poslužitelja upisuje u njihove postavke. Zahtjevi se potpisuju kratkotrajnim tokenom. Sam privatni ključ nikad se ne šalje.",
             "**App Store (Apple):** servis za javno pretraživanje prima ID-ove vaših aplikacija i vraća ikone, verzije i ocjene. Kupnja plana Pro također ide putem trgovine App Store.",
             "**ExchangeRate-API:** daje [tečajeve](rates) s adrese open.er-api.com. Zahtjev ne sadrži ključ ni podatke o prodaji ili aplikacijama."
           ],
           "Kao i kod svake internetske veze, svaki servis vidi vašu IP adresu. Apple te podatke obrađuje prema vlastitim [pravilima privatnosti](apple-privacy)."
+        ]
+      },
+      {
+        "heading": "Obavijesti uživo (neobavezno)",
+        "body": [
+          "Od verzije 1.1.0 možete unijeti adresu poslužitelja koji sami održavate. Apple tada na taj poslužitelj šalje obavijesti o narudžbama za vaše aplikacije. Poslužitelj sprema aplikaciju, proizvod, cijenu, regiju i vrijeme svake narudžbe te ih briše nakon 30 dana. Sprema i push token vašeg iPhonea, jezik, vremensku zonu i odabrane postavke obavijesti.",
+          "Na putu do vašeg iPhonea svaka obavijest prolazi kroz naš posrednički servis, koji radi na Cloudflareu i predaje je Appleu. Sadrži naziv aplikacije, proizvod, iznos i regiju ako se prikazuju te push token. Mi je samo prosljeđujemo i ne spremamo je.",
+          "Vezu s poslužiteljem možete u aplikaciji GoFollow prekinuti u bilo kojem trenutku i odabrati brisanje narudžbi spremljenih na njemu."
         ]
       },
       {
@@ -167,8 +175,8 @@
         "heading": "Brisanje podataka",
         "body": [
           [
-            "**Prekid veze** u aplikaciji GoFollow briše ključ, izvješća i sažetak za widgete. Evidencija kodova, uvezeni kodovi i postavke ostaju na iPhoneu.",
-            "**Brisanje aplikacije** uklanja sve osim ključa, koji iOS može zadržati u privjesku ključeva. GoFollow ga briše pri prvom otvaranju nakon ponovne instalacije. Da ga odmah uklonite, prekinite vezu prije brisanja aplikacije.",
+            "**Prekid veze** u aplikaciji GoFollow briše ključ, izvješća i sažetak za widgete. Evidencija kodova, uvezeni kodovi i postavke ostaju na iPhoneu. Ostaje i kopija na iCloudu kako biste se mogli ponovno povezati. Isključivanjem iCloud sinkronizacije ona se briše s iClouda.",
+            "**Brisanje aplikacije** uklanja sve osim ključa, koji iOS može zadržati u privjesku ključeva. Nakon ponovne instalacije GoFollow briše taj ključ pri prvom otvaranju, ali se ponovno povezuje ako na iCloudu postoji kopija. Da uklonite sve, isključite iCloud sinkronizaciju i prekinite vezu prije brisanja aplikacije.",
             "**Opoziv ključa** u servisu App Store Connect prekida svaki pristup tim ključem."
           ],
           "Nemamo kopiju vaših podataka i ne možemo ih vratiti."
@@ -189,12 +197,14 @@
       {
         "heading": "Izmjene",
         "body": [
-          "Ako se ova pravila promijene, ažurirat ćemo ovu stranicu i njezin datum. Ako neka buduća verzija bude trebala slati vaše podatke nama, najprije ćemo zatražiti vaš pristanak."
+          "Ako se ova pravila promijene, ažurirat ćemo ovu stranicu i njezin datum. Ako neka buduća verzija bude trebala spremati vaše podatke na naše poslužitelje, najprije ćemo zatražiti vaš pristanak."
         ]
       },
       {
         "heading": "Kontaktirajte nas",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   },
@@ -227,15 +237,15 @@
       {
         "heading": "3. Besplatna verzija i Pro",
         "body": [
-          "Besplatna verzija sadrži:",
+          "Od verzije 1.1.0 besplatna verzija sadrži:",
           [
-            "Sažetak i izvješća za po jednu aplikaciju, za najnoviji dan i 7 dana",
+            "Sažetak i izvješća za sve aplikacije zajedno i za jednu aplikaciju, za najnoviji dan i 7 dana. Tu aplikaciju odabire GoFollow i ona se ne mijenja",
             "Uvoz kodova i vaših 5 najnovijih zapisa o izdavanju",
             "Widgete i zaključavanje aplikacije"
           ],
           "Pro dodaje:",
           [
-            "Sve aplikacije zajedno i stranicu s detaljima za svaku aplikaciju",
+            "Sažetak, izvješća i stranicu s detaljima za svaku aplikaciju",
             "Izvješća za 30 dana i 1 godinu",
             "Stvaranje, kopiranje i izdavanje kodova",
             "Sve zapise o izdavanju i izvoz u CSV"
@@ -289,7 +299,9 @@
       },
       {
         "heading": "Kontaktirajte nas",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   }

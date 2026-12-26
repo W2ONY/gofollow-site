@@ -91,14 +91,14 @@
       {
         "heading": "How do I disconnect or delete my data?",
         "body": [
-          "Open Settings › App Store Connect › Disconnect this account. This deletes the key, the reports and the widget data from your iPhone. Your code records and imported codes stay, so you can use them if you reconnect.",
-          "Deleting GoFollow also removes those records. Disconnect before you delete the app, because iOS can keep the key in the keychain. To make a key unusable everywhere, revoke it in App Store Connect."
+          "Open Settings › App Store Connect › Disconnect this account. This deletes the key, the reports and the widget data from your iPhone. Your code records and imported codes stay, so you can use them if you reconnect. The copy in iCloud also stays until you turn off iCloud Sync on the same page.",
+          "Deleting GoFollow also removes those records. Turn off iCloud Sync and disconnect before you delete the app, because the key can otherwise stay in the keychain and in iCloud. To make a key unusable everywhere, revoke it in App Store Connect."
         ]
       },
       {
         "heading": "I’m moving to a new iPhone. What happens to my data?",
         "body": [
-          "The key, reports and code records aren’t included in iCloud or computer backups. On the new iPhone, connect again and the reports are downloaded again. Code records can’t be moved. With Pro, you can export them as a CSV file to keep a copy."
+          "With iCloud Sync on, GoFollow reconnects on the new iPhone once your iCloud Keychain is available there. With it off, connect again yourself. Either way, the reports are downloaded again. Code records aren’t included in iCloud or computer backups and can’t be moved. With Pro, you can export them as a CSV file to keep a copy."
         ]
       }
     ]
@@ -116,8 +116,8 @@
         "heading": "Summary",
         "body": [
           [
-            "GoFollow has no accounts, and we run no server for it. We can’t see your key, your sales or your code records.",
-            "Your iPhone sends its requests straight to Apple.",
+            "GoFollow has no accounts. We can’t see your key, your sales reports or your code records.",
+            "Your iPhone sends its requests straight to Apple. Live Notifications, if you set them up, come from your own server, and we only pass them on to Apple.",
             "There are no ads, analytics, tracking or third-party SDKs."
           ]
         ]
@@ -126,7 +126,7 @@
         "heading": "What is stored on your iPhone",
         "body": [
           [
-            "**Connection details:** your .p8 private key, Key ID, Issuer ID and vendor number. They are kept only in this device’s keychain and don’t sync with iCloud.",
+            "**Connection details:** your .p8 private key, Key ID, Issuer ID and vendor number, and the address and access token of your server if you use Live Notifications. They are kept in the keychain. In version 1.1.0 and later, iCloud Sync is on by default and also stores them in your iCloud Keychain. They are end-to-end encrypted there, so neither Apple nor we can read them. You can turn sync off under Settings › App Store Connect.",
             "**Reports:** up to a year of daily sales reports, your app list and exchange rates.",
             "**Code records:** codes you import or issue, with the recipient, channel, note and status you enter, and your redemption instructions.",
             "**Settings:** for example your currency, appearance, app lock and Pro status."
@@ -138,11 +138,19 @@
         "heading": "Services GoFollow contacts",
         "body": [
           [
-            "**App Store Connect (Apple):** reads your apps, daily sales reports, in-app purchases and offer codes. It changes something only when you create or deactivate codes. Requests are signed with a short-lived token. The private key itself is never sent.",
+            "**App Store Connect (Apple):** reads your apps, daily sales reports, in-app purchases and offer codes. It changes something only when you create or deactivate codes, or when you connect your apps to Live Notifications, which enters your server’s address in their settings. Requests are signed with a short-lived token. The private key itself is never sent.",
             "**App Store (Apple):** a public lookup receives your App IDs and returns icons, versions and ratings. Purchases of Pro also go through the App Store.",
             "**ExchangeRate-API:** provides [exchange rates](rates) from open.er-api.com. The request contains no key, sales or app information."
           ],
           "As with any internet connection, each service sees your IP address. Apple handles this information under its own [privacy policy](apple-privacy)."
+        ]
+      },
+      {
+        "heading": "Live Notifications (optional)",
+        "body": [
+          "In version 1.1.0 and later, you can enter the address of a server that you run yourself. Apple then sends order notifications for your apps to that server. It stores the app, product, price, region and time of each order and deletes them after 30 days. It also stores your iPhone’s push token, language, time zone and notification choices.",
+          "To reach your iPhone, each notification passes through our relay, which runs on Cloudflare and hands it to Apple. It contains the app name, the product, the amount and region if shown, and the push token. We only pass it on and don’t store it.",
+          "You can disconnect the server in GoFollow at any time and choose to delete the orders stored on it."
         ]
       },
       {
@@ -167,8 +175,8 @@
         "heading": "Deleting your data",
         "body": [
           [
-            "**Disconnect** in GoFollow deletes the key, reports and widget summary. Code records, imported codes and settings stay on your iPhone.",
-            "**Deleting the app** removes everything except the key, which iOS can keep in the keychain. GoFollow erases it the first time it opens after being reinstalled. To remove it right away, disconnect before you delete the app.",
+            "**Disconnect** in GoFollow deletes the key, reports and widget summary. Code records, imported codes and settings stay on your iPhone. The copy in iCloud stays too, so you can reconnect. Turning off iCloud Sync deletes it from iCloud.",
+            "**Deleting the app** removes everything except the key, which iOS can keep in the keychain. After you reinstall GoFollow, it erases that key the first time it opens, but reconnects if there is a copy in iCloud. To remove everything, turn off iCloud Sync and disconnect before you delete the app.",
             "**Revoking the key** in App Store Connect stops all access with it."
           ],
           "We have no copy of your data and can’t recover it."
@@ -189,12 +197,14 @@
       {
         "heading": "Changes",
         "body": [
-          "If this policy changes, we will update this page and its date. If a future version needs to send your information to us, we will ask for your consent first."
+          "If this policy changes, we will update this page and its date. If a future version needs to store your information on our servers, we will ask for your consent first."
         ]
       },
       {
         "heading": "Contact us",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   },
@@ -227,15 +237,15 @@
       {
         "heading": "3. Free version and Pro",
         "body": [
-          "The free version includes:",
+          "From version 1.1.0, the free version includes:",
           [
-            "Summary and reports for one app at a time, for the latest day and 7 days",
+            "Summary and reports for all apps together and for one app, for the latest day and 7 days. GoFollow picks that app, and it stays the same",
             "Importing codes, and your 5 most recent issue records",
             "Widgets and the app lock"
           ],
           "Pro adds:",
           [
-            "All apps together, and a detail page for each app",
+            "Summary, reports and the detail page for every app",
             "Reports for 30 days and 1 year",
             "Creating, copying and issuing codes",
             "All issue records, and CSV export"
@@ -289,7 +299,9 @@
       },
       {
         "heading": "Contact us",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   }

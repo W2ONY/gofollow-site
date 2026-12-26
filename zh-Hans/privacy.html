@@ -73,17 +73,17 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <body>
 <header><div class="inner"><p>够追</p><h1>隐私政策</h1></div></header>
 <main>
-<p class="meta">最近更新：<time datetime="2026-12-23">2026-12-23</time></p>
+<p class="meta">最近更新：<time datetime="2026-12-26">2026-12-26</time></p>
 <p>够追由 Wang Yunzhao（以下称“我们”）开发和运营。本政策说明够追如何处理你的信息。</p>
 <h2>概要</h2>
 <ul>
-<li>够追没有账号，我们也没有为它设置服务器。我们看不到你的密钥、销售数据和发放记录。</li>
-<li>你的手机直接向 Apple 发送请求。</li>
+<li>够追没有账号。我们看不到你的密钥、销售日报和发放记录。</li>
+<li>你的手机直接向 Apple 发送请求。如果你设置了实时通知，通知来自你自己的服务器，我们只负责转交给 Apple。</li>
 <li>没有广告、统计分析、跟踪，也没有第三方 SDK。</li>
 </ul>
 <h2>保存在手机里的内容</h2>
 <ul>
-<li><strong>连接信息：</strong>.p8 私钥、密钥 ID、Issuer ID 和供应商编号，只存在本机钥匙串，不随 iCloud 同步。</li>
+<li><strong>连接信息：</strong>.p8 私钥、密钥 ID、Issuer ID 和供应商编号；使用实时通知时，还有你的服务器地址和访问口令。它们存在钥匙串里。从 1.1.0 起，iCloud 同步默认开启，会把它们也存进你的 iCloud 钥匙串。内容经过端到端加密，Apple 和我们都看不到。你可以在“设置 › App Store Connect”里关闭同步。</li>
 <li><strong>报表：</strong>最多一年的销售日报、App 列表和汇率。</li>
 <li><strong>兑换码记录：</strong>你导入或发放的码，你填写的接收人、渠道、备注和状态，以及兑换说明。</li>
 <li><strong>设置：</strong>例如货币单位、外观、App 锁定和 Pro 状态。</li>
@@ -91,11 +91,15 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>报表、兑换码记录和小组件数据不会进入 iCloud 或电脑备份。填写他人的姓名时，请只写需要的内容。</p>
 <h2>够追会访问的服务</h2>
 <ul>
-<li><strong>App Store Connect（Apple）：</strong>读取你的 App、销售日报、内购和兑换码；只有在你新建或停用兑换码时才会改动内容。请求用短期令牌签名，私钥本身不会发出去。</li>
+<li><strong>App Store Connect（Apple）：</strong>读取你的 App、销售日报、内购和兑换码；只有在你新建或停用兑换码，或者把 App 接入实时通知时，才会改动内容。接入时会把你的服务器地址填进这些 App 的设置。请求用短期令牌签名，私钥本身不会发出去。</li>
 <li><strong>App Store（Apple）：</strong>公开的查询接口会收到你的 App ID，返回图标、版本和评分。购买 Pro 也通过 App Store 完成。</li>
 <li><strong>ExchangeRate-API：</strong>通过 open.er-api.com 提供<a href="https://www.exchangerate-api.com">汇率</a>。请求里不含密钥、销售数据和 App 信息。</li>
 </ul>
 <p>和任何网络连接一样，这些服务会看到你的 IP 地址。Apple 按它自己的<a href="https://www.apple.com/legal/privacy/">隐私政策</a>处理这些信息。</p>
+<h2>实时通知（可选）</h2>
+<p>从 1.1.0 起，你可以填写自己运行的服务器地址，Apple 会把你的 App 的订单通知发到那台服务器。它会保存每笔订单的 App、商品、价格、地区和时间，30 天后删除；还会保存你手机的推送令牌、语言、时区和通知选项。</p>
+<p>通知要到达你的手机，会经过我们的中转服务，再交给 Apple。中转服务运行在 Cloudflare 上。通知里有 App 名称、商品、推送令牌，以及你选择显示的金额和地区。我们只转发，不保存。</p>
+<p>你可以随时在够追里断开服务器，并选择删除上面的订单。</p>
 <h2>后台刷新</h2>
 <p>连接后，iOS 可能会让够追在后台短暂运行，向 Apple 查询新的日报并更新汇率。你可以在 iPhone 的“设置 › 通用 › 后台 App 刷新”里关闭。</p>
 <h2>小组件</h2>
@@ -104,8 +108,8 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>打开 App 锁定后，由 iOS 验证面容、指纹或锁屏密码，只把是否通过告诉够追。兑换码和 CSV 文件只有在你复制或分享时才会离开够追，去向由你选择。</p>
 <h2>删除数据</h2>
 <ul>
-<li>在够追里<strong>断开连接</strong>，会删除密钥、报表和小组件摘要。发放记录、导入的兑换码和设置会留在手机里。</li>
-<li><strong>删除 App</strong> 会删除除密钥以外的全部内容。iOS 可能会把密钥留在钥匙串里，重新安装后第一次打开时，够追会把它清除。想立刻删除，请先断开连接再删除 App。</li>
+<li>在够追里<strong>断开连接</strong>，会删除密钥、报表和小组件摘要。发放记录、导入的兑换码和设置会留在手机里。iCloud 里的那一份也会保留，方便你重新连接；关闭 iCloud 同步后，会从 iCloud 删除。</li>
+<li><strong>删除 App</strong> 会删除除密钥以外的全部内容。iOS 可能会把密钥留在钥匙串里，重新安装后第一次打开时，够追会把它清除；如果 iCloud 里还有一份，会用它重新连上。想全部删除，请先关闭 iCloud 同步并断开连接，再删除 App。</li>
 <li>在 App Store Connect 里<strong>撤销密钥</strong>后，任何人都不能再用它访问。</li>
 </ul>
 <p>我们没有你的数据副本，也无法帮你找回。</p>
@@ -114,7 +118,7 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <h2>儿童</h2>
 <p>够追是给 App 开发者用的工具，不面向儿童。</p>
 <h2>政策变更</h2>
-<p>政策有变化时，我们会更新本页和日期。如果以后的版本需要把你的信息发送给我们，会先征得你的同意。</p>
+<p>政策有变化时，我们会更新本页和日期。如果以后的版本需要把你的信息保存到我们的服务器，会先征得你的同意。</p>
 <h2>联系我们</h2>
 <ul class="contact">
 <li>运营者：<bdi>Wang Yunzhao</bdi></li>

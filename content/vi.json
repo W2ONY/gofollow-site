@@ -91,14 +91,14 @@
       {
         "heading": "Làm thế nào để ngắt kết nối hoặc xóa dữ liệu của tôi?",
         "body": [
-          "Mở Cài đặt › App Store Connect › “Ngắt kết nối tài khoản này”. Thao tác này xóa khóa, các báo cáo và dữ liệu tiện ích khỏi iPhone. Lịch sử phát mã và các mã đã nhập vẫn được giữ lại để bạn dùng khi kết nối lại.",
-          "Việc xóa GoFollow cũng sẽ xóa các dữ liệu đó. Hãy ngắt kết nối trước khi xóa ứng dụng, vì iOS có thể giữ khóa trong chuỗi khóa. Để khóa không thể dùng được ở bất kỳ đâu, hãy thu hồi khóa trong App Store Connect."
+          "Mở Cài đặt › App Store Connect › “Ngắt kết nối tài khoản này”. Thao tác này xóa khóa, các báo cáo và dữ liệu tiện ích khỏi iPhone. Lịch sử phát mã và các mã đã nhập vẫn được giữ lại để bạn dùng khi kết nối lại. Bản sao trong iCloud cũng được giữ lại cho đến khi bạn tắt Đồng bộ iCloud trên cùng trang đó.",
+          "Việc xóa GoFollow cũng sẽ xóa các dữ liệu đó. Hãy tắt Đồng bộ iCloud và ngắt kết nối trước khi xóa ứng dụng, nếu không khóa có thể vẫn còn trong chuỗi khóa và trong iCloud. Để khóa không thể dùng được ở bất kỳ đâu, hãy thu hồi khóa trong App Store Connect."
         ]
       },
       {
         "heading": "Tôi chuyển sang iPhone mới. Dữ liệu của tôi sẽ ra sao?",
         "body": [
-          "Khóa, báo cáo và lịch sử phát mã không nằm trong bản sao lưu iCloud hoặc máy tính. Trên iPhone mới, hãy kết nối lại và các báo cáo sẽ được tải lại. Không thể chuyển lịch sử phát mã. Với Pro, bạn có thể xuất lịch sử ra tệp CSV để giữ một bản sao."
+          "Khi bật Đồng bộ iCloud, GoFollow sẽ kết nối lại trên iPhone mới ngay khi Chuỗi khóa iCloud của bạn khả dụng trên máy đó. Nếu tắt, hãy tự kết nối lại. Trong cả hai trường hợp, các báo cáo sẽ được tải lại. Lịch sử phát mã không nằm trong bản sao lưu iCloud hoặc máy tính và không thể chuyển. Với Pro, bạn có thể xuất lịch sử ra tệp CSV để giữ một bản sao."
         ]
       }
     ]
@@ -116,8 +116,8 @@
         "heading": "Tóm tắt",
         "body": [
           [
-            "GoFollow không có tài khoản và chúng tôi không vận hành máy chủ nào cho ứng dụng. Chúng tôi không thể xem khóa, doanh số hay lịch sử phát mã của bạn.",
-            "iPhone của bạn gửi yêu cầu thẳng đến Apple.",
+            "GoFollow không có tài khoản. Chúng tôi không thể xem khóa, báo cáo doanh số hay lịch sử phát mã của bạn.",
+            "iPhone của bạn gửi yêu cầu thẳng đến Apple. Nếu bạn thiết lập Thông báo trực tiếp, thông báo sẽ đến từ máy chủ của riêng bạn và chúng tôi chỉ chuyển tiếp cho Apple.",
             "Không có quảng cáo, phân tích, theo dõi hay SDK của bên thứ ba."
           ]
         ]
@@ -126,7 +126,7 @@
         "heading": "Những gì được lưu trên iPhone",
         "body": [
           [
-            "**Thông tin kết nối:** khóa riêng tư .p8, Key ID, Issuer ID và số nhà cung cấp. Các thông tin này chỉ được giữ trong chuỗi khóa của thiết bị này và không đồng bộ qua iCloud.",
+            "**Thông tin kết nối:** khóa riêng tư .p8, Key ID, Issuer ID và số nhà cung cấp, cùng với địa chỉ và token truy cập của máy chủ nếu bạn dùng Thông báo trực tiếp. Các thông tin này được giữ trong chuỗi khóa. Từ phiên bản 1.1.0 trở lên, Đồng bộ iCloud được bật theo mặc định và cũng lưu các thông tin này vào Chuỗi khóa iCloud của bạn. Tại đó, chúng được mã hóa đầu cuối nên cả Apple và chúng tôi đều không đọc được. Bạn có thể tắt đồng bộ trong Cài đặt › App Store Connect.",
             "**Báo cáo:** báo cáo doanh số hằng ngày trong tối đa một năm, danh sách ứng dụng và tỷ giá.",
             "**Dữ liệu về mã:** các mã bạn nhập hoặc phát, cùng với người nhận, kênh, ghi chú và trạng thái mà bạn điền, và hướng dẫn quy đổi của bạn.",
             "**Cài đặt:** chẳng hạn như đơn vị tiền tệ, giao diện, khóa ứng dụng và trạng thái Pro."
@@ -138,11 +138,19 @@
         "heading": "Các dịch vụ GoFollow kết nối",
         "body": [
           [
-            "**App Store Connect (Apple):** đọc các ứng dụng, báo cáo doanh số hằng ngày, mục mua in-app và mã ưu đãi của bạn. GoFollow chỉ thay đổi nội dung khi bạn tạo hoặc hủy kích hoạt mã. Các yêu cầu được ký bằng token có thời hạn ngắn. Bản thân khóa riêng tư không bao giờ được gửi đi.",
+            "**App Store Connect (Apple):** đọc các ứng dụng, báo cáo doanh số hằng ngày, mục mua in-app và mã ưu đãi của bạn. GoFollow chỉ thay đổi nội dung khi bạn tạo hoặc hủy kích hoạt mã, hoặc khi bạn kết nối ứng dụng của mình với Thông báo trực tiếp, lúc đó địa chỉ máy chủ của bạn được điền vào cài đặt của các ứng dụng đó. Các yêu cầu được ký bằng token có thời hạn ngắn. Bản thân khóa riêng tư không bao giờ được gửi đi.",
             "**App Store (Apple):** dịch vụ tra cứu công khai nhận ID ứng dụng của bạn và trả về biểu tượng, phiên bản và xếp hạng. Việc mua Pro cũng được thực hiện qua App Store.",
             "**ExchangeRate-API:** cung cấp [tỷ giá](rates) từ open.er-api.com. Yêu cầu không chứa khóa, doanh số hay thông tin ứng dụng."
           ],
           "Như với mọi kết nối internet, từng dịch vụ sẽ thấy địa chỉ IP của bạn. Apple xử lý thông tin này theo [chính sách quyền riêng tư](apple-privacy) của Apple."
+        ]
+      },
+      {
+        "heading": "Thông báo trực tiếp (không bắt buộc)",
+        "body": [
+          "Từ phiên bản 1.1.0 trở lên, bạn có thể nhập địa chỉ của máy chủ do chính bạn vận hành. Khi đó, Apple gửi thông báo đơn hàng của các ứng dụng của bạn đến máy chủ này. Máy chủ lưu ứng dụng, sản phẩm, giá, khu vực và thời gian của từng đơn hàng rồi xóa sau 30 ngày. Máy chủ cũng lưu token thông báo đẩy, ngôn ngữ, múi giờ và các lựa chọn thông báo của iPhone.",
+          "Để đến được iPhone của bạn, mỗi thông báo đi qua dịch vụ chuyển tiếp của chúng tôi, chạy trên Cloudflare, rồi được chuyển cho Apple. Thông báo chứa tên ứng dụng, sản phẩm, số tiền và khu vực nếu được hiển thị, và token thông báo đẩy. Chúng tôi chỉ chuyển tiếp và không lưu thông báo.",
+          "Bạn có thể ngắt kết nối máy chủ trong GoFollow bất cứ lúc nào và chọn xóa các đơn hàng được lưu trên đó."
         ]
       },
       {
@@ -167,8 +175,8 @@
         "heading": "Xóa dữ liệu của bạn",
         "body": [
           [
-            "**Ngắt kết nối** trong GoFollow sẽ xóa khóa, các báo cáo và bản tóm tắt cho tiện ích. Lịch sử phát mã, các mã đã nhập và cài đặt vẫn ở trên iPhone.",
-            "**Xóa ứng dụng** sẽ xóa mọi thứ trừ khóa, vì iOS có thể giữ khóa trong chuỗi khóa. GoFollow sẽ xóa khóa đó trong lần mở đầu tiên sau khi được cài đặt lại. Để xóa ngay, hãy ngắt kết nối trước khi xóa ứng dụng.",
+            "**Ngắt kết nối** trong GoFollow sẽ xóa khóa, các báo cáo và bản tóm tắt cho tiện ích. Lịch sử phát mã, các mã đã nhập và cài đặt vẫn ở trên iPhone. Bản sao trong iCloud cũng được giữ lại để bạn có thể kết nối lại. Khi bạn tắt Đồng bộ iCloud, bản sao này sẽ bị xóa khỏi iCloud.",
+            "**Xóa ứng dụng** sẽ xóa mọi thứ trừ khóa, vì iOS có thể giữ khóa trong chuỗi khóa. Sau khi được cài đặt lại, GoFollow sẽ xóa khóa đó trong lần mở đầu tiên, nhưng sẽ kết nối lại nếu có bản sao trong iCloud. Để xóa mọi thứ, hãy tắt Đồng bộ iCloud và ngắt kết nối trước khi xóa ứng dụng.",
             "**Thu hồi khóa** trong App Store Connect sẽ chấm dứt mọi quyền truy cập bằng khóa đó."
           ],
           "Chúng tôi không có bản sao dữ liệu của bạn và không thể khôi phục."
@@ -189,12 +197,14 @@
       {
         "heading": "Thay đổi",
         "body": [
-          "Nếu chính sách này thay đổi, chúng tôi sẽ cập nhật trang này và ngày cập nhật. Nếu một phiên bản trong tương lai cần gửi thông tin của bạn cho chúng tôi, chúng tôi sẽ xin sự đồng ý của bạn trước."
+          "Nếu chính sách này thay đổi, chúng tôi sẽ cập nhật trang này và ngày cập nhật. Nếu một phiên bản trong tương lai cần lưu thông tin của bạn trên máy chủ của chúng tôi, chúng tôi sẽ xin sự đồng ý của bạn trước."
         ]
       },
       {
         "heading": "Liên hệ với chúng tôi",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   },
@@ -227,15 +237,15 @@
       {
         "heading": "3. Bản miễn phí và Pro",
         "body": [
-          "Bản miễn phí bao gồm:",
+          "Từ phiên bản 1.1.0, bản miễn phí bao gồm:",
           [
-            "Tóm tắt và báo cáo cho từng ứng dụng một, trong ngày gần nhất và 7 ngày",
+            "Tóm tắt và báo cáo cho tất cả ứng dụng gộp chung và cho một ứng dụng, trong ngày gần nhất và 7 ngày. GoFollow chọn ứng dụng đó và ứng dụng này sẽ không thay đổi",
             "Nhập mã và 5 lượt phát mã gần nhất",
             "Tiện ích và khóa ứng dụng"
           ],
           "Pro có thêm:",
           [
-            "Xem tất cả ứng dụng cùng lúc và trang chi tiết cho từng ứng dụng",
+            "Tóm tắt, báo cáo và trang chi tiết cho từng ứng dụng",
             "Báo cáo 30 ngày và 1 năm",
             "Tạo, sao chép và phát mã",
             "Toàn bộ lịch sử phát mã và xuất CSV"
@@ -289,7 +299,9 @@
       },
       {
         "heading": "Liên hệ với chúng tôi",
-        "body": ["{contact}"]
+        "body": [
+          "{contact}"
+        ]
       }
     ]
   }

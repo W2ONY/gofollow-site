@@ -73,18 +73,18 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <body>
 <header><div class="inner"><p>GoFollow</p><h1>Chính sách quyền riêng tư</h1></div></header>
 <main>
-<p class="meta">Cập nhật lần cuối: <time datetime="2026-12-23">2026-12-23</time></p>
+<p class="meta">Cập nhật lần cuối: <time datetime="2026-12-26">2026-12-26</time></p>
 <p class="meta">Bản dịch này chỉ nhằm mục đích thuận tiện. Nếu có khác biệt với bản tiếng Trung giản thể, bản tiếng Trung giản thể sẽ được ưu tiên áp dụng.</p>
 <p>GoFollow do Wang Yunzhao (“chúng tôi”) phát triển và vận hành. Chính sách này giải thích cách ứng dụng xử lý thông tin của bạn.</p>
 <h2>Tóm tắt</h2>
 <ul>
-<li>GoFollow không có tài khoản và chúng tôi không vận hành máy chủ nào cho ứng dụng. Chúng tôi không thể xem khóa, doanh số hay lịch sử phát mã của bạn.</li>
-<li>iPhone của bạn gửi yêu cầu thẳng đến Apple.</li>
+<li>GoFollow không có tài khoản. Chúng tôi không thể xem khóa, báo cáo doanh số hay lịch sử phát mã của bạn.</li>
+<li>iPhone của bạn gửi yêu cầu thẳng đến Apple. Nếu bạn thiết lập Thông báo trực tiếp, thông báo sẽ đến từ máy chủ của riêng bạn và chúng tôi chỉ chuyển tiếp cho Apple.</li>
 <li>Không có quảng cáo, phân tích, theo dõi hay SDK của bên thứ ba.</li>
 </ul>
 <h2>Những gì được lưu trên iPhone</h2>
 <ul>
-<li><strong>Thông tin kết nối:</strong> khóa riêng tư .p8, Key ID, Issuer ID và số nhà cung cấp. Các thông tin này chỉ được giữ trong chuỗi khóa của thiết bị này và không đồng bộ qua iCloud.</li>
+<li><strong>Thông tin kết nối:</strong> khóa riêng tư .p8, Key ID, Issuer ID và số nhà cung cấp, cùng với địa chỉ và token truy cập của máy chủ nếu bạn dùng Thông báo trực tiếp. Các thông tin này được giữ trong chuỗi khóa. Từ phiên bản 1.1.0 trở lên, Đồng bộ iCloud được bật theo mặc định và cũng lưu các thông tin này vào Chuỗi khóa iCloud của bạn. Tại đó, chúng được mã hóa đầu cuối nên cả Apple và chúng tôi đều không đọc được. Bạn có thể tắt đồng bộ trong Cài đặt › App Store Connect.</li>
 <li><strong>Báo cáo:</strong> báo cáo doanh số hằng ngày trong tối đa một năm, danh sách ứng dụng và tỷ giá.</li>
 <li><strong>Dữ liệu về mã:</strong> các mã bạn nhập hoặc phát, cùng với người nhận, kênh, ghi chú và trạng thái mà bạn điền, và hướng dẫn quy đổi của bạn.</li>
 <li><strong>Cài đặt:</strong> chẳng hạn như đơn vị tiền tệ, giao diện, khóa ứng dụng và trạng thái Pro.</li>
@@ -92,11 +92,15 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>Báo cáo, dữ liệu về mã và dữ liệu tiện ích không được đưa vào bản sao lưu iCloud hoặc máy tính. Nếu bạn điền tên người khác, hãy chỉ điền những gì cần thiết.</p>
 <h2>Các dịch vụ GoFollow kết nối</h2>
 <ul>
-<li><strong>App Store Connect (Apple):</strong> đọc các ứng dụng, báo cáo doanh số hằng ngày, mục mua in-app và mã ưu đãi của bạn. GoFollow chỉ thay đổi nội dung khi bạn tạo hoặc hủy kích hoạt mã. Các yêu cầu được ký bằng token có thời hạn ngắn. Bản thân khóa riêng tư không bao giờ được gửi đi.</li>
+<li><strong>App Store Connect (Apple):</strong> đọc các ứng dụng, báo cáo doanh số hằng ngày, mục mua in-app và mã ưu đãi của bạn. GoFollow chỉ thay đổi nội dung khi bạn tạo hoặc hủy kích hoạt mã, hoặc khi bạn kết nối ứng dụng của mình với Thông báo trực tiếp, lúc đó địa chỉ máy chủ của bạn được điền vào cài đặt của các ứng dụng đó. Các yêu cầu được ký bằng token có thời hạn ngắn. Bản thân khóa riêng tư không bao giờ được gửi đi.</li>
 <li><strong>App Store (Apple):</strong> dịch vụ tra cứu công khai nhận ID ứng dụng của bạn và trả về biểu tượng, phiên bản và xếp hạng. Việc mua Pro cũng được thực hiện qua App Store.</li>
 <li><strong>ExchangeRate-API:</strong> cung cấp <a href="https://www.exchangerate-api.com">tỷ giá</a> từ open.er-api.com. Yêu cầu không chứa khóa, doanh số hay thông tin ứng dụng.</li>
 </ul>
 <p>Như với mọi kết nối internet, từng dịch vụ sẽ thấy địa chỉ IP của bạn. Apple xử lý thông tin này theo <a href="https://www.apple.com/legal/privacy/">chính sách quyền riêng tư</a> của Apple.</p>
+<h2>Thông báo trực tiếp (không bắt buộc)</h2>
+<p>Từ phiên bản 1.1.0 trở lên, bạn có thể nhập địa chỉ của máy chủ do chính bạn vận hành. Khi đó, Apple gửi thông báo đơn hàng của các ứng dụng của bạn đến máy chủ này. Máy chủ lưu ứng dụng, sản phẩm, giá, khu vực và thời gian của từng đơn hàng rồi xóa sau 30 ngày. Máy chủ cũng lưu token thông báo đẩy, ngôn ngữ, múi giờ và các lựa chọn thông báo của iPhone.</p>
+<p>Để đến được iPhone của bạn, mỗi thông báo đi qua dịch vụ chuyển tiếp của chúng tôi, chạy trên Cloudflare, rồi được chuyển cho Apple. Thông báo chứa tên ứng dụng, sản phẩm, số tiền và khu vực nếu được hiển thị, và token thông báo đẩy. Chúng tôi chỉ chuyển tiếp và không lưu thông báo.</p>
+<p>Bạn có thể ngắt kết nối máy chủ trong GoFollow bất cứ lúc nào và chọn xóa các đơn hàng được lưu trên đó.</p>
 <h2>Làm mới trong nền</h2>
 <p>Khi bạn đã kết nối, iOS có thể chạy GoFollow trong nền trong thời gian ngắn để hỏi Apple về báo cáo hằng ngày mới và cập nhật tỷ giá. Bạn có thể tắt tính năng này trong ứng dụng Cài đặt của iPhone, tại Cài đặt chung › Làm mới ứng dụng trong nền.</p>
 <h2>Tiện ích</h2>
@@ -105,8 +109,8 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>Nếu bạn bật khóa ứng dụng, iOS sẽ kiểm tra khuôn mặt, vân tay hoặc mật mã của bạn và chỉ cho GoFollow biết có khớp hay không. Mã và tệp CSV chỉ rời khỏi ứng dụng khi bạn sao chép hoặc chia sẻ, và được gửi đến nơi bạn chọn.</p>
 <h2>Xóa dữ liệu của bạn</h2>
 <ul>
-<li><strong>Ngắt kết nối</strong> trong GoFollow sẽ xóa khóa, các báo cáo và bản tóm tắt cho tiện ích. Lịch sử phát mã, các mã đã nhập và cài đặt vẫn ở trên iPhone.</li>
-<li><strong>Xóa ứng dụng</strong> sẽ xóa mọi thứ trừ khóa, vì iOS có thể giữ khóa trong chuỗi khóa. GoFollow sẽ xóa khóa đó trong lần mở đầu tiên sau khi được cài đặt lại. Để xóa ngay, hãy ngắt kết nối trước khi xóa ứng dụng.</li>
+<li><strong>Ngắt kết nối</strong> trong GoFollow sẽ xóa khóa, các báo cáo và bản tóm tắt cho tiện ích. Lịch sử phát mã, các mã đã nhập và cài đặt vẫn ở trên iPhone. Bản sao trong iCloud cũng được giữ lại để bạn có thể kết nối lại. Khi bạn tắt Đồng bộ iCloud, bản sao này sẽ bị xóa khỏi iCloud.</li>
+<li><strong>Xóa ứng dụng</strong> sẽ xóa mọi thứ trừ khóa, vì iOS có thể giữ khóa trong chuỗi khóa. Sau khi được cài đặt lại, GoFollow sẽ xóa khóa đó trong lần mở đầu tiên, nhưng sẽ kết nối lại nếu có bản sao trong iCloud. Để xóa mọi thứ, hãy tắt Đồng bộ iCloud và ngắt kết nối trước khi xóa ứng dụng.</li>
 <li><strong>Thu hồi khóa</strong> trong App Store Connect sẽ chấm dứt mọi quyền truy cập bằng khóa đó.</li>
 </ul>
 <p>Chúng tôi không có bản sao dữ liệu của bạn và không thể khôi phục.</p>
@@ -115,7 +119,7 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <h2>Trẻ em</h2>
 <p>GoFollow là công cụ dành cho nhà phát triển ứng dụng và không hướng đến trẻ em.</p>
 <h2>Thay đổi</h2>
-<p>Nếu chính sách này thay đổi, chúng tôi sẽ cập nhật trang này và ngày cập nhật. Nếu một phiên bản trong tương lai cần gửi thông tin của bạn cho chúng tôi, chúng tôi sẽ xin sự đồng ý của bạn trước.</p>
+<p>Nếu chính sách này thay đổi, chúng tôi sẽ cập nhật trang này và ngày cập nhật. Nếu một phiên bản trong tương lai cần lưu thông tin của bạn trên máy chủ của chúng tôi, chúng tôi sẽ xin sự đồng ý của bạn trước.</p>
 <h2>Liên hệ với chúng tôi</h2>
 <ul class="contact">
 <li>Người vận hành: <bdi>Wang Yunzhao</bdi></li>

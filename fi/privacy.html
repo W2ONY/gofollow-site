@@ -73,18 +73,18 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <body>
 <header><div class="inner"><p>GoFollow</p><h1>Tietosuojakäytäntö</h1></div></header>
 <main>
-<p class="meta">Päivitetty viimeksi: <time datetime="2026-12-23">2026-12-23</time></p>
+<p class="meta">Päivitetty viimeksi: <time datetime="2026-12-26">2026-12-26</time></p>
 <p class="meta">Tämä käännös on tarkoitettu avuksi. Jos se poikkeaa yksinkertaistetun kiinan versiosta, noudatetaan yksinkertaistetun kiinan versiota.</p>
 <p>GoFollow’n kehittäjä ja ylläpitäjä on Wang Yunzhao (”me”). Tässä käytännössä kerrotaan, miten appi käsittelee tietojasi.</p>
 <h2>Yhteenveto</h2>
 <ul>
-<li>GoFollow’ssa ei ole käyttäjätilejä, eikä meillä ole sille palvelinta. Emme näe avaintasi, myyntiäsi tai kooditietojasi.</li>
-<li>iPhonesi lähettää pyynnöt suoraan Applelle.</li>
+<li>GoFollow’ssa ei ole käyttäjätilejä. Emme näe avaintasi, myyntiraporttejasi tai kooditietojasi.</li>
+<li>iPhonesi lähettää pyynnöt suoraan Applelle. Jos otat käyttöön reaaliaikaiset ilmoitukset, ne tulevat omalta palvelimeltasi, ja me vain välitämme ne Applelle.</li>
 <li>Apissa ei ole mainoksia, analytiikkaa, seurantaa tai muiden osapuolten SDK:ita.</li>
 </ul>
 <h2>Mitä iPhoneesi tallennetaan</h2>
 <ul>
-<li><strong>Yhdistämisen tiedot:</strong> yksityinen .p8-avaimesi, Key ID, Issuer ID ja toimittajanumero. Ne säilytetään vain tämän laitteen avainnipussa, eikä niitä synkronoida iCloudiin.</li>
+<li><strong>Yhdistämisen tiedot:</strong> yksityinen .p8-avaimesi, Key ID, Issuer ID ja toimittajanumero sekä palvelimesi osoite ja käyttötunniste, jos käytät reaaliaikaisia ilmoituksia. Ne säilytetään avainnipussa. Versiosta 1.1.0 alkaen iCloud-synkronointi on oletuksena käytössä ja tallentaa ne myös iCloud-avainnippuusi. Siellä ne ovat päästä päähän salattuja, joten Apple tai me emme voi lukea niitä. Voit poistaa synkronoinnin käytöstä kohdassa Asetukset › App Store Connect.</li>
 <li><strong>Raportit:</strong> päivittäiset myyntiraportit enintään vuoden ajalta, appiluettelosi ja valuuttakurssit.</li>
 <li><strong>Kooditiedot:</strong> tuomasi tai antamasi koodit sekä syöttämäsi saaja, kanava, huomautus, tila ja lunastusohje.</li>
 <li><strong>Asetukset:</strong> esimerkiksi valuutta, ulkoasu, apin lukitus ja Pro-tila.</li>
@@ -92,11 +92,15 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>Raportit, kooditiedot ja widgetien tiedot jätetään pois iCloud- ja tietokonevarmuuskopioista. Jos syötät muiden ihmisten nimiä, kirjaa vain tarpeellinen.</p>
 <h2>Palvelut, joihin GoFollow on yhteydessä</h2>
 <ul>
-<li><strong>App Store Connect (Apple):</strong> GoFollow lukee appisi, päivittäiset myyntiraportit, appien sisäiset ostot ja tarjouskoodit. Se muuttaa tietoja vain, kun luot koodeja tai poistat niitä käytöstä. Pyynnöt allekirjoitetaan lyhytaikaisella tunnisteella. Itse yksityistä avainta ei koskaan lähetetä.</li>
+<li><strong>App Store Connect (Apple):</strong> GoFollow lukee appisi, päivittäiset myyntiraportit, appien sisäiset ostot ja tarjouskoodit. Se muuttaa tietoja vain, kun luot koodeja tai poistat niitä käytöstä tai kun yhdistät appisi reaaliaikaisiin ilmoituksiin, jolloin palvelimesi osoite lisätään appien asetuksiin. Pyynnöt allekirjoitetaan lyhytaikaisella tunnisteella. Itse yksityistä avainta ei koskaan lähetetä.</li>
 <li><strong>App Store (Apple):</strong> julkinen hakupalvelu saa appiesi tunnukset ja palauttaa kuvakkeet, versiot ja arviot. Myös Pron ostot tehdään App Storen kautta.</li>
 <li><strong>ExchangeRate-API:</strong> toimittaa <a href="https://www.exchangerate-api.com">valuuttakurssit</a> osoitteesta open.er-api.com. Pyynnössä ei ole avainta, myyntitietoja tai tietoja apeistasi.</li>
 </ul>
 <p>Kuten missä tahansa verkkoyhteydessä, palvelut näkevät IP-osoitteesi. Apple käsittelee näitä tietoja oman <a href="https://www.apple.com/legal/privacy/">tietosuojakäytäntönsä</a> mukaisesti.</p>
+<h2>Reaaliaikaiset ilmoitukset (valinnainen)</h2>
+<p>Versiosta 1.1.0 alkaen voit antaa itse ylläpitämäsi palvelimen osoitteen. Apple lähettää silloin ilmoitukset appiesi ostoista kyseiselle palvelimelle. Palvelin tallentaa jokaisen oston apin, tuotteen, hinnan, alueen ja ajan ja poistaa ne 30 päivän kuluttua. Se tallentaa myös iPhonesi push-tunnisteen, kielen, aikavyöhykkeen ja ilmoitusvalinnat.</p>
+<p>Matkalla iPhoneesi jokainen ilmoitus kulkee välityspalvelumme kautta. Se toimii Cloudflaressa ja luovuttaa ilmoituksen Applelle. Ilmoitus sisältää apin nimen, tuotteen, summan ja alueen, jos ne näytetään, sekä push-tunnisteen. Me vain välitämme ilmoituksen emmekä tallenna sitä.</p>
+<p>Voit katkaista yhteyden palvelimeen GoFollow’ssa milloin tahansa ja halutessasi poistaa sille tallennetut ostot.</p>
 <h2>Päivitys taustalla</h2>
 <p>Kun yhteys on muodostettu, iOS voi käynnistää GoFollow’n hetkeksi taustalla, jotta se voi kysyä Applelta uusia päivittäisiä raportteja ja päivittää valuuttakurssit. Voit laittaa tämän pois päältä iPhonen Asetukset-apissa kohdassa Yleiset › Apin päivitys taustalla.</p>
 <h2>Widgetit</h2>
@@ -105,8 +109,8 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>Jos laitat apin lukituksen päälle, iOS tarkistaa kasvosi, sormenjälkesi tai pääsykoodisi ja kertoo GoFollow’lle vain, onnistuiko tunnistus. Koodit ja CSV-tiedostot poistuvat apista vain, kun kopioit tai jaat ne, ja menevät valitsemaasi paikkaan.</p>
 <h2>Tietojen poistaminen</h2>
 <ul>
-<li><strong>Yhteyden katkaiseminen</strong> GoFollow’ssa poistaa avaimen, raportit ja widgetien yhteenvedon. Kooditiedot, tuodut koodit ja asetukset säilyvät iPhonessasi.</li>
-<li><strong>Apin poistaminen</strong> poistaa kaiken paitsi avaimen, jonka iOS voi säilyttää avainnipussa. GoFollow poistaa sen, kun appi avataan ensimmäisen kerran uudelleenasennuksen jälkeen. Jos haluat poistaa avaimen heti, katkaise yhteys ennen apin poistamista.</li>
+<li><strong>Yhteyden katkaiseminen</strong> GoFollow’ssa poistaa avaimen, raportit ja widgetien yhteenvedon. Kooditiedot, tuodut koodit ja asetukset säilyvät iPhonessasi. Myös iCloudissa oleva kopio säilyy, jotta voit yhdistää uudelleen. Kopio poistetaan iCloudista, kun poistat iCloud-synkronoinnin käytöstä.</li>
+<li><strong>Apin poistaminen</strong> poistaa kaiken paitsi avaimen, jonka iOS voi säilyttää avainnipussa. GoFollow poistaa sen, kun appi avataan ensimmäisen kerran uudelleenasennuksen jälkeen, mutta yhdistää uudelleen, jos iCloudissa on kopio. Jos haluat poistaa kaiken, poista iCloud-synkronointi käytöstä ja katkaise yhteys ennen apin poistamista.</li>
 <li><strong>Avaimen kumoaminen</strong> App Store Connectissa estää kaiken käytön sillä.</li>
 </ul>
 <p>Meillä ei ole kopiota tiedoistasi, emmekä voi palauttaa niitä.</p>
@@ -115,7 +119,7 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <h2>Lapset</h2>
 <p>GoFollow on työkalu appien kehittäjille, eikä sitä ole suunnattu lapsille.</p>
 <h2>Muutokset</h2>
-<p>Jos tämä käytäntö muuttuu, päivitämme tämän sivun ja sen päiväyksen. Jos jonkin tulevan version täytyy lähettää tietojasi meille, pyydämme ensin suostumuksesi.</p>
+<p>Jos tämä käytäntö muuttuu, päivitämme tämän sivun ja sen päiväyksen. Jos jonkin tulevan version täytyy tallentaa tietojasi palvelimillemme, pyydämme ensin suostumuksesi.</p>
 <h2>Ota yhteyttä</h2>
 <ul class="contact">
 <li>Ylläpitäjä: <bdi>Wang Yunzhao</bdi></li>

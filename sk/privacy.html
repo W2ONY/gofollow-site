@@ -73,18 +73,18 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <body>
 <header><div class="inner"><p>GoFollow</p><h1>Zásady ochrany osobných údajov</h1></div></header>
 <main>
-<p class="meta">Naposledy aktualizované: <time datetime="2026-12-23">2026-12-23</time></p>
+<p class="meta">Naposledy aktualizované: <time datetime="2026-12-26">2026-12-26</time></p>
 <p class="meta">Tento preklad slúži len ako pomôcka. Ak sa líši od verzie v zjednodušenej čínštine, platí verzia v zjednodušenej čínštine.</p>
 <p>GoFollow vyvíja a prevádzkuje Wang Yunzhao („my“). Tieto zásady vysvetľujú, ako apka zaobchádza s vašimi údajmi.</p>
 <h2>Zhrnutie</h2>
 <ul>
-<li>GoFollow nemá používateľské účty a neprevádzkujeme preň žiadny server. Váš kľúč, predaj ani záznamy o kódoch nevidíme.</li>
-<li>Váš iPhone posiela požiadavky priamo spoločnosti Apple.</li>
+<li>GoFollow nemá používateľské účty. Váš kľúč, reporty predaja ani záznamy o kódoch nevidíme.</li>
+<li>Váš iPhone posiela požiadavky priamo spoločnosti Apple. Živé hlásenia, ak si ich nastavíte, prichádzajú z vášho vlastného servera a my ich len odovzdávame spoločnosti Apple.</li>
 <li>Nie sú tu žiadne reklamy, analytika, sledovanie ani SDK tretích strán.</li>
 </ul>
 <h2>Čo sa ukladá na vašom iPhone</h2>
 <ul>
-<li><strong>Údaje na pripojenie:</strong> váš súkromný kľúč .p8, Key ID, Issuer ID a číslo dodávateľa. Sú uložené len v kľúčenke tohto zariadenia a nesynchronizujú sa s iCloudom.</li>
+<li><strong>Údaje na pripojenie:</strong> váš súkromný kľúč .p8, Key ID, Issuer ID a číslo dodávateľa a pri používaní Živých hlásení aj adresa a prístupový token vášho servera. Sú uložené v kľúčenke. Vo verzii 1.1.0 a novšej je Synchronizácia s iCloudom predvolene zapnutá a ukladá ich aj do vašej Kľúčenky na iCloude. Tam sú chránené koncovým šifrovaním, takže ich nevidí Apple ani my. Synchronizáciu môžete vypnúť v časti Nastavenia › App Store Connect.</li>
 <li><strong>Reporty:</strong> denné reporty predaja najviac za jeden rok, zoznam vašich apiek a výmenné kurzy.</li>
 <li><strong>Záznamy o kódoch:</strong> kódy, ktoré importujete alebo vydáte, spolu s príjemcom, kanálom, poznámkou a stavom, ktoré zadáte, a váš návod na uplatnenie.</li>
 <li><strong>Nastavenia:</strong> napríklad mena, vzhľad, zámok apky a stav Pro.</li>
@@ -92,11 +92,15 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>Reporty, záznamy o kódoch a údaje widgetov nie sú súčasťou záloh na iCloude ani v počítači. Ak zadávate mená iných ľudí, obmedzte sa na to, čo potrebujete.</p>
 <h2>Služby, ktoré GoFollow kontaktuje</h2>
 <ul>
-<li><strong>App Store Connect (Apple):</strong> číta vaše apky, denné reporty predaja, nákupy v apkách a kódy ponúk. Niečo mení len vtedy, keď vytvoríte alebo deaktivujete kódy. Požiadavky sa podpisujú krátkodobým tokenom. Samotný súkromný kľúč sa nikdy neodosiela.</li>
+<li><strong>App Store Connect (Apple):</strong> číta vaše apky, denné reporty predaja, nákupy v apkách a kódy ponúk. Niečo mení len vtedy, keď vytvoríte alebo deaktivujete kódy alebo keď pripojíte svoje apky k Živým hláseniam, čím sa do ich nastavení zapíše adresa vášho servera. Požiadavky sa podpisujú krátkodobým tokenom. Samotný súkromný kľúč sa nikdy neodosiela.</li>
 <li><strong>App Store (Apple):</strong> verejná vyhľadávacia služba dostane ID vašich apiek a vráti ikony, verzie a hodnotenia. Cez App Store prebiehajú aj nákupy Pro.</li>
 <li><strong>ExchangeRate-API:</strong> poskytuje <a href="https://www.exchangerate-api.com">výmenné kurzy</a> z open.er-api.com. Požiadavka neobsahuje kľúč, údaje o predaji ani o apkách.</li>
 </ul>
 <p>Ako pri každom internetovom spojení, každá služba vidí vašu IP adresu. Apple s týmito údajmi zaobchádza podľa vlastných <a href="https://www.apple.com/legal/privacy/">zásad ochrany osobných údajov</a>.</p>
+<h2>Živé hlásenia (voliteľné)</h2>
+<p>Vo verzii 1.1.0 a novšej môžete zadať adresu servera, ktorý sami prevádzkujete. Apple potom posiela hlásenia o objednávkach vašich apiek na tento server. Server ukladá apku, produkt, cenu, región a čas každej objednávky a po 30 dňoch ich vymaže. Ukladá aj push token vášho iPhonu, jazyk, časové pásmo a voľby hlásení.</p>
+<p>Každé hlásenie prechádza na ceste do vášho iPhonu cez našu sprostredkovaciu službu, ktorá beží na Cloudflare a odovzdá ho spoločnosti Apple. Obsahuje názov apky, produkt, sumu a región, ak sa zobrazujú, a push token. Hlásenie len odovzdávame a neukladáme ho.</p>
+<p>Server môžete v GoFollow kedykoľvek odpojiť a zvoliť si, či sa majú vymazať objednávky, ktoré sú na ňom uložené.</p>
 <h2>Obnovovanie na pozadí</h2>
 <p>Keď ste pripojení, iOS môže GoFollow nakrátko spustiť na pozadí, aby si od Apple vyžiadal nové denné reporty a aktualizoval výmenné kurzy. Môžete to vypnúť v apke Nastavenia na iPhone v časti Všeobecné › Obnovovanie apiek na pozadí (Background App Refresh).</p>
 <h2>Widgety</h2>
@@ -105,8 +109,8 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <p>Ak zapnete zámok apky, iOS overí vašu tvár, odtlačok prsta alebo prístupový kód a GoFollow oznámi len to, či overenie prebehlo úspešne. Kódy a súbory CSV opustia apku len vtedy, keď ich skopírujete alebo zdieľate, a putujú tam, kam určíte.</p>
 <h2>Vymazanie údajov</h2>
 <ul>
-<li><strong>Odpojením</strong> v GoFollow vymažete kľúč, reporty a súhrn pre widgety. Záznamy o kódoch, importované kódy a nastavenia zostanú na iPhone.</li>
-<li><strong>Vymazaním apky</strong> odstránite všetko okrem kľúča, ktorý môže iOS ponechať v kľúčenke. GoFollow ho vymaže pri prvom otvorení po opätovnej inštalácii. Ak ho chcete odstrániť hneď, pred vymazaním apky sa odpojte.</li>
+<li><strong>Odpojením</strong> v GoFollow vymažete kľúč, reporty a súhrn pre widgety. Záznamy o kódoch, importované kódy a nastavenia zostanú na iPhone. Zostane aj kópia na iCloude, aby ste sa mohli znova pripojiť. Z iCloudu sa vymaže, keď vypnete Synchronizáciu s iCloudom.</li>
+<li><strong>Vymazaním apky</strong> odstránite všetko okrem kľúča, ktorý môže iOS ponechať v kľúčenke. Po opätovnej inštalácii GoFollow tento kľúč pri prvom otvorení vymaže, ale ak je kópia na iCloude, znova sa pripojí. Ak chcete odstrániť všetko, pred vymazaním apky vypnite Synchronizáciu s iCloudom a odpojte sa.</li>
 <li><strong>Zrušením kľúča</strong> v App Store Connect ukončíte akýkoľvek prístup, ktorý umožňuje.</li>
 </ul>
 <p>Nemáme žiadnu kópiu vašich údajov a nevieme ich obnoviť.</p>
@@ -115,7 +119,7 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <h2>Deti</h2>
 <p>GoFollow je nástroj pre vývojárov apiek a nie je určený deťom.</p>
 <h2>Zmeny</h2>
-<p>Ak sa tieto zásady zmenia, aktualizujeme túto stránku a jej dátum. Ak by nám niektorá budúca verzia potrebovala posielať vaše údaje, najprv vás požiadame o súhlas.</p>
+<p>Ak sa tieto zásady zmenia, aktualizujeme túto stránku a jej dátum. Ak by niektorá budúca verzia potrebovala ukladať vaše údaje na našich serveroch, najprv vás požiadame o súhlas.</p>
 <h2>Kontaktujte nás</h2>
 <ul class="contact">
 <li>Prevádzkovateľ: <bdi>Wang Yunzhao</bdi></li>
