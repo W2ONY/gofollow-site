@@ -23,7 +23,7 @@ PAGES = ["support", "privacy", "terms"]
 UPDATED = "2026-12-26"
 # Same operator and contact as the owner's other public sites.
 OPERATOR = "Wang Yunzhao"
-EMAIL = "wzony123@gmail.com"
+EMAIL = "soyisoftwaretech@gmail.com"
 
 # Order of the language switcher. A language appears once its content file exists.
 LANGUAGES = {
