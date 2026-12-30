@@ -73,43 +73,46 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <body>
 <header><div class="inner"><p>GoFollow</p><h1>Kebijakan Privasi</h1></div></header>
 <main>
-<p class="meta">Terakhir diperbarui: <time datetime="2026-12-26">2026-12-26</time></p>
+<p class="meta">Terakhir diperbarui: <time datetime="2026-12-30">2026-12-30</time></p>
 <p class="meta">Terjemahan ini disediakan untuk memudahkan Anda. Jika ada perbedaan dengan versi bahasa Tionghoa Sederhana, versi bahasa Tionghoa Sederhana yang berlaku.</p>
 <p>GoFollow dikembangkan dan dioperasikan oleh Wang Yunzhao (“kami”). Kebijakan ini menjelaskan bagaimana app menangani informasi Anda.</p>
 <h2>Ringkasan</h2>
 <ul>
-<li>GoFollow tidak memiliki akun. Kami tidak dapat melihat kunci, laporan penjualan, atau catatan kode Anda.</li>
+<li>GoFollow tidak memiliki akun. Kami tidak dapat melihat kunci, laporan penjualan, ulasan, atau catatan kode Anda.</li>
 <li>iPhone Anda mengirim permintaan langsung ke Apple. Pemberitahuan Langsung, jika Anda menyiapkannya, berasal dari server Anda sendiri, dan kami hanya meneruskannya ke Apple.</li>
 <li>Tidak ada iklan, analitik, pelacakan, atau SDK pihak ketiga.</li>
 </ul>
 <h2>Apa yang disimpan di iPhone Anda</h2>
 <ul>
 <li><strong>Detail koneksi:</strong> kunci privat .p8, Key ID, Issuer ID, dan nomor vendor Anda, serta alamat dan token akses server Anda jika Anda menggunakan Pemberitahuan Langsung. Semuanya disimpan di rantai kunci. Mulai versi 1.1.0, Sinkronisasi iCloud aktif secara default dan juga menyimpannya di Rantai Kunci iCloud Anda. Di sana semuanya dienkripsi ujung ke ujung, sehingga Apple maupun kami tidak dapat membacanya. Anda dapat mematikan sinkronisasi di Pengaturan › App Store Connect.</li>
-<li><strong>Laporan:</strong> laporan penjualan harian hingga satu tahun, daftar app Anda, dan kurs.</li>
+<li><strong>Laporan:</strong> laporan penjualan dan langganan harian hingga satu tahun, daftar app Anda, dan kurs.</li>
+<li><strong>Ulasan, status peninjauan, dan peringkat:</strong> ulasan terbaru untuk app Anda (penilaian, judul, teks, nama panggilan pengulas, wilayah, tanggal, dan balasan Anda), status peninjauan setiap versi, penilaian per wilayah, serta posisi app Anda di tangga peringkat kategori.</li>
 <li><strong>Catatan kode:</strong> kode yang Anda impor atau berikan, beserta penerima, saluran, catatan, dan status yang Anda masukkan, serta petunjuk penukaran Anda.</li>
 <li><strong>Pengaturan:</strong> misalnya mata uang, tampilan, kunci app, dan status Pro.</li>
 </ul>
-<p>Laporan, catatan kode, dan data widget tidak disertakan dalam cadangan iCloud dan komputer. Jika Anda memasukkan nama orang lain, cukup masukkan yang diperlukan.</p>
+<p>Laporan, ulasan, catatan kode, dan data widget tidak disertakan dalam cadangan iCloud dan komputer. Jika Anda memasukkan nama orang lain, cukup masukkan yang diperlukan.</p>
 <h2>Layanan yang dihubungi GoFollow</h2>
 <ul>
-<li><strong>App Store Connect (Apple):</strong> membaca app, laporan penjualan harian, pembelian di app, dan kode penawaran Anda. Layanan ini hanya mengubah sesuatu saat Anda membuat atau menonaktifkan kode, atau saat Anda menghubungkan app ke Pemberitahuan Langsung, yang memasukkan alamat server Anda ke pengaturan app tersebut. Permintaan ditandatangani dengan token berumur pendek. Kunci privatnya sendiri tidak pernah dikirim.</li>
-<li><strong>App Store (Apple):</strong> layanan pencarian publik menerima App ID Anda dan mengirimkan ikon, versi, serta penilaian. Pembelian Pro juga dilakukan melalui App Store.</li>
+<li><strong>App Store Connect (Apple):</strong> membaca app, laporan penjualan dan langganan harian, pembelian di app, kode penawaran, ulasan pelanggan, dan status peninjauan versi Anda. Layanan ini hanya mengubah sesuatu saat Anda membuat atau menonaktifkan kode, saat Anda menerbitkan atau menghapus balasan untuk ulasan, atau saat Anda menghubungkan app ke Pemberitahuan Langsung, yang memasukkan alamat server Anda ke pengaturan app tersebut. Permintaan ditandatangani dengan token berumur pendek. Kunci privatnya sendiri tidak pernah dikirim.</li>
+<li><strong>App Store (Apple):</strong> layanan pencarian publik menerima App ID Anda dan wilayah yang diperiksa, lalu mengirimkan ikon, versi, serta penilaian. Peringkat berasal dari tangga peringkat publik. Permintaan itu hanya berisi wilayah dan kategori, dan GoFollow mencari app Anda di tangga peringkat tersebut di iPhone Anda. Pembelian Pro juga dilakukan melalui App Store.</li>
 <li><strong>ExchangeRate-API:</strong> menyediakan <a href="https://www.exchangerate-api.com">kurs</a> dari open.er-api.com. Permintaannya tidak berisi informasi kunci, penjualan, atau app.</li>
 </ul>
 <p>Seperti koneksi internet lainnya, setiap layanan dapat melihat alamat IP Anda. Apple menangani informasi ini berdasarkan <a href="https://www.apple.com/legal/privacy/">kebijakan privasinya</a> sendiri.</p>
+<h2>Ulasan dan balasan</h2>
+<p>Ulasan adalah hal yang dipublikasikan pelanggan secara terbuka di App Store. GoFollow membacanya dari Apple dengan kunci Anda dan menyimpannya hanya di iPhone Anda. Nama panggilan pengulas berasal dari Apple, dan GoFollow tidak menggunakannya untuk mengenali atau menghubungi siapa pun. Balasan yang Anda tulis dikirim langsung dari iPhone Anda ke Apple dan ditampilkan secara publik di App Store setelah diterbitkan. Untuk membalas, diperlukan kunci dengan akses yang sesuai.</p>
 <h2>Pemberitahuan Langsung (opsional)</h2>
-<p>Mulai versi 1.1.0, Anda dapat memasukkan alamat server yang Anda jalankan sendiri. Apple lalu mengirim pemberitahuan pesanan untuk app Anda ke server itu. Server menyimpan app, produk, harga, wilayah, dan waktu setiap pesanan, lalu menghapusnya setelah 30 hari. Server juga menyimpan token push, bahasa, zona waktu, dan pilihan pemberitahuan iPhone Anda.</p>
+<p>Mulai versi 1.1.0, Anda dapat memasukkan alamat server yang Anda jalankan sendiri. Apple lalu mengirim pemberitahuan pesanan untuk app Anda ke server itu. Server menyimpan app, produk, harga, wilayah, dan waktu setiap pesanan. Mulai versi 1.2.0, server juga menyimpan detail pesanan lainnya dari pemberitahuan Apple, termasuk yang terkait dengan pengembalian dana dan pembayaran gagal. Catatan ini dihapus setelah 30 hari. Server juga menyimpan token push, bahasa, zona waktu, dan pilihan pemberitahuan iPhone Anda.</p>
 <p>Untuk sampai ke iPhone Anda, setiap pemberitahuan melewati layanan penerus kami, yang berjalan di Cloudflare dan menyerahkannya ke Apple. Isinya adalah nama app, produk, jumlah dan wilayah jika ditampilkan, serta token push. Kami hanya meneruskannya dan tidak menyimpannya.</p>
 <p>Anda dapat memutuskan koneksi server di GoFollow kapan saja dan memilih untuk menghapus pesanan yang tersimpan di dalamnya.</p>
 <h2>Penyegaran di latar belakang</h2>
-<p>Selama Anda terhubung, iOS dapat menjalankan GoFollow sebentar di latar belakang untuk meminta laporan harian baru dari Apple dan memperbarui kurs. Anda dapat mematikannya di app Pengaturan iPhone, di Umum › Penyegaran App di Latar Belakang.</p>
+<p>Selama Anda terhubung, iOS dapat menjalankan GoFollow sebentar di latar belakang untuk meminta laporan harian baru dan peringkat dari Apple serta memperbarui kurs. Anda dapat mematikannya di app Pengaturan iPhone, di Umum › Penyegaran App di Latar Belakang.</p>
 <h2>Widget</h2>
 <p>GoFollow menyimpan ringkasan kecil di iPhone Anda untuk widget: nama dan ID app, mata uang, serta penjualan, pesanan, dan pengembalian dana hingga 14 hari. Ringkasan ini tidak pernah berisi kunci Anda. Widget dapat terlihat di Layar Utama dan Layar Terkunci. Anda dapat menyembunyikan jumlah uang di pengaturan GoFollow.</p>
 <h2>Kunci app, menyalin, dan berbagi</h2>
 <p>Jika Anda menyalakan kunci app, iOS memeriksa wajah, sidik jari, atau kode sandi Anda dan hanya memberi tahu GoFollow apakah cocok. Kode dan file CSV hanya keluar dari app saat Anda menyalin atau membagikannya, dan menuju ke tempat yang Anda pilih.</p>
 <h2>Menghapus data Anda</h2>
 <ul>
-<li><strong>Memutuskan koneksi</strong> di GoFollow menghapus kunci, laporan, dan ringkasan widget. Catatan kode, kode yang diimpor, dan pengaturan tetap ada di iPhone Anda. Salinan di iCloud juga tetap ada agar Anda dapat terhubung kembali. Mematikan Sinkronisasi iCloud akan menghapusnya dari iCloud.</li>
+<li><strong>Memutuskan koneksi</strong> di GoFollow menghapus kunci, laporan, ulasan, status peninjauan, peringkat, dan ringkasan widget. Catatan kode, kode yang diimpor, dan pengaturan tetap ada di iPhone Anda. Salinan di iCloud juga tetap ada agar Anda dapat terhubung kembali. Mematikan Sinkronisasi iCloud akan menghapusnya dari iCloud.</li>
 <li><strong>Menghapus app</strong> akan menghapus semuanya kecuali kunci, yang dapat tetap disimpan iOS di rantai kunci. Setelah diinstal ulang, GoFollow menghapus kunci itu saat pertama kali dibuka, tetapi terhubung kembali jika ada salinan di iCloud. Untuk menghapus semuanya, matikan Sinkronisasi iCloud dan putuskan koneksi sebelum menghapus app.</li>
 <li><strong>Mencabut kunci</strong> di App Store Connect menghentikan semua akses dengan kunci tersebut.</li>
 </ul>

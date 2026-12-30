@@ -116,7 +116,7 @@
         "heading": "W skrócie",
         "body": [
           [
-            "GoFollow nie ma kont użytkowników. Nie widzimy Twojego klucza, raportów o sprzedaży ani zapisów o kodach.",
+            "GoFollow nie ma kont użytkowników. Nie widzimy Twojego klucza, raportów o sprzedaży, recenzji ani zapisów o kodach.",
             "Twój iPhone wysyła zapytania bezpośrednio do Apple. Powiadomienia na żywo, jeśli je skonfigurujesz, pochodzą z Twojego własnego serwera, a my tylko przekazujemy je do Apple.",
             "Nie ma reklam, analityki, śledzenia ani zewnętrznych SDK."
           ]
@@ -127,28 +127,35 @@
         "body": [
           [
             "**Dane połączenia:** klucz prywatny .p8, Key ID, Issuer ID i numer dostawcy, a jeśli używasz funkcji Powiadomienia na żywo, także adres i token dostępu Twojego serwera. Są przechowywane w pęku kluczy. Od wersji 1.1.0 synchronizacja z iCloud jest domyślnie włączona i zapisuje je również w Twoim pęku kluczy iCloud. Są tam szyfrowane end-to-end, więc ani Apple, ani my nie możemy ich odczytać. Synchronizację możesz wyłączyć w sekcji Ustawienia › App Store Connect.",
-            "**Raporty:** dzienne raporty o sprzedaży z maksymalnie roku, lista Twoich aplikacji i kursy walut.",
+            "**Raporty:** dzienne raporty o sprzedaży i subskrypcjach z maksymalnie roku, lista Twoich aplikacji i kursy walut.",
+            "**Recenzje, status weryfikacji i pozycje:** ostatnie recenzje Twoich aplikacji (ocena, tytuł, treść, pseudonim autora, region, data i Twoja odpowiedź), status weryfikacji każdej wersji, oceny według regionów oraz pozycje Twoich aplikacji w rankingach kategorii.",
             "**Zapisy o kodach:** zaimportowane lub wydane kody wraz z podanym odbiorcą, kanałem, notatką i stanem oraz Twoja instrukcja realizacji.",
             "**Ustawienia:** na przykład waluta, wygląd, blokada aplikacji i stan Pro."
           ],
-          "Raporty, zapisy o kodach i dane widżetów są pomijane w backupach w iCloud i na komputerze. Jeśli podajesz imiona i nazwiska innych osób, ogranicz się do tego, co potrzebne."
+          "Raporty, recenzje, zapisy o kodach i dane widżetów są pomijane w backupach w iCloud i na komputerze. Jeśli podajesz imiona i nazwiska innych osób, ogranicz się do tego, co potrzebne."
         ]
       },
       {
         "heading": "Usługi, z którymi łączy się GoFollow",
         "body": [
           [
-            "**App Store Connect (Apple):** odczyt Twoich aplikacji, dziennych raportów o sprzedaży, zakupów w aplikacji i kodów ofert. Zmiany następują tylko wtedy, gdy tworzysz lub dezaktywujesz kody albo gdy łączysz aplikacje z funkcją Powiadomienia na żywo, co powoduje wpisanie adresu Twojego serwera w ich ustawieniach. Zapytania są podpisywane krótkotrwałym tokenem. Sam klucz prywatny nigdy nie jest wysyłany.",
-            "**App Store (Apple):** publiczne wyszukiwanie otrzymuje identyfikatory Twoich aplikacji i zwraca ikony, wersje i oceny. Zakup Pro również odbywa się przez App Store.",
+            "**App Store Connect (Apple):** odczyt Twoich aplikacji, dziennych raportów o sprzedaży i subskrypcjach, zakupów w aplikacji, kodów ofert, recenzji klientów i statusu weryfikacji Twoich wersji. Zmiany następują tylko wtedy, gdy tworzysz lub dezaktywujesz kody, gdy publikujesz lub usuwasz odpowiedź na recenzję albo gdy łączysz aplikacje z funkcją Powiadomienia na żywo, co powoduje wpisanie adresu Twojego serwera w ich ustawieniach. Zapytania są podpisywane krótkotrwałym tokenem. Sam klucz prywatny nigdy nie jest wysyłany.",
+            "**App Store (Apple):** publiczne wyszukiwanie otrzymuje identyfikatory Twoich aplikacji oraz sprawdzany region i zwraca ikony, wersje i oceny. Pozycje pochodzą z publicznych rankingów. Te zapytania zawierają tylko region i kategorię, a GoFollow odnajduje Twoje aplikacje w rankingu na iPhonie. Zakup Pro również odbywa się przez App Store.",
             "**ExchangeRate-API:** udostępnia [kursy walut](rates) z open.er-api.com. Zapytanie nie zawiera klucza, danych o sprzedaży ani informacji o aplikacjach."
           ],
           "Jak przy każdym połączeniu z internetem, każda z usług widzi Twój adres IP. Apple przetwarza te informacje zgodnie z własną [polityką prywatności](apple-privacy)."
         ]
       },
       {
+        "heading": "Recenzje i odpowiedzi",
+        "body": [
+          "Recenzje to treści, które klienci opublikowali w App Store. GoFollow odczytuje je od Apple przy użyciu Twojego klucza i przechowuje tylko na Twoim iPhonie. Pseudonim autora recenzji pochodzi od Apple, a GoFollow nie używa go do identyfikowania nikogo ani kontaktowania się z nikim. Odpowiedź, którą piszesz, trafia prosto z iPhone’a do Apple i po opublikowaniu jest publicznie widoczna w App Store. Odpowiadanie wymaga klucza z odpowiednim dostępem."
+        ]
+      },
+      {
         "heading": "Powiadomienia na żywo (opcjonalnie)",
         "body": [
-          "Od wersji 1.1.0 możesz podać adres serwera, który prowadzisz samodzielnie. Apple wysyła wtedy na ten serwer powiadomienia o zamówieniach z Twoich aplikacji. Serwer przechowuje aplikację, produkt, cenę, region i czas każdego zamówienia i usuwa te dane po 30 dniach. Przechowuje też token push, język, strefę czasową i ustawienia powiadomień Twojego iPhone’a.",
+          "Od wersji 1.1.0 możesz podać adres serwera, który prowadzisz samodzielnie. Apple wysyła wtedy na ten serwer powiadomienia o zamówieniach z Twoich aplikacji. Serwer przechowuje aplikację, produkt, cenę, region i czas każdego zamówienia. Od wersji 1.2.0 przechowuje także dalsze szczegóły zamówień z powiadomień Apple, w tym dotyczące zwrotów i nieudanych płatności. Te dane są usuwane po 30 dniach. Przechowuje też token push, język, strefę czasową i ustawienia powiadomień Twojego iPhone’a.",
           "Aby dotrzeć na Twojego iPhone’a, każde powiadomienie przechodzi przez naszą usługę pośredniczącą, która działa na platformie Cloudflare i przekazuje je do Apple. Zawiera ono nazwę aplikacji, produkt, kwotę i region, jeśli są pokazywane, oraz token push. Tylko je przekazujemy i nigdzie go nie przechowujemy.",
           "W każdej chwili możesz rozłączyć serwer w GoFollow i zdecydować o usunięciu zapisanych na nim zamówień."
         ]
@@ -156,7 +163,7 @@
       {
         "heading": "Odświeżanie w tle",
         "body": [
-          "Gdy konto jest połączone, iOS może na krótko uruchamiać GoFollow w tle, aby zapytać Apple o nowe dzienne raporty i uaktualnić kursy walut. Możesz to wyłączyć w aplikacji Ustawienia na iPhonie, wybierając Ogólne › Odświeżanie w tle."
+          "Gdy konto jest połączone, iOS może na krótko uruchamiać GoFollow w tle, aby zapytać Apple o nowe dzienne raporty i pozycje oraz uaktualnić kursy walut. Możesz to wyłączyć w aplikacji Ustawienia na iPhonie, wybierając Ogólne › Odświeżanie w tle."
         ]
       },
       {
@@ -175,7 +182,7 @@
         "heading": "Usuwanie danych",
         "body": [
           [
-            "**Rozłączenie konta** w GoFollow usuwa klucz, raporty i podsumowanie dla widżetów. Zapisy o kodach, zaimportowane kody i ustawienia pozostają na iPhonie. Kopia w iCloud także pozostaje, więc możesz połączyć się ponownie. Wyłączenie synchronizacji z iCloud usuwa ją z iCloud.",
+            "**Rozłączenie konta** w GoFollow usuwa klucz, raporty, recenzje, status weryfikacji, pozycje i podsumowanie dla widżetów. Zapisy o kodach, zaimportowane kody i ustawienia pozostają na iPhonie. Kopia w iCloud także pozostaje, więc możesz połączyć się ponownie. Wyłączenie synchronizacji z iCloud usuwa ją z iCloud.",
             "**Usunięcie aplikacji** usuwa wszystko oprócz klucza, który iOS może zachować w pęku kluczy. Po ponownej instalacji GoFollow wymaże ten klucz przy pierwszym otwarciu, ale połączy się ponownie, jeśli w iCloud jest kopia. Aby usunąć wszystko, wyłącz synchronizację z iCloud i rozłącz konto przed usunięciem aplikacji.",
             "**Unieważnienie klucza** w App Store Connect kończy wszelki dostęp za jego pomocą."
           ],

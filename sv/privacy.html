@@ -73,43 +73,46 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <body>
 <header><div class="inner"><p>GoFollow</p><h1>Integritetspolicy</h1></div></header>
 <main>
-<p class="meta">Senast uppdaterad: <time datetime="2026-12-26">2026-12-26</time></p>
+<p class="meta">Senast uppdaterad: <time datetime="2026-12-30">2026-12-30</time></p>
 <p class="meta">Den här översättningen är till för att underlätta. Om den skiljer sig från versionen på förenklad kinesiska gäller versionen på förenklad kinesiska.</p>
 <p>GoFollow utvecklas och drivs av Wang Yunzhao (”vi”). Den här policyn förklarar hur appen hanterar dina uppgifter.</p>
 <h2>Sammanfattning</h2>
 <ul>
-<li>GoFollow har inga användarkonton. Vi kan inte se din nyckel, dina försäljningsrapporter eller ditt kodregister.</li>
+<li>GoFollow har inga användarkonton. Vi kan inte se din nyckel, dina försäljningsrapporter, dina recensioner eller ditt kodregister.</li>
 <li>Din iPhone skickar sina förfrågningar direkt till Apple. Om du ställer in Livenotiser kommer de från din egen server, och vi skickar dem bara vidare till Apple.</li>
 <li>Det finns inga annonser, inga analysverktyg, ingen spårning och inga SDK:er från tredje part.</li>
 </ul>
 <h2>Vad som sparas på din iPhone</h2>
 <ul>
 <li><strong>Anslutningsuppgifter:</strong> din privata .p8-nyckel, Key ID, Issuer ID och leverantörsnummer samt adressen och åtkomsttoken till din server om du använder Livenotiser. De sparas i nyckelringen. I version 1.1.0 och senare är iCloud-synkning på som standard och sparar dem även i din iCloud-nyckelring. Där skyddas de med end-to-end-kryptering, så varken Apple eller vi kan läsa dem. Du kan stänga av synkningen under Inställningar › App Store Connect.</li>
-<li><strong>Rapporter:</strong> dagliga försäljningsrapporter för upp till ett år, listan över dina appar och växelkurser.</li>
+<li><strong>Rapporter:</strong> dagliga försäljnings- och prenumerationsrapporter för upp till ett år, listan över dina appar och växelkurser.</li>
+<li><strong>Recensioner, granskningsstatus och placeringar:</strong> de senaste recensionerna av dina appar (betyg, rubrik, text, recensentens smeknamn, region, datum och ditt svar), granskningsstatus för varje version, betyg per region och dina appars placeringar på topplistorna för kategorier.</li>
 <li><strong>Kodregister:</strong> koder som du importerar eller lämnar ut, med den mottagare, kanal, anteckning och status du anger, och din inlösningsanvisning.</li>
 <li><strong>Inställningar:</strong> till exempel valuta, utseende, applås och Pro-status.</li>
 </ul>
-<p>Rapporter, kodregister och widgetdata tas inte med i säkerhetskopior i iCloud eller på datorn. Om du anger namn på andra personer, håll dig till det som behövs.</p>
+<p>Rapporter, recensioner, kodregister och widgetdata tas inte med i säkerhetskopior i iCloud eller på datorn. Om du anger namn på andra personer, håll dig till det som behövs.</p>
 <h2>Tjänster som GoFollow kontaktar</h2>
 <ul>
-<li><strong>App Store Connect (Apple):</strong> GoFollow läser dina appar, dagliga försäljningsrapporter, köp i app och erbjudandekoder. Något ändras bara när du skapar eller avaktiverar koder, eller när du ansluter dina appar till Livenotiser, då adressen till din server läggs in i apparnas inställningar. Förfrågningar signeras med en token som gäller en kort tid. Själva den privata nyckeln skickas aldrig.</li>
-<li><strong>App Store (Apple):</strong> en öppen söktjänst tar emot dina appars ID:n och returnerar symboler, versioner och betyg. Köp av Pro går också via App Store.</li>
+<li><strong>App Store Connect (Apple):</strong> GoFollow läser dina appar, dagliga försäljnings- och prenumerationsrapporter, köp i app, erbjudandekoder, kundrecensioner och granskningsstatus för dina versioner. Något ändras bara när du skapar eller avaktiverar koder, när du publicerar eller raderar ett svar på en recension, eller när du ansluter dina appar till Livenotiser, då adressen till din server läggs in i apparnas inställningar. Förfrågningar signeras med en token som gäller en kort tid. Själva den privata nyckeln skickas aldrig.</li>
+<li><strong>App Store (Apple):</strong> en öppen söktjänst tar emot dina appars ID:n och den region som ska kontrolleras, och returnerar symboler, versioner och betyg. Placeringar hämtas från offentliga topplistor. De förfrågningarna innehåller bara en region och en kategori, och GoFollow letar upp dina appar på topplistan på din iPhone. Köp av Pro går också via App Store.</li>
 <li><strong>ExchangeRate-API:</strong> tillhandahåller <a href="https://www.exchangerate-api.com">växelkurser</a> från open.er-api.com. Förfrågan innehåller inga uppgifter om nyckel, försäljning eller appar.</li>
 </ul>
 <p>Som vid all internetanslutning ser varje tjänst din IP-adress. Apple hanterar dessa uppgifter enligt sin egen <a href="https://www.apple.com/legal/privacy/">integritetspolicy</a>.</p>
+<h2>Recensioner och svar</h2>
+<p>Recensioner är det som kunder har publicerat offentligt i App Store. GoFollow läser dem från Apple med din nyckel och sparar dem bara på din iPhone. Recensentens smeknamn kommer från Apple, och GoFollow använder det inte för att identifiera eller kontakta någon. Ett svar som du skriver skickas direkt från din iPhone till Apple och visas offentligt i App Store när det har publicerats. För att svara behöver nyckeln rätt åtkomst.</p>
 <h2>Livenotiser (valfritt)</h2>
-<p>I version 1.1.0 och senare kan du ange adressen till en server som du själv driver. Apple skickar då notiser om beställningar i dina appar till den servern. Den sparar app, produkt, pris, region och tid för varje beställning och raderar uppgifterna efter 30 dagar. Den sparar även din iPhones push-token, språk, tidszon och notisval.</p>
+<p>I version 1.1.0 och senare kan du ange adressen till en server som du själv driver. Apple skickar då notiser om beställningar i dina appar till den servern. Den sparar app, produkt, pris, region och tid för varje beställning. I version 1.2.0 och senare sparar den också fler beställningsuppgifter från Apples notiser, bland annat uppgifter om återbetalningar och misslyckade betalningar. Uppgifterna raderas efter 30 dagar. Den sparar även din iPhones push-token, språk, tidszon och notisval.</p>
 <p>För att nå din iPhone går varje notis via vår förmedlingstjänst, som körs hos Cloudflare och lämnar över den till Apple. Notisen innehåller appens namn, produkten, belopp och region om de visas samt push-token. Vi skickar den bara vidare och sparar den inte.</p>
 <p>Du kan när som helst koppla från servern i GoFollow och välja att radera beställningarna som är sparade på den.</p>
 <h2>Uppdatering i bakgrunden</h2>
-<p>När du är ansluten kan iOS köra GoFollow en kort stund i bakgrunden för att fråga Apple efter nya dagsrapporter och uppdatera växelkurser. Du kan stänga av det i appen Inställningar på din iPhone under Allmänt › Bakgrundsuppdatering.</p>
+<p>När du är ansluten kan iOS köra GoFollow en kort stund i bakgrunden för att fråga Apple efter nya dagsrapporter och placeringar och uppdatera växelkurser. Du kan stänga av det i appen Inställningar på din iPhone under Allmänt › Bakgrundsuppdatering.</p>
 <h2>Widgetar</h2>
 <p>GoFollow sparar en liten översikt på din iPhone för sina widgetar: appnamn och app-ID:n, valuta och upp till 14 dagars försäljning, köp och återbetalningar. Den innehåller aldrig din nyckel. Widgetar kan ses på hemskärmen och låsskärmen. Du kan gömma belopp i inställningarna i GoFollow.</p>
 <h2>Applås, kopiering och delning</h2>
 <p>Om du slår på applåset kontrollerar iOS ditt ansikte, fingeravtryck eller din lösenkod och talar bara om för GoFollow om det stämde. Koder och CSV-filer lämnar appen bara när du kopierar eller delar dem, och hamnar där du väljer.</p>
 <h2>Radera dina data</h2>
 <ul>
-<li><strong>Koppla från</strong> i GoFollow för att radera nyckeln, rapporterna och widgetöversikten. Kodregister, importerade koder och inställningar finns kvar på din iPhone. Kopian i iCloud finns också kvar, så att du kan ansluta igen. Den raderas från iCloud när du stänger av iCloud-synkning.</li>
+<li><strong>Koppla från</strong> i GoFollow för att radera nyckeln, rapporterna, recensionerna, granskningsstatus, placeringarna och widgetöversikten. Kodregister, importerade koder och inställningar finns kvar på din iPhone. Kopian i iCloud finns också kvar, så att du kan ansluta igen. Den raderas från iCloud när du stänger av iCloud-synkning.</li>
 <li><strong>Radera appen</strong> för att ta bort allt utom nyckeln, som iOS kan behålla i nyckelringen. När du har installerat GoFollow igen raderas den nyckeln första gången appen öppnas, men appen ansluter igen om det finns en kopia i iCloud. Om du vill ta bort allt stänger du av iCloud-synkning och kopplar från innan du raderar appen.</li>
 <li><strong>Återkalla nyckeln</strong> i App Store Connect för att stoppa all åtkomst med den.</li>
 </ul>

@@ -116,7 +116,7 @@
         "heading": "Tóm tắt",
         "body": [
           [
-            "GoFollow không có tài khoản. Chúng tôi không thể xem khóa, báo cáo doanh số hay lịch sử phát mã của bạn.",
+            "GoFollow không có tài khoản. Chúng tôi không thể xem khóa, báo cáo doanh số, các bài đánh giá hay lịch sử phát mã của bạn.",
             "iPhone của bạn gửi yêu cầu thẳng đến Apple. Nếu bạn thiết lập Thông báo trực tiếp, thông báo sẽ đến từ máy chủ của riêng bạn và chúng tôi chỉ chuyển tiếp cho Apple.",
             "Không có quảng cáo, phân tích, theo dõi hay SDK của bên thứ ba."
           ]
@@ -127,28 +127,35 @@
         "body": [
           [
             "**Thông tin kết nối:** khóa riêng tư .p8, Key ID, Issuer ID và số nhà cung cấp, cùng với địa chỉ và token truy cập của máy chủ nếu bạn dùng Thông báo trực tiếp. Các thông tin này được giữ trong chuỗi khóa. Từ phiên bản 1.1.0 trở lên, Đồng bộ iCloud được bật theo mặc định và cũng lưu các thông tin này vào Chuỗi khóa iCloud của bạn. Tại đó, chúng được mã hóa đầu cuối nên cả Apple và chúng tôi đều không đọc được. Bạn có thể tắt đồng bộ trong Cài đặt › App Store Connect.",
-            "**Báo cáo:** báo cáo doanh số hằng ngày trong tối đa một năm, danh sách ứng dụng và tỷ giá.",
+            "**Báo cáo:** báo cáo doanh số và báo cáo đăng ký hằng ngày trong tối đa một năm, danh sách ứng dụng và tỷ giá.",
+            "**Đánh giá, trạng thái xét duyệt và thứ hạng:** các bài đánh giá gần đây về ứng dụng của bạn (xếp hạng, tiêu đề, nội dung, biệt danh của người đánh giá, khu vực, ngày và câu trả lời của bạn), trạng thái xét duyệt của từng phiên bản, xếp hạng theo khu vực và thứ hạng của ứng dụng trong các bảng xếp hạng theo danh mục.",
             "**Dữ liệu về mã:** các mã bạn nhập hoặc phát, cùng với người nhận, kênh, ghi chú và trạng thái mà bạn điền, và hướng dẫn quy đổi của bạn.",
             "**Cài đặt:** chẳng hạn như đơn vị tiền tệ, giao diện, khóa ứng dụng và trạng thái Pro."
           ],
-          "Báo cáo, dữ liệu về mã và dữ liệu tiện ích không được đưa vào bản sao lưu iCloud hoặc máy tính. Nếu bạn điền tên người khác, hãy chỉ điền những gì cần thiết."
+          "Báo cáo, bài đánh giá, dữ liệu về mã và dữ liệu tiện ích không được đưa vào bản sao lưu iCloud hoặc máy tính. Nếu bạn điền tên người khác, hãy chỉ điền những gì cần thiết."
         ]
       },
       {
         "heading": "Các dịch vụ GoFollow kết nối",
         "body": [
           [
-            "**App Store Connect (Apple):** đọc các ứng dụng, báo cáo doanh số hằng ngày, mục mua in-app và mã ưu đãi của bạn. GoFollow chỉ thay đổi nội dung khi bạn tạo hoặc hủy kích hoạt mã, hoặc khi bạn kết nối ứng dụng của mình với Thông báo trực tiếp, lúc đó địa chỉ máy chủ của bạn được điền vào cài đặt của các ứng dụng đó. Các yêu cầu được ký bằng token có thời hạn ngắn. Bản thân khóa riêng tư không bao giờ được gửi đi.",
-            "**App Store (Apple):** dịch vụ tra cứu công khai nhận ID ứng dụng của bạn và trả về biểu tượng, phiên bản và xếp hạng. Việc mua Pro cũng được thực hiện qua App Store.",
+            "**App Store Connect (Apple):** đọc các ứng dụng, báo cáo doanh số và báo cáo đăng ký hằng ngày, mục mua in-app, mã ưu đãi, đánh giá của khách hàng và trạng thái xét duyệt các phiên bản của bạn. GoFollow chỉ thay đổi nội dung khi bạn tạo hoặc hủy kích hoạt mã, khi bạn đăng hoặc xóa câu trả lời cho một bài đánh giá, hoặc khi bạn kết nối ứng dụng của mình với Thông báo trực tiếp, lúc đó địa chỉ máy chủ của bạn được điền vào cài đặt của các ứng dụng đó. Các yêu cầu được ký bằng token có thời hạn ngắn. Bản thân khóa riêng tư không bao giờ được gửi đi.",
+            "**App Store (Apple):** dịch vụ tra cứu công khai nhận ID ứng dụng của bạn cùng khu vực cần tra cứu và trả về biểu tượng, phiên bản và xếp hạng. Thứ hạng được lấy từ các bảng xếp hạng công khai. Những yêu cầu đó chỉ chứa khu vực và danh mục, và GoFollow tìm ứng dụng của bạn trong bảng xếp hạng ngay trên iPhone. Việc mua Pro cũng được thực hiện qua App Store.",
             "**ExchangeRate-API:** cung cấp [tỷ giá](rates) từ open.er-api.com. Yêu cầu không chứa khóa, doanh số hay thông tin ứng dụng."
           ],
           "Như với mọi kết nối internet, từng dịch vụ sẽ thấy địa chỉ IP của bạn. Apple xử lý thông tin này theo [chính sách quyền riêng tư](apple-privacy) của Apple."
         ]
       },
       {
+        "heading": "Đánh giá và câu trả lời",
+        "body": [
+          "Đánh giá là nội dung khách hàng đã đăng công khai trên App Store. GoFollow đọc chúng từ Apple bằng khóa của bạn và chỉ lưu trên iPhone của bạn. Biệt danh của người đánh giá do Apple cung cấp, và GoFollow không dùng biệt danh đó để nhận dạng hay liên hệ với bất kỳ ai. Câu trả lời bạn viết được gửi thẳng từ iPhone đến Apple và hiển thị công khai trên App Store sau khi được đăng. Để trả lời, cần có khóa với quyền truy cập phù hợp."
+        ]
+      },
+      {
         "heading": "Thông báo trực tiếp (không bắt buộc)",
         "body": [
-          "Từ phiên bản 1.1.0 trở lên, bạn có thể nhập địa chỉ của máy chủ do chính bạn vận hành. Khi đó, Apple gửi thông báo đơn hàng của các ứng dụng của bạn đến máy chủ này. Máy chủ lưu ứng dụng, sản phẩm, giá, khu vực và thời gian của từng đơn hàng rồi xóa sau 30 ngày. Máy chủ cũng lưu token thông báo đẩy, ngôn ngữ, múi giờ và các lựa chọn thông báo của iPhone.",
+          "Từ phiên bản 1.1.0 trở lên, bạn có thể nhập địa chỉ của máy chủ do chính bạn vận hành. Khi đó, Apple gửi thông báo đơn hàng của các ứng dụng của bạn đến máy chủ này. Máy chủ lưu ứng dụng, sản phẩm, giá, khu vực và thời gian của từng đơn hàng. Từ phiên bản 1.2.0 trở lên, máy chủ còn lưu thêm các chi tiết đơn hàng có trong thông báo của Apple, bao gồm thông tin liên quan đến hoàn tiền và thanh toán không thành công. Các bản ghi này bị xóa sau 30 ngày. Máy chủ cũng lưu token thông báo đẩy, ngôn ngữ, múi giờ và các lựa chọn thông báo của iPhone.",
           "Để đến được iPhone của bạn, mỗi thông báo đi qua dịch vụ chuyển tiếp của chúng tôi, chạy trên Cloudflare, rồi được chuyển cho Apple. Thông báo chứa tên ứng dụng, sản phẩm, số tiền và khu vực nếu được hiển thị, và token thông báo đẩy. Chúng tôi chỉ chuyển tiếp và không lưu thông báo.",
           "Bạn có thể ngắt kết nối máy chủ trong GoFollow bất cứ lúc nào và chọn xóa các đơn hàng được lưu trên đó."
         ]
@@ -156,7 +163,7 @@
       {
         "heading": "Làm mới trong nền",
         "body": [
-          "Khi bạn đã kết nối, iOS có thể chạy GoFollow trong nền trong thời gian ngắn để hỏi Apple về báo cáo hằng ngày mới và cập nhật tỷ giá. Bạn có thể tắt tính năng này trong ứng dụng Cài đặt của iPhone, tại Cài đặt chung › Làm mới ứng dụng trong nền."
+          "Khi bạn đã kết nối, iOS có thể chạy GoFollow trong nền trong thời gian ngắn để hỏi Apple về báo cáo hằng ngày mới và thứ hạng, đồng thời cập nhật tỷ giá. Bạn có thể tắt tính năng này trong ứng dụng Cài đặt của iPhone, tại Cài đặt chung › Làm mới ứng dụng trong nền."
         ]
       },
       {
@@ -175,7 +182,7 @@
         "heading": "Xóa dữ liệu của bạn",
         "body": [
           [
-            "**Ngắt kết nối** trong GoFollow sẽ xóa khóa, các báo cáo và bản tóm tắt cho tiện ích. Lịch sử phát mã, các mã đã nhập và cài đặt vẫn ở trên iPhone. Bản sao trong iCloud cũng được giữ lại để bạn có thể kết nối lại. Khi bạn tắt Đồng bộ iCloud, bản sao này sẽ bị xóa khỏi iCloud.",
+            "**Ngắt kết nối** trong GoFollow sẽ xóa khóa, các báo cáo, bài đánh giá, trạng thái xét duyệt, thứ hạng và bản tóm tắt cho tiện ích. Lịch sử phát mã, các mã đã nhập và cài đặt vẫn ở trên iPhone. Bản sao trong iCloud cũng được giữ lại để bạn có thể kết nối lại. Khi bạn tắt Đồng bộ iCloud, bản sao này sẽ bị xóa khỏi iCloud.",
             "**Xóa ứng dụng** sẽ xóa mọi thứ trừ khóa, vì iOS có thể giữ khóa trong chuỗi khóa. Sau khi được cài đặt lại, GoFollow sẽ xóa khóa đó trong lần mở đầu tiên, nhưng sẽ kết nối lại nếu có bản sao trong iCloud. Để xóa mọi thứ, hãy tắt Đồng bộ iCloud và ngắt kết nối trước khi xóa ứng dụng.",
             "**Thu hồi khóa** trong App Store Connect sẽ chấm dứt mọi quyền truy cập bằng khóa đó."
           ],

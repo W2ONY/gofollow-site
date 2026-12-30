@@ -116,7 +116,7 @@
         "heading": "Pe scurt",
         "body": [
           [
-            "GoFollow nu are conturi. Nu vă putem vedea cheia, rapoartele de vânzări sau evidența codurilor.",
+            "GoFollow nu are conturi. Nu vă putem vedea cheia, rapoartele de vânzări, recenziile sau evidența codurilor.",
             "iPhone-ul trimite solicitările direct la Apple. Notificările în timp real, dacă le configurați, vin de la propriul dvs. server, iar noi doar le transmitem mai departe către Apple.",
             "Nu există reclame, statistici de utilizare, urmărire sau SDK-uri de la terți."
           ]
@@ -127,28 +127,35 @@
         "body": [
           [
             "**Date de conectare:** cheia privată .p8, Key ID, Issuer ID și numărul de furnizor, precum și adresa și tokenul de acces ale serverului dvs., dacă folosiți Notificări în timp real. Sunt păstrate în portchei. Începând cu versiunea 1.1.0, Sincronizare iCloud este activată implicit și le stochează și în portcheiul dvs. iCloud. Acolo sunt criptate integral, astfel că nici Apple, nici noi nu le putem citi. Puteți dezactiva sincronizarea în Configurări › App Store Connect.",
-            "**Rapoarte:** rapoarte zilnice de vânzări pe cel mult un an, lista aplicațiilor și cursurile de schimb.",
+            "**Rapoarte:** rapoarte zilnice de vânzări și de abonamente pe cel mult un an, lista aplicațiilor și cursurile de schimb.",
+            "**Recenzii, starea verificării și clasamente:** recenziile recente ale aplicațiilor dvs. (evaluare, titlu, text, pseudonimul autorului, regiune, dată și răspunsul dvs.), starea verificării fiecărei versiuni, evaluările pe regiuni și pozițiile aplicațiilor dvs. în topurile pe categorii.",
             "**Evidența codurilor:** codurile importate sau emise, cu destinatarul, canalul, nota și starea introduse de dvs., precum și instrucțiunile de valorificare.",
             "**Configurări:** de exemplu moneda, aspectul, blocarea aplicației și starea Pro."
           ],
-          "Rapoartele, evidența codurilor și datele pentru widgeturi nu sunt incluse în backupurile iCloud sau de pe computer. Dacă introduceți numele altor persoane, limitați-vă la strictul necesar."
+          "Rapoartele, recenziile, evidența codurilor și datele pentru widgeturi nu sunt incluse în backupurile iCloud sau de pe computer. Dacă introduceți numele altor persoane, limitați-vă la strictul necesar."
         ]
       },
       {
         "heading": "Serviciile contactate de GoFollow",
         "body": [
           [
-            "**App Store Connect (Apple):** citește aplicațiile, rapoartele zilnice de vânzări, achizițiile in-app și codurile de ofertă. Modifică ceva doar când creați sau dezactivați coduri ori când vă conectați aplicațiile la Notificări în timp real, ceea ce introduce adresa serverului dvs. în configurările lor. Solicitările sunt semnate cu un token de scurtă durată. Cheia privată în sine nu este trimisă niciodată.",
-            "**App Store (Apple):** un serviciu public de căutare primește ID-urile aplicațiilor dvs. și returnează pictograme, versiuni și evaluări. Achizițiile Pro se fac tot prin App Store.",
+            "**App Store Connect (Apple):** citește aplicațiile, rapoartele zilnice de vânzări și de abonamente, achizițiile in-app, codurile de ofertă, recenziile clienților și starea verificării versiunilor dvs. Modifică ceva doar când creați sau dezactivați coduri, când publicați sau ștergeți un răspuns la o recenzie ori când vă conectați aplicațiile la Notificări în timp real, ceea ce introduce adresa serverului dvs. în configurările lor. Solicitările sunt semnate cu un token de scurtă durată. Cheia privată în sine nu este trimisă niciodată.",
+            "**App Store (Apple):** un serviciu public de căutare primește ID-urile aplicațiilor dvs. și regiunea verificată și returnează pictograme, versiuni și evaluări. Clasamentele provin din topuri publice. Aceste solicitări conțin doar o regiune și o categorie, iar GoFollow vă găsește aplicațiile în top pe iPhone. Achizițiile Pro se fac tot prin App Store.",
             "**ExchangeRate-API:** furnizează [cursuri de schimb](rates) de la open.er-api.com. Solicitarea nu conține cheia, vânzări sau informații despre aplicații."
           ],
           "Ca la orice conexiune la internet, fiecare serviciu vă vede adresa IP. Apple gestionează aceste informații conform propriei [politici de confidențialitate](apple-privacy)."
         ]
       },
       {
+        "heading": "Recenzii și răspunsuri",
+        "body": [
+          "Recenziile sunt ceea ce clienții au publicat în App Store. GoFollow le citește de la Apple cu cheia dvs. și le păstrează doar pe iPhone. Pseudonimul autorului recenziei este furnizat de Apple, iar GoFollow nu îl folosește pentru a identifica sau contacta pe cineva. Un răspuns pe care îl scrieți ajunge direct de pe iPhone la Apple și, odată publicat, este afișat public în App Store. Pentru a răspunde este nevoie de o cheie cu accesul corespunzător."
+        ]
+      },
+      {
         "heading": "Notificări în timp real (opțional)",
         "body": [
-          "Începând cu versiunea 1.1.0, puteți introduce adresa unui server pe care îl operați dvs. Apple trimite apoi către acel server notificările despre comenzile din aplicațiile dvs. Serverul stochează aplicația, produsul, prețul, regiunea și ora fiecărei comenzi și le șterge după 30 de zile. Stochează și tokenul push, limba, fusul orar și opțiunile de notificare ale iPhone-ului dvs.",
+          "Începând cu versiunea 1.1.0, puteți introduce adresa unui server pe care îl operați dvs. Apple trimite apoi către acel server notificările despre comenzile din aplicațiile dvs. Serverul stochează aplicația, produsul, prețul, regiunea și ora fiecărei comenzi. Începând cu versiunea 1.2.0, stochează și alte detalii ale comenzilor din notificările Apple, inclusiv cele legate de rambursări și de plățile eșuate. Aceste înregistrări sunt șterse după 30 de zile. Stochează și tokenul push, limba, fusul orar și opțiunile de notificare ale iPhone-ului dvs.",
           "Pentru a ajunge pe iPhone, fiecare notificare trece prin serviciul nostru de retransmitere, care rulează pe Cloudflare și o predă către Apple. Conține numele aplicației, produsul, suma și regiunea, dacă sunt afișate, și tokenul push. Noi doar o transmitem mai departe și nu o stocăm.",
           "Puteți deconecta oricând serverul în GoFollow și puteți alege să ștergeți comenzile stocate pe el."
         ]
@@ -156,7 +163,7 @@
       {
         "heading": "Reîmprospătare în fundal",
         "body": [
-          "Cât timp sunteți conectat, iOS poate rula scurt GoFollow în fundal pentru a cere de la Apple rapoarte zilnice noi și pentru a actualiza cursurile de schimb. Puteți dezactiva acest lucru în aplicația Configurări a iPhone-ului, în General › Reîmprospătare aplicații în fundal (Background App Refresh)."
+          "Cât timp sunteți conectat, iOS poate rula scurt GoFollow în fundal pentru a cere de la Apple rapoarte zilnice noi și clasamente și pentru a actualiza cursurile de schimb. Puteți dezactiva acest lucru în aplicația Configurări a iPhone-ului, în General › Reîmprospătare aplicații în fundal (Background App Refresh)."
         ]
       },
       {
@@ -175,7 +182,7 @@
         "heading": "Ștergerea datelor",
         "body": [
           [
-            "**Deconectarea** în GoFollow șterge cheia, rapoartele și rezumatul pentru widgeturi. Evidența codurilor, codurile importate și configurările rămân pe iPhone. Rămâne și copia din iCloud, ca să vă puteți reconecta. Dezactivarea opțiunii Sincronizare iCloud o șterge din iCloud.",
+            "**Deconectarea** în GoFollow șterge cheia, rapoartele, recenziile, starea verificării, clasamentele și rezumatul pentru widgeturi. Evidența codurilor, codurile importate și configurările rămân pe iPhone. Rămâne și copia din iCloud, ca să vă puteți reconecta. Dezactivarea opțiunii Sincronizare iCloud o șterge din iCloud.",
             "**Ștergerea aplicației** elimină totul, cu excepția cheii, pe care iOS o poate păstra în portchei. După reinstalare, GoFollow șterge această cheie la prima deschidere, dar se reconectează dacă există o copie în iCloud. Pentru a elimina totul, dezactivați Sincronizare iCloud și deconectați-vă înainte de a șterge aplicația.",
             "**Revocarea cheii** în App Store Connect oprește orice acces cu aceasta."
           ],

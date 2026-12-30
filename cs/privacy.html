@@ -73,43 +73,46 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <body>
 <header><div class="inner"><p>GoFollow</p><h1>Zásady ochrany soukromí</h1></div></header>
 <main>
-<p class="meta">Poslední aktualizace: <time datetime="2026-12-26">2026-12-26</time></p>
+<p class="meta">Poslední aktualizace: <time datetime="2026-12-30">2026-12-30</time></p>
 <p class="meta">Tento překlad slouží pro vaše pohodlí. Pokud se liší od verze ve zjednodušené čínštině, má přednost čínská verze.</p>
 <p>Aplikaci GoFollow vyvíjí a provozuje Wang Yunzhao („my“). Tyto zásady vysvětlují, jak aplikace nakládá s vašimi informacemi.</p>
 <h2>Shrnutí</h2>
 <ul>
-<li>GoFollow nemá uživatelské účty. Nevidíme váš klíč, vaše reporty prodejů ani záznamy o kódech.</li>
+<li>GoFollow nemá uživatelské účty. Nevidíme váš klíč, vaše reporty prodejů, recenze ani záznamy o kódech.</li>
 <li>Váš iPhone posílá požadavky přímo Applu. Živá oznámení, pokud si je nastavíte, přicházejí z vašeho vlastního serveru a my je jen předáváme Applu.</li>
 <li>Nejsou tu žádné reklamy, analytika, sledování ani SDK třetích stran.</li>
 </ul>
 <h2>Co se ukládá na vašem iPhonu</h2>
 <ul>
 <li><strong>Údaje o připojení:</strong> soukromý klíč .p8, Key ID, Issuer ID a číslo dodavatele, a pokud používáte Živá oznámení, také adresa a přístupový token vašeho serveru. Jsou uložené v klíčence. Ve verzi 1.1.0 a novějších je Synchronizace s iCloudem ve výchozím stavu zapnutá a ukládá je také do vaší Klíčenky na iCloudu. Tam jsou chráněné koncovým šifrováním, takže je nepřečte Apple ani my. Synchronizaci můžete vypnout v Nastavení › App Store Connect.</li>
-<li><strong>Reporty:</strong> denní reporty prodejů až za jeden rok, seznam vašich aplikací a směnné kurzy.</li>
+<li><strong>Reporty:</strong> denní reporty prodejů a předplatných až za jeden rok, seznam vašich aplikací a směnné kurzy.</li>
+<li><strong>Recenze, stav schvalování a pořadí:</strong> nedávné recenze vašich aplikací (hodnocení, název, text, přezdívka autora, oblast, datum a vaše odpověď), stav schvalování každé verze, hodnocení podle oblastí a pořadí vašich aplikací v žebříčcích kategorií.</li>
 <li><strong>Záznamy o kódech:</strong> kódy, které importujete nebo vydáte, spolu s příjemcem, kanálem, poznámkou a stavem, které zadáte, a váš návod k uplatnění.</li>
 <li><strong>Nastavení:</strong> například měna, vzhled, zámek aplikace a stav Pro.</li>
 </ul>
-<p>Reporty, záznamy o kódech a data widgetů se nezahrnují do záloh na iCloudu ani v počítači. Pokud zadáváte jména jiných lidí, omezte se na to, co potřebujete.</p>
+<p>Reporty, recenze, záznamy o kódech a data widgetů se nezahrnují do záloh na iCloudu ani v počítači. Pokud zadáváte jména jiných lidí, omezte se na to, co potřebujete.</p>
 <h2>Služby, ke kterým se GoFollow připojuje</h2>
 <ul>
-<li><strong>App Store Connect (Apple):</strong> čte vaše aplikace, denní reporty prodejů, nákupy v aplikacích a kódy nabídek. Něco změní, jen když vytvoříte nebo deaktivujete kódy nebo když své aplikace připojíte k Živým oznámením, čímž se do jejich nastavení zapíše adresa vašeho serveru. Požadavky se podepisují krátkodobým tokenem. Samotný soukromý klíč se nikdy neodesílá.</li>
-<li><strong>App Store (Apple):</strong> veřejné vyhledávání dostane ID vašich aplikací a vrátí ikony, verze a hodnocení. Přes App Store probíhá i nákup Pro.</li>
+<li><strong>App Store Connect (Apple):</strong> čte vaše aplikace, denní reporty prodejů a předplatných, nákupy v aplikacích, kódy nabídek, zákaznické recenze a stav schvalování vašich verzí. Něco změní, jen když vytvoříte nebo deaktivujete kódy, když zveřejníte nebo smažete odpověď na recenzi nebo když své aplikace připojíte k Živým oznámením, čímž se do jejich nastavení zapíše adresa vašeho serveru. Požadavky se podepisují krátkodobým tokenem. Samotný soukromý klíč se nikdy neodesílá.</li>
+<li><strong>App Store (Apple):</strong> veřejné vyhledávání dostane ID vašich aplikací a zjišťovanou oblast a vrátí ikony, verze a hodnocení. Pořadí pochází z veřejných žebříčků. Tyto požadavky obsahují jen oblast a kategorii a GoFollow vaše aplikace v žebříčku vyhledá na vašem iPhonu. Přes App Store probíhá i nákup Pro.</li>
 <li><strong>ExchangeRate-API:</strong> poskytuje <a href="https://www.exchangerate-api.com">směnné kurzy</a> z open.er-api.com. Požadavek neobsahuje klíč, prodeje ani informace o aplikacích.</li>
 </ul>
 <p>Jako u každého připojení k internetu vidí každá služba vaši IP adresu. Apple s těmito informacemi nakládá podle vlastních <a href="https://www.apple.com/legal/privacy/">zásad ochrany soukromí</a>.</p>
+<h2>Recenze a odpovědi</h2>
+<p>Recenze jsou to, co zákazníci veřejně zveřejnili v App Storu. GoFollow je čte od Applu pomocí vašeho klíče a uchovává je jen na vašem iPhonu. Přezdívku autora recenze poskytuje Apple a GoFollow ji nepoužívá k tomu, aby někoho identifikovala nebo kontaktovala. Odpověď, kterou napíšete, jde z iPhonu přímo Applu a po zveřejnění je veřejně vidět v App Storu. K odpovídání je potřeba klíč s odpovídajícím přístupem.</p>
 <h2>Živá oznámení (volitelné)</h2>
-<p>Ve verzi 1.1.0 a novějších můžete zadat adresu serveru, který sami provozujete. Apple pak na tento server posílá oznámení o objednávkách z vašich aplikací. Server ukládá aplikaci, produkt, cenu, oblast a čas každé objednávky a po 30 dnech je smaže. Ukládá také push token vašeho iPhonu, jazyk, časové pásmo a zvolené možnosti oznámení.</p>
+<p>Ve verzi 1.1.0 a novějších můžete zadat adresu serveru, který sami provozujete. Apple pak na tento server posílá oznámení o objednávkách z vašich aplikací. Server ukládá aplikaci, produkt, cenu, oblast a čas každé objednávky. Ve verzi 1.2.0 a novějších ukládá také další podrobnosti objednávek z oznámení od Applu, včetně údajů o vrácení peněz a neúspěšných platbách. Tyto záznamy se po 30 dnech mažou. Ukládá také push token vašeho iPhonu, jazyk, časové pásmo a zvolené možnosti oznámení.</p>
 <p>Aby se oznámení dostalo na váš iPhone, prochází naší předávací službou, která běží na Cloudflare a předá ho Applu. Obsahuje název aplikace, produkt, částku a oblast, pokud se zobrazují, a push token. Jen ho předáváme a neukládáme.</p>
 <p>Server můžete v GoFollow kdykoli odpojit a zvolit smazání objednávek, které jsou na něm uložené.</p>
 <h2>Aktualizace na pozadí</h2>
-<p>Když jste připojeni, může iOS krátce spustit GoFollow na pozadí, aby se Applu zeptala na nové denní reporty a aktualizovala směnné kurzy. Vypnout to můžete na iPhonu v aplikaci Nastavení v části Obecné › Aktualizace aplikací na pozadí.</p>
+<p>Když jste připojeni, může iOS krátce spustit GoFollow na pozadí, aby se Applu zeptala na nové denní reporty a pořadí a aktualizovala směnné kurzy. Vypnout to můžete na iPhonu v aplikaci Nastavení v části Obecné › Aktualizace aplikací na pozadí.</p>
 <h2>Widgety</h2>
 <p>GoFollow na vašem iPhonu ukládá pro widgety malý souhrn: názvy a ID aplikací, měnu a prodeje, objednávky a vratky nejvýše za 14 dní. Klíč v něm nikdy není. Widgety jsou vidět na ploše a zamčené obrazovce. Částky můžete skrýt v nastavení GoFollow.</p>
 <h2>Zámek aplikace, kopírování a sdílení</h2>
 <p>Když zapnete zámek aplikace, iOS ověří obličej, otisk prstu nebo kód a sdělí GoFollow jen výsledek. Kódy a soubory CSV opustí aplikaci, jen když je zkopírujete nebo nasdílíte, a putují tam, kam určíte.</p>
 <h2>Smazání dat</h2>
 <ul>
-<li><strong>Odpojení účtu</strong> v GoFollow smaže klíč, reporty a souhrn pro widgety. Záznamy o kódech, importované kódy a nastavení na iPhonu zůstanou. Zůstane i kopie na iCloudu, abyste se mohli znovu připojit. Vypnutím Synchronizace s iCloudem se z iCloudu smaže.</li>
+<li><strong>Odpojení účtu</strong> v GoFollow smaže klíč, reporty, recenze, stav schvalování, pořadí a souhrn pro widgety. Záznamy o kódech, importované kódy a nastavení na iPhonu zůstanou. Zůstane i kopie na iCloudu, abyste se mohli znovu připojit. Vypnutím Synchronizace s iCloudem se z iCloudu smaže.</li>
 <li><strong>Smazání aplikace</strong> odstraní vše kromě klíče, který iOS může ponechat v klíčence. Po nové instalaci GoFollow tento klíč při prvním otevření vymaže, ale pokud je na iCloudu kopie, znovu se připojí. Chcete-li odstranit vše, vypněte před smazáním aplikace Synchronizaci s iCloudem a odpojte účet.</li>
 <li><strong>Odvolání klíče</strong> v App Store Connect ukončí veškerý přístup s tímto klíčem.</li>
 </ul>

@@ -73,43 +73,46 @@ footer { padding: 0 20px 44px; font-size: 13px; color: var(--muted); }
 <body>
 <header><div class="inner"><p>GoFollow</p><h1>Privacy Policy</h1></div></header>
 <main>
-<p class="meta">Last updated: <time datetime="2026-12-26">2026-12-26</time></p>
+<p class="meta">Last updated: <time datetime="2026-12-30">2026-12-30</time></p>
 <p class="meta">This translation is provided for convenience. If it differs from the Simplified Chinese version, the Simplified Chinese version prevails.</p>
 <p>GoFollow is developed and operated by Wang Yunzhao (“we”). This policy explains how the app handles your information.</p>
 <h2>Summary</h2>
 <ul>
-<li>GoFollow has no accounts. We can’t see your key, your sales reports or your code records.</li>
+<li>GoFollow has no accounts. We can’t see your key, your sales reports, your reviews or your code records.</li>
 <li>Your iPhone sends its requests straight to Apple. Live Notifications, if you set them up, come from your own server, and we only pass them on to Apple.</li>
 <li>There are no ads, analytics, tracking or third-party SDKs.</li>
 </ul>
 <h2>What is stored on your iPhone</h2>
 <ul>
 <li><strong>Connection details:</strong> your .p8 private key, Key ID, Issuer ID and vendor number, and the address and access token of your server if you use Live Notifications. They are kept in the keychain. In version 1.1.0 and later, iCloud Sync is on by default and also stores them in your iCloud Keychain. They are end-to-end encrypted there, so neither Apple nor we can read them. You can turn sync off under Settings › App Store Connect.</li>
-<li><strong>Reports:</strong> up to a year of daily sales reports, your app list and exchange rates.</li>
+<li><strong>Reports:</strong> up to a year of daily sales reports, daily subscription reports, your app list and exchange rates.</li>
+<li><strong>Reviews, review status and rankings:</strong> recent reviews of your apps (rating, title, text, reviewer nickname, region, date and your reply), the App Review status of each version, ratings by region, and your apps’ positions in category charts.</li>
 <li><strong>Code records:</strong> codes you import or issue, with the recipient, channel, note and status you enter, and your redemption instructions.</li>
 <li><strong>Settings:</strong> for example your currency, appearance, app lock and Pro status.</li>
 </ul>
-<p>Reports, code records and widget data are left out of iCloud and computer backups. If you enter names of other people, keep to what you need.</p>
+<p>Reports, reviews, code records and widget data are left out of iCloud and computer backups. If you enter names of other people, keep to what you need.</p>
 <h2>Services GoFollow contacts</h2>
 <ul>
-<li><strong>App Store Connect (Apple):</strong> reads your apps, daily sales reports, in-app purchases and offer codes. It changes something only when you create or deactivate codes, or when you connect your apps to Live Notifications, which enters your server’s address in their settings. Requests are signed with a short-lived token. The private key itself is never sent.</li>
-<li><strong>App Store (Apple):</strong> a public lookup receives your App IDs and returns icons, versions and ratings. Purchases of Pro also go through the App Store.</li>
+<li><strong>App Store Connect (Apple):</strong> reads your apps, daily sales and subscription reports, in-app purchases, offer codes, customer reviews and the App Review status of your versions. It changes something only when you create or deactivate codes, when you publish or delete a reply to a review, or when you connect your apps to Live Notifications, which enters your server’s address in their settings. Requests are signed with a short-lived token. The private key itself is never sent.</li>
+<li><strong>App Store (Apple):</strong> a public lookup receives your App IDs and the region to check, and returns icons, versions and ratings. Rankings come from public charts. Those requests contain only a region and a category, and GoFollow finds your apps in the chart on your iPhone. Purchases of Pro also go through the App Store.</li>
 <li><strong>ExchangeRate-API:</strong> provides <a href="https://www.exchangerate-api.com">exchange rates</a> from open.er-api.com. The request contains no key, sales or app information.</li>
 </ul>
 <p>As with any internet connection, each service sees your IP address. Apple handles this information under its own <a href="https://www.apple.com/legal/privacy/">privacy policy</a>.</p>
+<h2>Reviews and replies</h2>
+<p>Reviews are what customers have posted publicly on the App Store. GoFollow reads them from Apple with your key and keeps them only on your iPhone. The reviewer’s nickname comes from Apple, and GoFollow doesn’t use it to identify or contact anyone. A reply you write goes straight from your iPhone to Apple and is shown publicly on the App Store once published. Replying needs a key with the right access.</p>
 <h2>Live Notifications (optional)</h2>
-<p>In version 1.1.0 and later, you can enter the address of a server that you run yourself. Apple then sends order notifications for your apps to that server. It stores the app, product, price, region and time of each order and deletes them after 30 days. It also stores your iPhone’s push token, language, time zone and notification choices.</p>
+<p>In version 1.1.0 and later, you can enter the address of a server that you run yourself. Apple then sends order notifications for your apps to that server. It stores the app, product, price, region and time of each order. In version 1.2.0 and later it also stores further order details from Apple’s notifications, including those about refunds and failed payments. These records are deleted after 30 days. The server also stores your iPhone’s push token, language, time zone and notification choices.</p>
 <p>To reach your iPhone, each notification passes through our relay, which runs on Cloudflare and hands it to Apple. It contains the app name, the product, the amount and region if shown, and the push token. We only pass it on and don’t store it.</p>
 <p>You can disconnect the server in GoFollow at any time and choose to delete the orders stored on it.</p>
 <h2>Background refresh</h2>
-<p>While you are connected, iOS may briefly run GoFollow in the background to ask Apple for new daily reports and to update exchange rates. You can turn this off in the iPhone Settings app under General › Background App Refresh.</p>
+<p>While you are connected, iOS may briefly run GoFollow in the background to ask Apple for new daily reports and rankings and to update exchange rates. You can turn this off in the iPhone Settings app under General › Background App Refresh.</p>
 <h2>Widgets</h2>
 <p>GoFollow saves a small summary on your iPhone for its widgets: app names and IDs, currency, and up to 14 days of sales, orders and refunds. It never contains your key. Widgets can be seen on the Home Screen and Lock Screen. You can hide amounts in GoFollow’s settings.</p>
 <h2>App lock, copying and sharing</h2>
 <p>If you turn on the app lock, iOS checks your face, fingerprint or passcode and only tells GoFollow whether it matched. Codes and CSV files leave the app only when you copy or share them, and go where you choose.</p>
 <h2>Deleting your data</h2>
 <ul>
-<li><strong>Disconnect</strong> in GoFollow deletes the key, reports and widget summary. Code records, imported codes and settings stay on your iPhone. The copy in iCloud stays too, so you can reconnect. Turning off iCloud Sync deletes it from iCloud.</li>
+<li><strong>Disconnect</strong> in GoFollow deletes the key, reports, reviews, review status, rankings and widget summary. Code records, imported codes and settings stay on your iPhone. The copy in iCloud stays too, so you can reconnect. Turning off iCloud Sync deletes it from iCloud.</li>
 <li><strong>Deleting the app</strong> removes everything except the key, which iOS can keep in the keychain. After you reinstall GoFollow, it erases that key the first time it opens, but reconnects if there is a copy in iCloud. To remove everything, turn off iCloud Sync and disconnect before you delete the app.</li>
 <li><strong>Revoking the key</strong> in App Store Connect stops all access with it.</li>
 </ul>

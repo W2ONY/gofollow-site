@@ -116,7 +116,7 @@
         "heading": "Kurzfassung",
         "body": [
           [
-            "GoFollow hat keine Benutzerkonten. Wir können weder deinen Schlüssel noch deine Verkaufsberichte oder deine Codeeinträge sehen.",
+            "GoFollow hat keine Benutzerkonten. Wir können weder deinen Schlüssel noch deine Verkaufsberichte, Rezensionen oder Codeeinträge sehen.",
             "Dein iPhone sendet seine Anfragen direkt an Apple. Live-Mitteilungen kommen, wenn du sie einrichtest, von deinem eigenen Server, und wir geben sie nur an Apple weiter.",
             "Es gibt keine Werbung, keine Analysedienste, kein Tracking und keine SDKs von Drittanbietern."
           ]
@@ -127,28 +127,35 @@
         "body": [
           [
             "**Verbindungsdaten:** dein privater .p8-Schlüssel, Key ID, Issuer ID und Anbieternummer sowie Adresse und Zugriffstoken deines Servers, wenn du Live-Mitteilungen nutzt. Sie liegen im Schlüsselbund. Ab Version 1.1.0 ist iCloud-Sync standardmäßig eingeschaltet und speichert sie auch in deinem iCloud-Schlüsselbund. Dort sind sie Ende-zu-Ende-verschlüsselt, sodass weder Apple noch wir sie lesen können. Du kannst die Synchronisierung unter Einstellungen › App Store Connect ausschalten.",
-            "**Berichte:** tägliche Verkaufsberichte für bis zu ein Jahr, die Liste deiner Apps und Wechselkurse.",
+            "**Berichte:** tägliche Verkaufs- und Aboberichte für bis zu ein Jahr, die Liste deiner Apps und Wechselkurse.",
+            "**Rezensionen, Prüfstatus und Platzierungen:** aktuelle Rezensionen deiner Apps (Bewertung, Titel, Text, Spitzname der rezensierenden Person, Region, Datum und deine Antwort), der Prüfstatus jeder Version, Bewertungen nach Region und die Platzierungen deiner Apps in den Kategorie-Charts.",
             "**Codeeinträge:** Codes, die du importierst oder ausgibst, mit den von dir eingegebenen Angaben zu Empfänger, Kanal, Notiz und Status sowie deine Einlöseanleitung.",
             "**Einstellungen:** zum Beispiel Währung, Erscheinungsbild, App-Sperre und Pro-Status."
           ],
-          "Berichte, Codeeinträge und Widget-Daten sind von iCloud- und Computer-Backups ausgenommen. Wenn du Namen anderer Personen eingibst, beschränke dich auf das Nötige."
+          "Berichte, Rezensionen, Codeeinträge und Widget-Daten sind von iCloud- und Computer-Backups ausgenommen. Wenn du Namen anderer Personen eingibst, beschränke dich auf das Nötige."
         ]
       },
       {
         "heading": "Dienste, die GoFollow kontaktiert",
         "body": [
           [
-            "**App Store Connect (Apple):** GoFollow liest deine Apps, täglichen Verkaufsberichte, In-App-Käufe und Angebotscodes. Geändert wird nur etwas, wenn du Codes erstellst oder deaktivierst oder wenn du deine Apps mit Live-Mitteilungen verbindest. Dabei wird die Adresse deines Servers in ihre Einstellungen eingetragen. Anfragen werden mit einem kurzlebigen Token signiert. Der private Schlüssel selbst wird nie gesendet.",
-            "**App Store (Apple):** Eine öffentliche Abfrage erhält die IDs deiner Apps und liefert Symbole, Versionen und Bewertungen. Auch Käufe von Pro laufen über den App Store.",
+            "**App Store Connect (Apple):** GoFollow liest deine Apps, täglichen Verkaufs- und Aboberichte, In-App-Käufe, Angebotscodes, Kundenrezensionen und den Prüfstatus deiner Versionen. Geändert wird nur etwas, wenn du Codes erstellst oder deaktivierst, wenn du eine Antwort auf eine Rezension veröffentlichst oder löschst oder wenn du deine Apps mit Live-Mitteilungen verbindest. Beim Verbinden wird die Adresse deines Servers in ihre Einstellungen eingetragen. Anfragen werden mit einem kurzlebigen Token signiert. Der private Schlüssel selbst wird nie gesendet.",
+            "**App Store (Apple):** Eine öffentliche Abfrage erhält die IDs deiner Apps und die abzufragende Region und liefert Symbole, Versionen und Bewertungen. Platzierungen stammen aus öffentlichen Charts. Diese Anfragen enthalten nur eine Region und eine Kategorie, und GoFollow sucht deine Apps auf deinem iPhone in den Charts. Auch Käufe von Pro laufen über den App Store.",
             "**ExchangeRate-API:** liefert [Wechselkurse](rates) von open.er-api.com. Die Anfrage enthält keine Angaben zu Schlüssel, Umsatz oder Apps."
           ],
           "Wie bei jeder Internetverbindung sieht jeder Dienst deine IP-Adresse. Apple behandelt diese Daten nach der eigenen [Datenschutzrichtlinie](apple-privacy)."
         ]
       },
       {
+        "heading": "Rezensionen und Antworten",
+        "body": [
+          "Rezensionen sind das, was Kundinnen und Kunden öffentlich im App Store geschrieben haben. GoFollow liest sie mit deinem Schlüssel von Apple und speichert sie nur auf deinem iPhone. Der Spitzname der rezensierenden Person kommt von Apple, und GoFollow nutzt ihn nicht, um jemanden zu identifizieren oder zu kontaktieren. Eine Antwort, die du schreibst, geht direkt von deinem iPhone an Apple und ist nach der Veröffentlichung öffentlich im App Store zu sehen. Zum Antworten braucht der Schlüssel den passenden Zugriff."
+        ]
+      },
+      {
         "heading": "Live-Mitteilungen (optional)",
         "body": [
-          "Ab Version 1.1.0 kannst du die Adresse eines Servers eingeben, den du selbst betreibst. Apple sendet dann Mitteilungen über Bestellungen in deinen Apps an diesen Server. Er speichert App, Produkt, Preis, Region und Zeitpunkt jeder Bestellung und löscht sie nach 30 Tagen. Außerdem speichert er das Push-Token deines iPhone, Sprache, Zeitzone und deine Auswahl für Mitteilungen.",
+          "Ab Version 1.1.0 kannst du die Adresse eines Servers eingeben, den du selbst betreibst. Apple sendet dann Mitteilungen über Bestellungen in deinen Apps an diesen Server. Er speichert App, Produkt, Preis, Region und Zeitpunkt jeder Bestellung. Ab Version 1.2.0 speichert er auch weitere Bestelldetails aus den Mitteilungen von Apple, darunter Angaben zu Erstattungen und fehlgeschlagenen Zahlungen. Diese Einträge werden nach 30 Tagen gelöscht. Außerdem speichert er das Push-Token deines iPhone, Sprache, Zeitzone und deine Auswahl für Mitteilungen.",
           "Auf dem Weg zu deinem iPhone läuft jede Mitteilung über unseren Weiterleitungsdienst, der bei Cloudflare betrieben wird und sie an Apple übergibt. Sie enthält den Namen der App, das Produkt, Betrag und Region, falls sie angezeigt werden, und das Push-Token. Wir leiten sie nur weiter und speichern sie nicht.",
           "Du kannst den Server jederzeit in GoFollow trennen und dabei die dort gespeicherten Bestellungen löschen lassen."
         ]
@@ -156,7 +163,7 @@
       {
         "heading": "Aktualisierung im Hintergrund",
         "body": [
-          "Solange du verbunden bist, kann iOS GoFollow kurz im Hintergrund ausführen, um bei Apple nach neuen Tagesberichten zu fragen und Wechselkurse zu aktualisieren. Du kannst das auf dem iPhone in der App „Einstellungen“ unter Allgemein › Hintergrundaktualisierung ausschalten."
+          "Solange du verbunden bist, kann iOS GoFollow kurz im Hintergrund ausführen, um bei Apple nach neuen Tagesberichten und Platzierungen zu fragen und Wechselkurse zu aktualisieren. Du kannst das auf dem iPhone in der App „Einstellungen“ unter Allgemein › Hintergrundaktualisierung ausschalten."
         ]
       },
       {
@@ -175,7 +182,7 @@
         "heading": "Deine Daten löschen",
         "body": [
           [
-            "**Verbindung trennen** in GoFollow löscht den Schlüssel, die Berichte und die Widget-Übersicht. Codeeinträge, importierte Codes und Einstellungen bleiben auf deinem iPhone. Auch die Kopie in iCloud bleibt, damit du dich erneut verbinden kannst. Wenn du iCloud-Sync ausschaltest, wird sie aus iCloud gelöscht.",
+            "**Verbindung trennen** in GoFollow löscht den Schlüssel, die Berichte, die Rezensionen, den Prüfstatus, die Platzierungen und die Widget-Übersicht. Codeeinträge, importierte Codes und Einstellungen bleiben auf deinem iPhone. Auch die Kopie in iCloud bleibt, damit du dich erneut verbinden kannst. Wenn du iCloud-Sync ausschaltest, wird sie aus iCloud gelöscht.",
             "**App löschen** entfernt alles außer dem Schlüssel, den iOS im Schlüsselbund behalten kann. Nach einer erneuten Installation löscht GoFollow diesen Schlüssel beim ersten Öffnen, verbindet sich aber wieder, wenn es eine Kopie in iCloud gibt. Um alles zu entfernen, schalte iCloud-Sync aus und trenne die Verbindung, bevor du die App löschst.",
             "**Schlüssel widerrufen** in App Store Connect beendet jeden Zugriff mit diesem Schlüssel."
           ],

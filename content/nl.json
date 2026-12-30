@@ -116,7 +116,7 @@
         "heading": "Samenvatting",
         "body": [
           [
-            "GoFollow heeft geen accounts. We kunnen je sleutel, je verkooprapporten en je gegevens over codes niet zien.",
+            "GoFollow heeft geen accounts. We kunnen je sleutel, je verkooprapporten, je recensies en je gegevens over codes niet zien.",
             "Je iPhone stuurt verzoeken rechtstreeks naar Apple. Als je Livemeldingen instelt, komen die van je eigen server en geven wij ze alleen door aan Apple.",
             "Er zijn geen advertenties, analysediensten, tracking of SDK’s van derden."
           ]
@@ -127,28 +127,35 @@
         "body": [
           [
             "**Verbindingsgegevens:** je .p8-privésleutel, Key ID, Issuer ID en leveranciersnummer, en het adres en toegangstoken van je server als je Livemeldingen gebruikt. Ze staan in de sleutelhanger. Vanaf versie 1.1.0 staat iCloud-synchronisatie standaard aan en worden ze ook in je iCloud-sleutelhanger bewaard. Daar zijn ze end-to-end versleuteld, zodat Apple en wij ze niet kunnen lezen. Je kunt de synchronisatie uitzetten via Instellingen › App Store Connect.",
-            "**Rapporten:** dagelijkse verkooprapporten van maximaal een jaar, de lijst met je apps en wisselkoersen.",
+            "**Rapporten:** dagelijkse verkoop- en abonnementsrapporten van maximaal een jaar, de lijst met je apps en wisselkoersen.",
+            "**Recensies, App Review-status en posities:** recente recensies van je apps (beoordeling, titel, tekst, bijnaam van de schrijver, regio, datum en je antwoord), de App Review-status van elke versie, beoordelingen per regio en de posities van je apps in de hitlijsten per categorie.",
             "**Gegevens over codes:** codes die je importeert of uitgeeft, met de ontvanger, het kanaal, de notitie en de status die je invoert, en je uitleg voor inwisselen.",
             "**Instellingen:** bijvoorbeeld je valuta, weergave, appvergrendeling en Pro-status."
           ],
-          "Rapporten, gegevens over codes en widgetgegevens worden niet opgenomen in iCloud- en computerreservekopieën. Als je namen van anderen invoert, beperk je dan tot wat nodig is."
+          "Rapporten, recensies, gegevens over codes en widgetgegevens worden niet opgenomen in iCloud- en computerreservekopieën. Als je namen van anderen invoert, beperk je dan tot wat nodig is."
         ]
       },
       {
         "heading": "Diensten waarmee GoFollow verbinding maakt",
         "body": [
           [
-            "**App Store Connect (Apple):** GoFollow leest je apps, dagelijkse verkooprapporten, in-app-aankopen en aanbiedingscodes. Er verandert alleen iets als je codes aanmaakt of deactiveert, of als je je apps met Livemeldingen verbindt. In dat geval wordt het adres van je server in de instellingen van die apps ingevuld. Verzoeken worden ondertekend met een token dat kort geldig is. De privésleutel zelf wordt nooit verstuurd.",
-            "**App Store (Apple):** een openbare zoekdienst ontvangt de ID’s van je apps en geeft symbolen, versies en beoordelingen terug. Ook aankopen van Pro lopen via de App Store.",
+            "**App Store Connect (Apple):** GoFollow leest je apps, dagelijkse verkoop- en abonnementsrapporten, in-app-aankopen, aanbiedingscodes, klantrecensies en de App Review-status van je versies. Er verandert alleen iets als je codes aanmaakt of deactiveert, als je een antwoord op een recensie publiceert of verwijdert, of als je je apps met Livemeldingen verbindt. In dat laatste geval wordt het adres van je server in de instellingen van die apps ingevuld. Verzoeken worden ondertekend met een token dat kort geldig is. De privésleutel zelf wordt nooit verstuurd.",
+            "**App Store (Apple):** een openbare zoekdienst ontvangt de ID’s van je apps en de regio die wordt opgevraagd, en geeft symbolen, versies en beoordelingen terug. Posities komen uit openbare hitlijsten. Die verzoeken bevatten alleen een regio en een categorie, en GoFollow zoekt je apps op je iPhone op in de hitlijst. Ook aankopen van Pro lopen via de App Store.",
             "**ExchangeRate-API:** levert [wisselkoersen](rates) van open.er-api.com. Het verzoek bevat geen gegevens over je sleutel, omzet of apps."
           ],
           "Zoals bij elke internetverbinding ziet elke dienst je IP-adres. Apple verwerkt deze gegevens volgens het eigen [privacybeleid](apple-privacy)."
         ]
       },
       {
+        "heading": "Recensies en antwoorden",
+        "body": [
+          "Recensies zijn wat klanten openbaar in de App Store hebben geplaatst. GoFollow leest ze met je sleutel bij Apple en bewaart ze alleen op je iPhone. De bijnaam van de schrijver komt van Apple, en GoFollow gebruikt die niet om iemand te identificeren of te benaderen. Een antwoord dat je schrijft, gaat rechtstreeks van je iPhone naar Apple en is na publicatie openbaar zichtbaar in de App Store. Om te antwoorden heb je een sleutel met de juiste toegang nodig."
+        ]
+      },
+      {
         "heading": "Livemeldingen (optioneel)",
         "body": [
-          "Vanaf versie 1.1.0 kun je het adres invoeren van een server die je zelf beheert. Apple stuurt dan meldingen over aankopen in je apps naar die server. De server bewaart van elke aankoop de app, het product, de prijs, de regio en het tijdstip en verwijdert deze gegevens na 30 dagen. Ook het pushtoken, de taal, de tijdzone en de meldingskeuzes van je iPhone worden er bewaard.",
+          "Vanaf versie 1.1.0 kun je het adres invoeren van een server die je zelf beheert. Apple stuurt dan meldingen over aankopen in je apps naar die server. De server bewaart van elke aankoop de app, het product, de prijs, de regio en het tijdstip. Vanaf versie 1.2.0 bewaart de server ook meer details van aankopen uit de meldingen van Apple, waaronder gegevens over terugbetalingen en mislukte betalingen. Deze gegevens worden na 30 dagen verwijderd. Ook het pushtoken, de taal, de tijdzone en de meldingskeuzes van je iPhone worden er bewaard.",
           "Om je iPhone te bereiken, gaat elke melding via onze doorstuurdienst, die op Cloudflare draait en de melding aan Apple doorgeeft. De melding bevat de appnaam, het product, het bedrag en de regio als die worden getoond, en het pushtoken. We geven de melding alleen door en bewaren die niet.",
           "Je kunt de verbinding met de server op elk moment in GoFollow verbreken en ervoor kiezen om de aankopen die erop staan te verwijderen."
         ]
@@ -156,7 +163,7 @@
       {
         "heading": "Vernieuwen op de achtergrond",
         "body": [
-          "Zolang je verbonden bent, kan iOS GoFollow kort op de achtergrond uitvoeren om Apple om nieuwe dagrapporten te vragen en wisselkoersen bij te werken. Je kunt dit uitschakelen in de app Instellingen op je iPhone, via Algemeen › Ververs op achtergrond."
+          "Zolang je verbonden bent, kan iOS GoFollow kort op de achtergrond uitvoeren om Apple om nieuwe dagrapporten en posities te vragen en wisselkoersen bij te werken. Je kunt dit uitschakelen in de app Instellingen op je iPhone, via Algemeen › Ververs op achtergrond."
         ]
       },
       {
@@ -175,7 +182,7 @@
         "heading": "Je gegevens verwijderen",
         "body": [
           [
-            "**De verbinding verbreken** in GoFollow verwijdert de sleutel, de rapporten en het widgetoverzicht. Gegevens over codes, geïmporteerde codes en instellingen blijven op je iPhone. De kopie in iCloud blijft ook bewaard, zodat je opnieuw verbinding kunt maken. Als je iCloud-synchronisatie uitzet, wordt die kopie uit iCloud verwijderd.",
+            "**De verbinding verbreken** in GoFollow verwijdert de sleutel, de rapporten, de recensies, de App Review-status, de posities en het widgetoverzicht. Gegevens over codes, geïmporteerde codes en instellingen blijven op je iPhone. De kopie in iCloud blijft ook bewaard, zodat je opnieuw verbinding kunt maken. Als je iCloud-synchronisatie uitzet, wordt die kopie uit iCloud verwijderd.",
             "**De app verwijderen** wist alles behalve de sleutel, die iOS in de sleutelhanger kan bewaren. Als je GoFollow opnieuw installeert, wist de app die sleutel zodra je hem voor het eerst opent, maar wordt de verbinding hersteld als er een kopie in iCloud staat. Wil je alles verwijderen, zet dan iCloud-synchronisatie uit en verbreek de verbinding voordat je de app verwijdert.",
             "**De sleutel intrekken** in App Store Connect beëindigt alle toegang met die sleutel."
           ],
