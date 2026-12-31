@@ -55,7 +55,7 @@
       {
         "heading": "Varför är det vissa delar jag inte ser när jag har anslutit?",
         "body": [
-          "Innan du ansluter visar GoFollow demodata. Uppskattningen för i dag, aktivitetslistan, uppgifter att göra, kategoriplacering, aktiva abonnemang och MRR finns bara i demodata."
+          "Innan du ansluter visar GoFollow demodata. I version 1.2.0 och senare visas de här avsnitten även efter att du har anslutit, när Apple har data för dem. Uppskattningen för i dag, aktivitetslistan, begäranden om återbetalning och misslyckade betalningar kräver Livenotiser. I tidigare versioner finns uppskattningen för i dag, aktivitetslistan, uppgifter att göra, kategoriplacering, aktiva abonnemang och MRR bara i demodata."
         ]
       },
       {

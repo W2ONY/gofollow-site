@@ -55,7 +55,7 @@
       {
         "heading": "Mengapa ada bagian yang tidak terlihat setelah terhubung?",
         "body": [
-          "Sebelum Anda terhubung, GoFollow menampilkan data demo. Perkiraan hari ini, daftar aktivitas, item yang perlu ditangani, peringkat kategori, langganan aktif, dan MRR hanya muncul di data demo."
+          "Sebelum Anda terhubung, GoFollow menampilkan data demo. Di versi 1.2.0 dan yang lebih baru, bagian-bagian ini juga muncul setelah Anda terhubung, jika Apple memiliki datanya. Perkiraan hari ini, daftar aktivitas, permintaan pengembalian dana, dan pembayaran gagal memerlukan Pemberitahuan Langsung. Di versi sebelumnya, perkiraan hari ini, daftar aktivitas, item yang perlu ditangani, peringkat kategori, langganan aktif, dan MRR hanya muncul di data demo."
         ]
       },
       {

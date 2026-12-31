@@ -55,7 +55,7 @@
       {
         "heading": "Pourquoi certaines sections disparaissent-elles après la connexion ?",
         "body": [
-          "Avant la connexion, GoFollow affiche des données de démo. L’estimation du jour, l’activité, les éléments à traiter, le classement par catégorie, les abonnements actifs et le MRR n’apparaissent que dans les données de démo."
+          "Avant la connexion, GoFollow affiche des données de démo. À partir de la version 1.2.0, ces sections apparaissent aussi après la connexion, lorsque Apple dispose de données pour elles. L’estimation du jour, l’activité, les demandes de remboursement et les échecs de paiement nécessitent les notifications en temps réel. Dans les versions antérieures, l’estimation du jour, l’activité, les éléments à traiter, le classement par catégorie, les abonnements actifs et le MRR n’apparaissent que dans les données de démo."
         ]
       },
       {

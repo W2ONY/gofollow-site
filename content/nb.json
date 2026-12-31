@@ -55,7 +55,7 @@
       {
         "heading": "Hvorfor er noen deler borte etter at jeg har koblet til?",
         "body": [
-          "Før du kobler til, viser GoFollow demodata. Dagens anslag, aktivitetslisten, gjøremål, kategoriplassering, aktive abonnementer og MRR vises bare i demodataene."
+          "Før du kobler til, viser GoFollow demodata. I versjon 1.2.0 og nyere vises disse delene også etter at du har koblet til, når Apple har data for dem. Dagens anslag, aktivitetslisten, refusjonsforespørsler og mislykkede betalinger krever Livevarsler. I tidligere versjoner vises dagens anslag, aktivitetslisten, gjøremål, kategoriplassering, aktive abonnementer og MRR bare i demodataene."
         ]
       },
       {

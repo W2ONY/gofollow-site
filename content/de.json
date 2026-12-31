@@ -55,7 +55,7 @@
       {
         "heading": "Warum fehlen nach dem Verbinden einige Bereiche?",
         "body": [
-          "Bevor du dich verbindest, zeigt GoFollow Demodaten. Die Schätzung für heute, die Aktivitätsliste, die Aufgaben, die Kategorieplatzierung, aktive Abonnements und MRR gibt es nur in den Demodaten."
+          "Bevor du dich verbindest, zeigt GoFollow Demodaten. Ab Version 1.2.0 erscheinen diese Bereiche auch nach dem Verbinden, sofern Apple Daten dafür hat. Die Schätzung für heute, die Aktivitätsliste, Erstattungsanfragen und fehlgeschlagene Zahlungen setzen Live-Mitteilungen voraus. In früheren Versionen gibt es die Schätzung für heute, die Aktivitätsliste, die Aufgaben, die Kategorieplatzierung, aktive Abonnements und MRR nur in den Demodaten."
         ]
       },
       {

@@ -55,7 +55,7 @@
       {
         "heading": "Zašto nakon povezivanja ne vidim neke odjeljke?",
         "body": [
-          "Prije povezivanja GoFollow prikazuje demo podatke. Današnja procjena, pregled aktivnosti, stavke za obradu, poredak u kategoriji, aktivne pretplate i MRR pojavljuju se samo u demo podacima."
+          "Prije povezivanja GoFollow prikazuje demo podatke. U verziji 1.2.0 i novijima ti se odjeljci prikazuju i nakon povezivanja, kad Apple ima podatke za njih. Za današnju procjenu, pregled aktivnosti, zahtjeve za povrat i neuspjele naplate potrebne su obavijesti uživo. U starijim verzijama današnja procjena, pregled aktivnosti, stavke za obradu, poredak u kategoriji, aktivne pretplate i MRR pojavljuju se samo u demo podacima."
         ]
       },
       {

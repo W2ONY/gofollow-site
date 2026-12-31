@@ -55,7 +55,7 @@
       {
         "heading": "Perché dopo il collegamento alcune sezioni non ci sono più?",
         "body": [
-          "Prima del collegamento, GoFollow mostra dati demo. La stima di oggi, l’attività, gli elementi da fare, la posizione nella categoria, gli abbonamenti attivi e l’MRR compaiono solo nei dati demo."
+          "Prima del collegamento, GoFollow mostra dati demo. Dalla versione 1.2.0 queste sezioni compaiono anche dopo il collegamento, quando Apple dispone dei relativi dati. La stima di oggi, l’attività, le richieste di rimborso e i pagamenti non riusciti richiedono le notifiche in tempo reale. Nelle versioni precedenti, la stima di oggi, l’attività, gli elementi da fare, la posizione nella categoria, gli abbonamenti attivi e l’MRR compaiono solo nei dati demo."
         ]
       },
       {

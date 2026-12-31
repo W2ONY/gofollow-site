@@ -55,7 +55,7 @@
       {
         "heading": "Hvorfor er der dele, jeg ikke kan se, efter at jeg har oprettet forbindelse?",
         "body": [
-          "Før du opretter forbindelse, viser GoFollow demodata. Skøn for i dag, aktivitetslisten, opgaver, kategoriplacering, aktive abonnementer og MRR findes kun i demodataene."
+          "Før du opretter forbindelse, viser GoFollow demodata. I version 1.2.0 og nyere vises disse afsnit også, efter du har oprettet forbindelse, når Apple har data til dem. Skøn for i dag, aktivitetslisten, anmodninger om refundering og mislykkede betalinger kræver Livenotifikationer. I tidligere versioner findes skøn for i dag, aktivitetslisten, opgaver, kategoriplacering, aktive abonnementer og MRR kun i demodataene."
         ]
       },
       {

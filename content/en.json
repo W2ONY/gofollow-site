@@ -55,7 +55,7 @@
       {
         "heading": "Why are there sections I don’t see after connecting?",
         "body": [
-          "Before you connect, GoFollow shows demo data. Today’s estimate, the activity feed, items to handle, category ranking, active subscriptions and MRR appear only in the demo data."
+          "Before you connect, GoFollow shows demo data. In version 1.2.0 and later, these sections also appear after you connect, when Apple has data for them. Today’s estimate, the activity feed, refund requests and failed payments need Live Notifications. In earlier versions, today’s estimate, the activity feed, items to handle, category ranking, active subscriptions and MRR appear only in the demo data."
         ]
       },
       {

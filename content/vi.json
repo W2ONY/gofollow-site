@@ -55,7 +55,7 @@
       {
         "heading": "Tại sao có những phần không còn hiển thị sau khi kết nối?",
         "body": [
-          "Trước khi bạn kết nối, GoFollow hiển thị dữ liệu demo. Ước tính hôm nay, danh sách hoạt động, các mục cần xử lý, thứ hạng danh mục, đăng ký đang hoạt động và MRR chỉ xuất hiện trong dữ liệu demo."
+          "Trước khi bạn kết nối, GoFollow hiển thị dữ liệu demo. Từ phiên bản 1.2.0 trở lên, các mục này cũng xuất hiện sau khi bạn kết nối, khi Apple có dữ liệu cho chúng. Ước tính hôm nay, danh sách hoạt động, yêu cầu hoàn tiền và thanh toán không thành công cần có Thông báo trực tiếp. Ở các phiên bản cũ hơn, ước tính hôm nay, danh sách hoạt động, các mục cần xử lý, thứ hạng danh mục, đăng ký đang hoạt động và MRR chỉ xuất hiện trong dữ liệu demo."
         ]
       },
       {

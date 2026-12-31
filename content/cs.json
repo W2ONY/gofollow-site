@@ -55,7 +55,7 @@
       {
         "heading": "Proč po připojení nevidím některé části?",
         "body": [
-          "Před připojením ukazuje GoFollow ukázková data. Dnešní odhad, přehled aktivity, položky k vyřízení, pořadí v kategorii, aktivní předplatná a MRR jsou jen v ukázkových datech."
+          "Před připojením ukazuje GoFollow ukázková data. Ve verzi 1.2.0 a novějších se tyto části zobrazují i po připojení, pokud pro ně Apple má data. Dnešní odhad, přehled aktivity, žádosti o vrácení peněz a neúspěšné platby vyžadují Živá oznámení. Ve starších verzích jsou dnešní odhad, přehled aktivity, položky k vyřízení, pořadí v kategorii, aktivní předplatná a MRR jen v ukázkových datech."
         ]
       },
       {

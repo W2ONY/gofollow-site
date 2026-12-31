@@ -55,7 +55,7 @@
       {
         "heading": "Waarom zie ik sommige onderdelen niet meer nadat ik verbinding heb gemaakt?",
         "body": [
-          "Voordat je verbinding maakt, toont GoFollow demogegevens. De schatting van vandaag, de activiteitenlijst, taken, posities in categorieën, actieve abonnementen en MRR zie je alleen in de demogegevens."
+          "Voordat je verbinding maakt, toont GoFollow demogegevens. Vanaf versie 1.2.0 zie je deze onderdelen ook nadat je verbinding hebt gemaakt, als Apple er gegevens voor heeft. Voor de schatting van vandaag, de activiteitenlijst, verzoeken om terugbetaling en mislukte betalingen zijn Livemeldingen nodig. In eerdere versies zie je de schatting van vandaag, de activiteitenlijst, taken, posities in categorieën, actieve abonnementen en MRR alleen in de demogegevens."
         ]
       },
       {

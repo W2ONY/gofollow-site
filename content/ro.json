@@ -55,7 +55,7 @@
       {
         "heading": "De ce unele secțiuni nu mai apar după conectare?",
         "body": [
-          "Înainte de conectare, GoFollow afișează date demo. Estimarea de azi, fluxul de activitate, elementele de rezolvat, clasamentul în categorie, abonamentele active și MRR apar doar în datele demo."
+          "Înainte de conectare, GoFollow afișează date demo. În versiunea 1.2.0 și în cele ulterioare, aceste secțiuni apar și după conectare, atunci când Apple are date pentru ele. Estimarea de azi, fluxul de activitate, cererile de rambursare și plățile eșuate necesită Notificări în timp real. În versiunile anterioare, estimarea de azi, fluxul de activitate, elementele de rezolvat, clasamentul în categorie, abonamentele active și MRR apar doar în datele demo."
         ]
       },
       {

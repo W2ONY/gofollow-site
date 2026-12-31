@@ -55,7 +55,7 @@
       {
         "heading": "Miksi osa osioista puuttuu yhdistämisen jälkeen?",
         "body": [
-          "Ennen yhdistämistä GoFollow näyttää esimerkkitietoja. Tämän päivän arvio, tapahtumat, hoidettavat asiat, sijoitus kategoriassa, aktiiviset tilaukset ja MRR näkyvät vain esimerkkitiedoissa."
+          "Ennen yhdistämistä GoFollow näyttää esimerkkitietoja. Versiosta 1.2.0 alkaen nämä osiot näkyvät myös yhdistämisen jälkeen, kun Applella on niihin tietoja. Tämän päivän arvio, tapahtumat, hyvityspyynnöt ja epäonnistuneet maksut edellyttävät reaaliaikaisia ilmoituksia. Aiemmissa versioissa tämän päivän arvio, tapahtumat, hoidettavat asiat, sijoitus kategoriassa, aktiiviset tilaukset ja MRR näkyvät vain esimerkkitiedoissa."
         ]
       },
       {

@@ -55,7 +55,7 @@
       {
         "heading": "Dlaczego po połączeniu niektóre sekcje zniknęły?",
         "body": [
-          "Przed połączeniem GoFollow pokazuje dane demo. Dzisiejszy szacunek, lista aktywności, sprawy do zrobienia, pozycja w kategorii, aktywne subskrypcje i MRR występują tylko w danych demo."
+          "Przed połączeniem GoFollow pokazuje dane demo. W wersji 1.2.0 i nowszych te sekcje pojawiają się także po połączeniu, jeśli Apple ma dla nich dane. Dzisiejszy szacunek, lista aktywności, prośby o zwrot i nieudane płatności wymagają Powiadomień na żywo. We wcześniejszych wersjach dzisiejszy szacunek, lista aktywności, sprawy do zrobienia, pozycja w kategorii, aktywne subskrypcje i MRR występują tylko w danych demo."
         ]
       },
       {

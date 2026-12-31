@@ -55,7 +55,7 @@
       {
         "heading": "Bağlandıktan sonra neden bazı bölümleri görmüyorum?",
         "body": [
-          "Siz bağlanmadan önce GoFollow demo verilerini gösterir. Bugünün tahmini, hareketler, yapılacaklar, kategori sıralaması, etkin abonelikler ve MRR yalnızca demo verilerinde yer alır."
+          "Siz bağlanmadan önce GoFollow demo verilerini gösterir. 1.2.0 ve sonraki sürümlerde, Apple’da ilgili veriler varsa bu bölümler bağlandıktan sonra da görünür. Bugünün tahmini, hareketler, iade talepleri ve başarısız ödemeler için Anlık Bildirimler gerekir. Önceki sürümlerde bugünün tahmini, hareketler, yapılacaklar, kategori sıralaması, etkin abonelikler ve MRR yalnızca demo verilerinde yer alır."
         ]
       },
       {
